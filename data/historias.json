@@ -1,4 +1,405 @@
 {
- "geradoDe": "historias/*.md (não edite este arquivo)",
- "historias": []
+ "geradoDe": "historias/*.json e historias/*.md (não edite este arquivo)",
+ "historias": [
+  {
+   "id": "living-the-gospel-across-the-classroom",
+   "autor": "Élder Hereth",
+   "area": "MTC",
+   "mes": "1997-10",
+   "ano": "1997",
+   "pt": {
+    "titulo": "Vivendo o evangelho na sala de aula",
+    "area": "CTM",
+    "paragrafos": [
+     "Enquanto eu estava no Centro de Treinamento Missionário aprendendo português, também aprendia o que significava ser missionário. Minha meta era aprender a confiar no Espírito e não me preocupar, me comparar ou ter orgulho. Eu queria sentir o Espírito e ser guiado por Ele.",
+     "Um dia, aprendi uma lição com o exemplo do meu companheiro.",
+     "O Élder Hall não estava avançando tão rápido quanto o restante da turma. Ele precisava de um pouco de ajuda e incentivo. Meu companheiro, o Élder Harline, decidiu ajudá-lo. Nas últimas aulas, ele havia ido até a carteira do Élder Hall para ajudá-lo a demonstrar que havia aprendido suas listas de vocabulário.",
+     "Era algo simples: ver alguém que precisava de ajuda e ir até ele para ajudar.",
+     "Ao observar meu companheiro, reconheci que ele era um grande exemplo de alguém que vivia o evangelho, em vez de apenas aprender sobre ele. Ele era um missionário incrível.",
+     "Naquele dia, escrevi em meu diário: ‘Preciso de mais ação e menos pensamento.’"
+    ]
+   },
+   "en": {
+    "titulo": "Living the Gospel Across the Classroom",
+    "area": null,
+    "paragrafos": [
+     "While I was in the Missionary Training Center learning Portuguese, I was also learning what it meant to be a missionary. My goal was to learn to rely on the Spirit and not worry, compare, or have pride. I wanted to feel the Spirit and be guided by it.",
+     "One day, a lesson came through my companion’s example.",
+     "Elder Hall had not been going as fast as the rest of the class. He needed a little help and encouragement. My companion, Elder Harline, decided to help him out. Over the last couple of classes, he had gone over to Elder Hall’s desk to help him pass off his vocabulary lists.",
+     "It was a simple thing: seeing someone who needed help and going over to help him.",
+     "As I watched my companion, I recognized what a great example he was of living the gospel and not just learning about the gospel. He was an awesome missionary.",
+     "That day, I wrote in my journal: ‘I need more action and less thought.’"
+    ]
+   },
+   "diario": true,
+   "tags": [
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hall-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "e-harline-1997-10"
+    }
+   ]
+  },
+  {
+   "id": "silent-night-in-two-languages",
+   "autor": "Élder Hereth",
+   "area": "Santa Rosa",
+   "mes": "1997-12",
+   "ano": "1997",
+   "pt": {
+    "titulo": "Noite Feliz em dois idiomas",
+    "area": null,
+    "paragrafos": [
+     "Passamos a véspera de Natal em Santa Rosa, no Brasil, com nosso presidente de ramo, o Presidente Volmir. Quando chegamos, o Élder Spear e o Élder Houston já estavam lá.",
+     "O Presidente Volmir contou a história de sua conversão. Ele havia conhecido os missionários em uma cidade, dado seu endereço a eles e voltado para casa. Mais tarde, um daqueles missionários foi transferido para sua região e o encontrou novamente. Volmir entregou a ele uma lista de perguntas e pediu que os missionários as respondessem. Eles lhe deram um Livro de Mórmon e disseram que, ao ler, encontraria as respostas.",
+     "Quando a noite chegou, começamos com todos prestando testemunho. Prestei meu testemunho e, enquanto os outros prestavam os seus, pude imaginar minha avó começando sua vida como membro da Igreja em circunstâncias semelhantes, com um testemunho muito forte.",
+     "Comemos a ceia de Natal e recebemos um cartão e um presente. Também tivemos bolo. Depois da ceia, saímos para cantar hinos de Natal. Nós quatro, americanos, cantamos a primeira estrofe de ‘Noite Feliz’ em inglês, e todos cantaram a segunda e a terceira em português.",
+     "Lá estávamos nós no Brasil, cantando o mesmo hino de Natal em dois idiomas.",
+     "Na manhã de Natal, levantei e decidi ler o Livro de Mórmon. Li Mosias 26, sobre o perdão. Também terminei de lavar minhas roupas. Fizemos biscoitos de aveia com gotas de chocolate e fomos à casa da Irmã Vera para o almoço de Natal.",
+     "Estava muito calor. Comemos churrasco e bolo. As criancinhas também me deram um pedaço de chocolate.",
+     "Adrianna foi batizada naquele dia. Foi uma reunião maravilhosa. Realizei a ordenança do batismo, e ela começou a chorar depois de receber o dom do Espírito Santo.",
+     "Depois do batismo, tivemos um jantar do ramo e uma apresentação das crianças. Havia muita gente, e todos se divertiram bastante. Nosso coro também cantou. Toquei órgão, e ficou muito bonito. Cantamos ‘Ó Vinde, Adoremos’, ‘Anjos Descem a Cantar’ e ‘Noite Feliz’.",
+     "Havíamos compartilhado comida, testemunhos, música e a alegria do batismo de Adrianna. Ao pensar nos testemunhos da véspera de Natal e no início da vida de minha avó na Igreja, pude reconhecer algo familiar naquele Natal longe de casa: pessoas com um forte testemunho de Jesus Cristo, compartilhando sua fé."
+    ]
+   },
+   "en": {
+    "titulo": "Silent Night in Two Languages",
+    "area": null,
+    "paragrafos": [
+     "Christmas Eve in Santa Rosa, Brazil, we spent with our branch president, President Volmir. When we arrived, Elder Spear and Elder Houston were already there.",
+     "President Volmir talked about his conversion story. He had met missionaries in one city, given them his address, and returned home. One of those missionaries was later transferred to his area and met up with him again. Volmir gave him a stack of questions and asked the missionaries to answer them. They gave him a Book of Mormon and said to read and he would get the answers.",
+     "As evening came, we began with everyone bearing testimony. I bore my testimony, and as the others bore theirs, I could picture my grandmother starting out as a member of the Church in similar circumstances, with a testimony very strong.",
+     "We ate Christmas dinner and received a card and a present. We also had cake. After dinner, we went Christmas caroling. We four Americans sang the first verse of ‘Silent Night’ in English, and everybody sang the second and third verses in Portuguese.",
+     "There we were in Brazil, singing the same Christmas hymn in two languages.",
+     "Christmas morning, I got up and decided to read in the Book of Mormon. I read in Mosiah 26 about forgiveness. I also finished my laundry. We made a batch of oatmeal chocolate chip cookies and went to Sister Vera’s to eat Christmas lunch.",
+     "It was really hot. We had churrasco and cake. The little kids also gave me a piece of chocolate.",
+     "Adrianna was baptized that day. It was an awesome service. I performed the ordinance of baptism, and she started crying after she received the gift of the Holy Ghost.",
+     "After the baptism, we had a branch dinner and a presentation by the children. There were a lot of people there, and everybody had a great time. Our choir also sang. I played the organ, and it sounded really good. We sang ‘O Come, All Ye Faithful,’ ‘Angels We Have Heard on High,’ and ‘Silent Night.’",
+     "We had shared food, testimonies, music, and the joy of Adrianna’s baptism. As I thought about the testimonies from Christmas Eve and my grandmother’s beginnings in the Church, I could see something familiar in this Christmas far from home: people with a strong testimony of Jesus Christ, sharing their faith together."
+    ]
+   },
+   "diario": true,
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    },
+    {
+     "type": "area",
+     "id": "santa rosa"
+    },
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "e-spear-1997-03"
+    },
+    {
+     "type": "missionary",
+     "id": "e-houston-1997-12"
+    }
+   ]
+  },
+  {
+   "id": "a-lost-notebook-and-another-chance",
+   "autor": "Élder Hereth",
+   "area": "Santa Rosa",
+   "mes": "1997-12",
+   "ano": "1997",
+   "pt": {
+    "titulo": "Um caderninho perdido e uma nova chance",
+    "area": null,
+    "paragrafos": [
+     "Nas minhas primeiras semanas em Santa Rosa, no Brasil, passei por alguns altos e baixos. Às vezes eu ficava desanimado e me perguntava se realmente conseguiria ser um missionário e se alguém chegaria a se converter. Também era frustrante não entender completamente o que as pessoas diziam. Eu entendia bastante coisa e era grato por isso.",
+     "Mas eu vinha me sentindo um pouco para baixo. Não me sentia um missionário. Sentia-me incapaz de cumprir meu chamado e achava que ficaria naquele estado para sempre. Mas Deus é um Deus de libertação. Eu sabia que Satanás queria que eu acreditasse que nunca mudaria, mas sabia que isso não era verdade.",
+     "Orei para que o Senhor me ajudasse a acalmar meus temores e me desse forças para suportar meus fardos. Agora eu precisava trabalhar. Precisava cumprir minhas tarefas e me submeter com alegria e paciência a toda a vontade do Senhor.",
+     "No dia 11 de dezembro, escrevi uma carta para casa. Nela, contei muitas das coisas boas que estavam acontecendo. Foi bom escrever para minha família. Enquanto caminhava para nossa reunião de distrito, decidi comigo mesmo que eu era um ‘Hereth’ e que era melhor começar a agir como um. Isso me fez sentir melhor, ter uma perspectiva mais positiva e reconhecer que eu tinha fraquezas, mas podia me concentrar nas coisas boas da vida, como meus pais.",
+     "Na reunião de distrito, contei a experiência de encontrar meu caderninho de bolso. Eu o havia deixado sem querer na rodoviária na sexta-feira anterior, e não tivemos tempo de perguntar por ele naquele dia. Voltamos naquela quinta-feira, e lá estava ele.",
+     "Meu caderninho tinha palavras de vocabulário, escrituras, endereços, metas, citações, lembretes—de tudo.",
+     "Quando o vi, meus olhos começaram a se encher de lágrimas. Eu sabia que Deus havia me dado outra chance.",
+     "Foi isso que compartilhei: Deus sempre nos dá uma segunda chance, e precisamos aproveitá-la. Era assim comigo na missão. Eu receberia oportunidades de recomeçar. Quando isso acontecesse, precisava realmente recomeçar.",
+     "Pensei no povo do Livro de Mórmon. Quando se arrependiam, recebiam outra chance, mas nem sempre a aproveitavam. Esqueciam-se do Senhor novamente. Eu precisava aproveitar a nova chance que tinha e não me esquecer do Senhor, mas cumprir minhas metas e ser obediente às regras.",
+     "Eu era grato pelas escrituras. Era grato pelo Espírito, que nos ajuda a descobrir novos significados e aplicações nas escrituras. Era grato por Jesus Cristo, que torna tudo isso possível. Sem Ele, eu ficaria na mesma situação para sempre.",
+     "Eu havia vislumbrado o futuro e quem poderia me tornar. Queria muito me tornar essa pessoa."
+    ]
+   },
+   "en": {
+    "titulo": "A Lost Notebook and Another Chance",
+    "area": null,
+    "paragrafos": [
+     "During my first few weeks in Santa Rosa, Brazil, it had been up and down for a while. Sometimes I got discouraged and wondered if I could really be a missionary and if anyone would ever be converted. It was also frustrating not understanding totally what people were saying. I understood quite a bit, and I was grateful for that.",
+     "But I had been feeling kind of low. I didn’t feel like a missionary. I felt inadequate in my calling, and I felt like I would be stuck in that state forever. But God is a God of deliverance. I knew that Satan wanted me to believe I was stuck the way I was, but I knew I wasn’t.",
+     "I prayed that the Lord would help me to hush my fears, that I might have the strength to bear my burdens. Now I needed to go to work. I needed to do my tasks and submit ‘cheerfully and with patience to all the will of the Lord.’",
+     "On December 11, I wrote a letter home. In it I talked about a lot of the good things going on. It felt good to write to my family. While walking to our district meeting, I decided in my mind that I was a ‘Hereth’ and I better start acting like one. It made me feel better, have a better outlook, and know that I had weaknesses but could dwell on the good things in life, like my parents.",
+     "In the district meeting, I gave my experience of finding my pocket notebook. I had accidentally left it at the bus station the previous Friday, and we didn’t have time to ask for it then. We returned that Thursday, and there it was.",
+     "My notebook had vocabulary words, scriptures, addresses, goals, quotes, reminders—anything.",
+     "When I saw it, my eyes started to water. I knew God had given me another chance.",
+     "This is what I shared: God always gives us a second chance, and we have to use it. Just like me on a mission. I will receive opportunities to start anew. When I do, I need to start anew.",
+     "I thought about the people in the Book of Mormon. When they repented, they received another chance, but they didn’t always use it. They forgot the Lord again. I needed to use the new chance I had and not forget the Lord, but fulfill my goals and be obedient to the rules.",
+     "I was grateful for the scriptures. I was grateful for the Spirit, which opens up new meaning and application in the scriptures. I was grateful for Jesus Christ, who makes this all possible. Without Him, I would be stuck in my position forever.",
+     "I had caught a glimpse of the future and what I could be. I wanted so much to become what I could."
+    ]
+   },
+   "diario": true,
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    },
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
+  },
+  {
+   "id": "the-prayer-we-prayed-together",
+   "autor": "Élder Hereth",
+   "area": "Porto Alegre — Mission Office",
+   "mes": "1998-07",
+   "ano": "1998",
+   "pt": {
+    "titulo": "A oração que fizemos juntos",
+    "area": "Porto Alegre — Escritório da missão",
+    "paragrafos": [
+     "O Élder V. Fernandes e eu estávamos muito frustrados com nossa área. Voltamos ao escritório da missão e decidimos orar juntos. Cada um orou por sua vez. Foi realmente um momento em que abrimos o coração e pedimos ajuda.",
+     "Cerca de uma semana e meia depois, escrevi em meu diário: ‘O Senhor tem ouvido nossas orações.’",
+     "Estávamos ensinando o senhor Paulo, tio de Roberta, havia três semanas, e ele estava indo à igreja todas as semanas. Quando o visitamos naquele domingo, nós o convidamos a ser batizado e marcamos uma data.",
+     "O senhor Paulo era uma pessoa humilde, disposta a aceitar os ensinamentos dos servos do Senhor. Estava sempre lendo e estudando. Eu sabia que aquelas orações haviam sido respondidas.",
+     "Nem sempre pareceu que as coisas dariam certo. Na primeira e na segunda lição, achei que ele levaria uma eternidade para mudar suas ideias. Pensei que talvez não fosse dar certo.",
+     "Mas continuamos a visitá-lo, e ele continuou lendo. Assistimos a filmes juntos, e ele continuou indo à igreja. Ele fez mudanças em sua vida. O Livro de Mórmon estava transformando sua vida.",
+     "Na reunião batismal, toquei piano. Foi uma ótima reunião. A esposa de Nelson prestou um testemunho poderoso, e o bispo disse coisas muito boas sobre o batismo. Ele explicou que as dificuldades e os problemas da vida não desaparecem simplesmente depois do batismo, mas que, com a ajuda do Senhor, podemos lidar melhor com eles.",
+     "No dia 22 de julho, fomos à casa do senhor Paulo para ensinar a primeira lição para novos membros. Antes de começar, conversamos sobre o que ele estava lendo no Livro de Mórmon. Ele nos mostrou páginas com suas anotações. Ele lia e fazia resumos.",
+     "Ele era, sem dúvida, o homem que eu havia visto mudar mais em toda a minha missão.",
+     "Eu havia me perguntado se daria certo. Agora, sentado com ele e olhando as páginas que havia estudado e escrito, eu podia ver o quanto as coisas tinham mudado. Ele havia se esforçado para ler, aprender e colocar em prática o que ensinávamos.",
+     "O Élder V. Fernandes e eu havíamos aberto o coração em oração, pedindo ajuda. Ao acompanhar o progresso de Paulo, senti gratidão pela resposta àquelas orações e esperança pelo trabalho que ainda tínhamos pela frente."
+    ]
+   },
+   "en": {
+    "titulo": "The Prayer We Prayed Together",
+    "area": null,
+    "paragrafos": [
+     "Elder V. Fernandes and I were feeling really frustrated with our area. We came back to the mission office and decided to pray together. We took turns. It was really a pouring out of our hearts for help.",
+     "About a week and a half later, I wrote in my journal: ‘The Lord has been hearing our prayers.’",
+     "We had been teaching Mr. Paulo, Roberta’s uncle, for three weeks, and he had been attending church every week. When we visited him that Sunday, we invited him to be baptized and set a date.",
+     "Mr. Paulo was a humble person, willing to accept the teachings of the Lord’s servants. He was always reading and always studying. I knew those prayers had been answered.",
+     "It hadn’t always seemed that things would turn out that way. In the first and second lessons, I thought it would take forever for him to change his ideas. I thought maybe it wasn’t going to work out.",
+     "But we kept visiting, and he kept reading. We watched films together, and he continued going to church. He made changes in his life. The Book of Mormon was changing him.",
+     "At his baptismal service, I played the piano. It was a great service. Nelson’s wife gave a powerful testimony, and the bishop said some great words about baptism. He explained that life’s struggles and problems don’t simply disappear after baptism, but with the Lord’s help, we can handle them better.",
+     "On July 22, we went to Mr. Paulo’s home to teach the first lesson for new members. Before we began, we talked about what he had been reading in the Book of Mormon. He showed us pages he had taken notes on. He would read and summarize.",
+     "He had to be the man I had seen change the most on my mission.",
+     "I had wondered whether it would work out. Now, sitting with him and looking at the pages he had studied and written, I could see how much had changed. He had put in the effort to read, learn, and act on what we were teaching.",
+     "Elder V. Fernandes and I had poured out our hearts for help. As I watched Paulo grow, I felt grateful for the answer to those prayers and hopeful about the work ahead."
+    ]
+   },
+   "diario": true,
+   "tags": [
+    {
+     "type": "area",
+     "id": "porto alegre 1"
+    },
+    {
+     "type": "zone",
+     "id": "moinhos de vento"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "e-v-fernandes-1997-04"
+    }
+   ]
+  },
+  {
+   "id": "faith-on-an-overwhelming-workday",
+   "autor": "Élder Hereth",
+   "area": "Porto Alegre — Mission Office",
+   "mes": "1998-07",
+   "ano": "1998",
+   "pt": {
+    "titulo": "Fé em um dia de trabalho sobrecarregado",
+    "area": "Porto Alegre — Escritório da missão",
+    "paragrafos": [
+     "Como secretário financeiro no escritório da missão, eu tinha muitas coisas para cuidar. Quando o Élder Hastings foi ajudar na nova missão em Santa Maria, fiquei responsável pelo meu trabalho, e as coisas começaram a ficar uma loucura.",
+     "A Síster Woodward queria deixar algumas coisas prontas antes de viajar. O Presidente Woodward precisava que eu escrevesse algumas cartas. Eu também tinha que preparar as coisas para os documentos de identidade dos missionários no dia seguinte. Naquela noite, fiquei muito irritado e não queria conversar com ninguém. Terminei quase tudo por volta das dez e quinze da noite. Foi um dos meus piores dias ali.",
+     "Outros dias trouxeram seus próprios problemas. O teto estava com goteiras. Havia reclamações, passagens de ônibus para comprar, um carro para levar ao conserto e documentos para organizar. Às vezes parecia que tudo precisava ser feito ao mesmo tempo.",
+     "Mas muitas coisas boas também haviam acontecido. Eu tinha visto a mão de Deus em pequenos milagres no escritório. Cheques que pareciam estar perdidos para sempre apareceram em cima do armário. O cartão bancário da Missão Santa Maria foi encontrado no meio dos papéis da minha mesa. Em meio a todo o trabalho, percebi essas pequenas coisas.",
+     "Alguns dias depois, escrevi sobre outra noite difícil: ‘Minha cabeça estava esgotada, e passei a noite toda de mau humor. Mas o Élder V. Fernandes manteve a calma e uma boa atitude. Isso me impressionou.’",
+     "Eu gostava muito de trabalhar com o Élder V. Fernandes. Ele havia se tornado um dos meus melhores amigos na missão. Tinha me ajudado muito.",
+     "Sua paciência era mais uma coisa boa que eu podia enxergar no meio de um dia difícil. Quando eu tinha dificuldade para manter uma boa atitude, ele mantinha a dele.",
+     "Ainda havia trabalho a fazer. Mas também havia pequenos milagres para perceber e um amigo ao meu lado que me ensinava pelo exemplo."
+    ]
+   },
+   "en": {
+    "titulo": "Faith on an Overwhelming Workday",
+    "area": null,
+    "paragrafos": [
+     "Serving as the financial secretary in the mission office, I had a lot of things to keep track of. When Elder Hastings left to help with the new mission in Santa Maria, I was left to do my work, and it started to get crazy.",
+     "Sister Woodward wanted to get things done before leaving. President Woodward needed some letters written. I also had to get things ready for missionary identification documents the next day. That night, I felt really irritable and didn’t want to talk to anybody. I got done with almost everything at about 10:15 p.m. It was one of my worst days there.",
+     "Other days brought their own problems. Our ceiling was leaking. There were complaints, bus passes to buy, a car to get fixed, and paperwork to put in order. Sometimes it seemed like everything needed to be done at once.",
+     "But a lot of good things had happened, too. I had seen the hand of God in little miracles around the office. Checks that seemed to be eternally missing turned up on the cabinet. The bank card for the Santa Maria Mission was found mixed in the papers on my desk. In the middle of all the work, I noticed those little things.",
+     "A few days later, I wrote about another hard evening: ‘My brain was fried and I had a really bad attitude all night. But Elder V. Fernandes kept his cool and a good attitude. It amazed me.’",
+     "I had a great time working together with Elder V. Fernandes. He had come to be one of my best friends on the mission. He had helped me out a lot.",
+     "His patience was another good thing I could see in the middle of a difficult day. When I was struggling to keep a good attitude, he kept his.",
+     "There was still work to do. But there were also little miracles to notice and a friend beside me who was teaching me by his example."
+    ]
+   },
+   "diario": true,
+   "tags": [
+    {
+     "type": "area",
+     "id": "porto alegre 1"
+    },
+    {
+     "type": "zone",
+     "id": "moinhos de vento"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "e-v-fernandes-1997-04"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hastings-1997-03"
+    }
+   ]
+  },
+  {
+   "id": "learning-to-listen-before-leading",
+   "autor": "Élder Hereth",
+   "area": "Novo Hamburgo",
+   "mes": "1999-07",
+   "ano": "1999",
+   "pt": {
+    "titulo": "Aprendendo a ouvir antes de liderar",
+    "area": null,
+    "paragrafos": [
+     "Durante meus últimos três meses em Novo Hamburgo, fizemos exposições nas praças a cada duas semanas. Nas primeiras vezes, levamos algumas gravuras grandes e as colocamos em cavaletes. Abordávamos as pessoas e perguntávamos se gostariam de ouvir uma mensagem.",
+     "A maioria recusava, mas sempre havia algumas pessoas com muito interesse. Essas pessoas faziam tudo valer a pena.",
+     "Em uma reunião de líderes missionários, tivemos a ideia de ir a um parque, subir em um caixote e pregar.",
+     "Os missionários brasileiros do nosso grupo foram contra. Disseram que alguém jogaria pedras em nós.",
+     "Perguntei a eles o que deveríamos fazer.",
+     "Eles começaram a explicar uma maneira melhor de encontrar pessoas que quisessem ouvir nossa mensagem. Deixei as missionárias responsáveis pela atividade.",
+     "Juntamos algumas revistas antigas da Igreja, exemplares da proclamação sobre a família, livretos para os jovens e exemplares do Livro de Mórmon. Fomos à praça, montamos uma mesa e começamos a distribuir publicações gratuitamente e a anotar os endereços das pessoas.",
+     "Havia muito mais gente interessada.",
+     "As missionárias tinham um jeito de fazer as coisas acontecerem e de fazê-las bem. Eu gostaria que nós, élderes, tivéssemos a mesma visão que elas.",
+     "No voo de volta para casa, pensei no que havia aprendido na missão. Uma dessas lições foi a importância de trabalhar em equipe. Não onde servimos, mas como servimos. Somos todos diferentes. Quando alguém se sai bem, todos nos alegramos. Quando alguém precisa de ajuda, todos ajudamos.",
+     "Naquele dia na praça, ouvir os outros nos mostrou uma maneira melhor de trabalhar juntos."
+    ]
+   },
+   "en": {
+    "titulo": "Learning to Listen Before Leading",
+    "area": null,
+    "paragrafos": [
+     "During my last three months in Novo Hamburgo, we held public displays in the town squares once every other week. The first times, we brought a few big pictures and put them on easels. We would stop people and ask if they wanted to hear a message.",
+     "A majority turned us down, but there were always a few who had a lot of interest. Those people made it all worth it.",
+     "At a meeting of missionary leaders, we got the idea to go to a park, stand on a soapbox, and preach.",
+     "The Brazilian missionaries in our group were against this. They said someone would throw rocks at us.",
+     "I asked them what we should do.",
+     "They began to explain a better way to find people who wanted to hear our message. I put the sister missionaries in charge.",
+     "We gathered up some old Church magazines, copies of the proclamation on the family, youth pamphlets, and copies of the Book of Mormon. We went to the square, set up a table, and started giving away free literature and getting people’s addresses.",
+     "There were a lot more people interested.",
+     "The sisters had a way of getting things done and doing them well. I wished we elders would have the same vision as the sisters.",
+     "On the flight home, I thought about what I had learned on my mission. One of those lessons was the importance of working as a team. Not where we serve, but how. We are all different. When someone does well, we all rejoice. When someone needs help, we all help out.",
+     "That day in the square, listening to the others gave us a better way to work together."
+    ]
+   },
+   "diario": true,
+   "tags": [
+    {
+     "type": "area",
+     "id": "guarani"
+    },
+    {
+     "type": "zone",
+     "id": "novo hamburgo"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
+  },
+  {
+   "id": "the-goodbye-that-helped-me-see",
+   "autor": "Élder Hereth",
+   "area": "Novo Hamburgo",
+   "mes": "1999-08",
+   "ano": "1999",
+   "pt": {
+    "titulo": "A despedida que me ajudou a enxergar",
+    "area": null,
+    "paragrafos": [
+     "Na noite anterior à minha partida de Novo Hamburgo, ensinamos a Luciano uma lição para novos membros da Igreja. Depois, ele nos acompanhou até nosso apartamento, e nos despedimos.",
+     "Ele me agradeceu por ensiná-lo e pela confiança que eu tinha nas coisas que ensinava. Disse que foi por minha causa que ouviu as lições e se tornou membro da Igreja, por causa do exemplo que eu havia dado a ele.",
+     "Conhecemos Luciano enquanto conversávamos com as pessoas na praça. O Élder Glad e eu ficamos muito animados. Ele foi à igreja e gostou muito da reunião em que os membros compartilharam seus testemunhos. Lá também encontrou um amigo, Igor, que era membro da Igreja.",
+     "Naquela semana, fomos visitá-lo e ensinamos uma lição com um membro da congregação que ajudava a coordenar o trabalho missionário. Foi muito bom ter um membro conosco. Ele ajudou a esclarecer muitas dúvidas sobre o que significa ser membro da Igreja.",
+     "No domingo do batismo de Luciano, chegamos à igreja e ele ainda não estava lá. Não fiquei preocupado. Ele apareceu logo depois do início da reunião.",
+     "O batismo foi muito bom. A filha do bispo cantou um número musical, e foi uma sensação muito boa batizar novamente. Depois, escrevi que precisávamos ajudá-lo a permanecer firme na Igreja e a continuar fortalecendo seu testemunho.",
+     "Agora eu estava indo embora, e ele nos acompanhava para casa pela última vez.",
+     "Foi muito bom ouvir seu agradecimento. É bom receber um agradecimento pelo trabalho que estamos fazendo. Agora eu sabia por que devemos agradecer ao Senhor por tudo o que Ele fez por nós.",
+     "Disse a Luciano que havia sido um prazer fazer parte de sua conversão. Disse que escreveria para ele.",
+     "Foi triste ir embora, mas me senti muito bem ao saber que Deus havia me dado o privilégio de ensinar e batizar Luciano."
+    ]
+   },
+   "en": {
+    "titulo": "The Goodbye That Helped Me See",
+    "area": null,
+    "paragrafos": [
+     "The night before I left Novo Hamburgo, we taught Luciano a lesson for new members of the Church. Afterward, he walked us to our apartment, and we said goodbye to each other.",
+     "He thanked me for teaching him and having confidence in the things I was teaching. He told me that it was because of me that he had heard the lessons and joined the Church, because of the example I had given him.",
+     "We had first met Luciano while talking to people in the town square. Elder Glad and I were really excited. He came to church and really enjoyed the meeting where members shared their testimonies. He also met a friend of his there, Igor, who was a member of the Church.",
+     "That week, we went by and taught him with a member of the congregation who helped coordinate missionary work. It was great to have a member along. He helped resolve many concerns about what membership in the Church means.",
+     "On the Sunday of Luciano’s baptism, we got to church and he wasn’t there. I didn’t get worried. He showed up right after the start of the meeting.",
+     "The baptism went really well. The bishop’s daughter sang a musical number, and it was a great feeling to baptize again. Afterward, I wrote that we needed to make sure he stayed strong in the Church and continued to grow in his testimony.",
+     "Now I was leaving, and he was walking us home for the last time.",
+     "I felt really good hearing his thanks. It’s good to be thanked for doing the work you have been doing. Now I knew why we should thank the Lord for everything He has done for us.",
+     "I told Luciano it was my pleasure to be a part of his conversion. I told him that I would write.",
+     "It was sad to leave, but I felt so good knowing that God had given me the privilege to teach and baptize Luciano."
+    ]
+   },
+   "diario": true,
+   "tags": [
+    {
+     "type": "area",
+     "id": "guarani"
+    },
+    {
+     "type": "zone",
+     "id": "novo hamburgo"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "e-glad-1999-03"
+    }
+   ]
+  }
+ ]
 }

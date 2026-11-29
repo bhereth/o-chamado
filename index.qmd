@@ -16,14 +16,14 @@ title: ""
 ```{=html}
 <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4500">
   <div class="carousel-inner">
-    <div class="carousel-item active"><img src="images/escritorio.png" class="d-block w-100" alt="Escritório da missão"></div>
-    <div class="carousel-item"><img src="images/marau.png" class="d-block w-100" alt="Marau"></div>
-    <div class="carousel-item"><img src="images/santarosa.png" class="d-block w-100" alt="Santa Rosa"></div>
-    <div class="carousel-item"><img src="images/tramandai.png" class="d-block w-100" alt="Tramandaí"></div>
-    <div class="carousel-item"><img src="images/cruzalta.png" class="d-block w-100" alt="Cruz Alta"></div>
-    <div class="carousel-item"><img src="images/santoangelo.png" class="d-block w-100" alt="Santo Ângelo"></div>
-    <div class="carousel-item"><img src="images/capaodacanoa.png" class="d-block w-100" alt="Capão da Canoa"></div>
-    <div class="carousel-item"><img src="images/vacaria.png" class="d-block w-100" alt="Vacaria"></div>
+    <div class="carousel-item active"><img src="fotos/escritorio.png" class="d-block w-100" alt="Escritório da missão"></div>
+    <div class="carousel-item"><img src="fotos/marau.png" class="d-block w-100" alt="Marau"></div>
+    <div class="carousel-item"><img src="fotos/santarosa.png" class="d-block w-100" alt="Santa Rosa"></div>
+    <div class="carousel-item"><img src="fotos/tramandai.png" class="d-block w-100" alt="Tramandaí"></div>
+    <div class="carousel-item"><img src="fotos/cruzalta.png" class="d-block w-100" alt="Cruz Alta"></div>
+    <div class="carousel-item"><img src="fotos/santoangelo.png" class="d-block w-100" alt="Santo Ângelo"></div>
+    <div class="carousel-item"><img src="fotos/capaodacanoa.png" class="d-block w-100" alt="Capão da Canoa"></div>
+    <div class="carousel-item"><img src="fotos/vacaria.png" class="d-block w-100" alt="Vacaria"></div>
   </div>
   <div class="carousel-nav">
     <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
@@ -158,9 +158,6 @@ document.querySelectorAll("#missao [data-svg]").forEach(function (el) {
 
 ```
 
-```{ojs}
-galeriaSecao("missao")
-```
 :::
 
 :::: {.band .column-screen .section-muted #areas}
@@ -415,6 +412,7 @@ dialogos = {
       <div class="dlg-corpo">
         <div class="dlg-acoes">
           ${p.id ? botaoFotosTag("missionary", p.id, x ? `${x.titulo} ${x.plaqueta}` : nomeCompleto(p.n), true) : ""}
+          ${p.id ? botaoHistoriasTag("missionary", p.id, x ? `${x.titulo} ${x.plaqueta}` : nomeCompleto(p.n)) : ""}
           ${ap.length ? htl.html`<button type="button" class="pill dlg-acao" onclick=${() => verJornada(chavePessoa(p))}><i class="bi bi-signpost-2" aria-hidden="true"></i><span>${T("Ver a jornada no mapa", "See the journey on the map")}</span></button>` : ""}
         </div>
         ${ap.length ? tabelaPessoa(ap) : htl.html`<p class="busca-hint">${T("Não aparece nos Quadros do Presidente.", "Not on any President’s Board.")}</p>`}
@@ -464,7 +462,7 @@ dialogos = {
     const meta = htl.html`<div class="meta">${T(h.zonas.length > 1 ? "Zonas" : "Zona", h.zonas.length > 1 ? "Zones" : "Zone")}: ${zonas} · ${nPessoas} ${T("missionários", "missionaries")}</div>`;
     mostrarDialogo(htl.html`${topoDialogo(h.nome, meta)}
       <div class="dlg-corpo">
-        <div class="dlg-acoes">${botaoFotosTag("area", chaveArea(a.nome, z.nome), h.nome, true)}</div>
+        <div class="dlg-acoes">${botaoFotosTag("area", chaveArea(a.nome, z.nome), h.nome, true)}${botaoHistoriasTag("area", chaveArea(a.nome, z.nome), h.nome)}</div>
         <table class="historico-table historico-area">
           <thead><tr><th>${T("Quando", "When")}</th><th colspan=${nCol}>${T("Dupla", "Companionship")}</th></tr></thead>
           <tbody>${linhasCols.map(({ r, cols }) => linhaHistoricoArea(periodo(r), cols, snapIdx >= r.ini && snapIdx <= r.fim))}</tbody>
@@ -792,9 +790,6 @@ viewof buscaArea = htl.html`<input type="search" id="busca-area" class="form-con
 ```
 :::
 
-```{ojs}
-galeriaSecao("areas")
-```
 :::
 ::::
 
@@ -980,8 +975,8 @@ mesesDe = a => a === 1997 ? [7, 8, 9, 10, 11, 12] : a === 2000 ? [1, 2, 3, 4, 5,
 ```{ojs}
 {
   const pill = (label, active, onclick) => htl.html`<button class=${active ? "pill active" : "pill"} onclick=${onclick}>${label}</button>`;
-  // Months with a photo in data/fotos.csv get a small camera icon.
-  const comFoto = new Set(catalogoFotos.fotos.filter(f => f.secao === "missionarios" && f.mes).map(f => f.mes));
+  // Months with an arrival:AAAA-MM or departure:AAAA-MM photo in data/fotos.csv get a small camera icon.
+  const comFoto = new Set(["arrival", "departure"].flatMap(t => Object.keys(catalogoFotos.porTag?.[t] ?? {})));
   // Previous / next month across years (July 1997 – July 2000).
   const todos = [1997, 1998, 1999, 2000].flatMap(a => mesesDe(a).map(m => [a, m]));
   const i = todos.findIndex(([a, m]) => a === anoSel && m === mesSel);
@@ -1020,8 +1015,9 @@ mesesDe = a => a === 1997 ? [7, 8, 9, 10, 11, 12] : a === 2000 ? [1, 2, 3, 4, 5,
           onclick=${() => abrirPessoa({ id: idDe(m), n: `${m["Título"][0]} ${m.Plaqueta}` })}>${m["Título"]} ${m.Plaqueta}</button><span class="tag">${nacionalidade(m.Nacionalidade)}</span></li>`)}</ul>`
       : htl.html`<p class="missionary-empty">${vazio}</p>`}
   </div>`;
-  // Photos from the catalog (data/fotos.json) that belong to this month.
-  const fotos = catalogoFotos.fotos.filter(f => f.secao === "missionarios" && f.mes === `${anoSel}-${String(mesSel).padStart(2, "0")}`);
+  // Photos tagged arrival:AAAA-MM or departure:AAAA-MM for this month.
+  const chaveSel = `${anoSel}-${String(mesSel).padStart(2, "0")}`;
+  const fotos = [...new Set([...fotosDaTag("arrival", chaveSel), ...fotosDaTag("departure", chaveSel)])];
   return htl.html`<div>
     <div class="missionary-board">
       ${panel(ch, "panel-chegadas", "bi-airplane-fill", T("Chegadas", "Arrivals"), T("Nenhuma chegada neste mês.", "No arrivals this month."))}
@@ -1609,9 +1605,6 @@ viewof mapaJornada = {
 </p>
 ```
 
-```{ojs}
-galeriaSecao("missionarios")
-```
 :::
 ::::
 
@@ -1626,23 +1619,23 @@ galeriaSecao("missionarios")
 ```{=html}
 <div class="templo">
   <div class="templo-foto">
-    <img src="images/templo.jpg" alt="Templo de Porto Alegre Brasil">
+    <img src="fotos/templo.jpg" alt="Templo de Porto Alegre Brasil">
     <span class="credito"><span class="lang-pt">Foto</span><span class="lang-en">Photo</span>: <a href="https://commons.wikimedia.org/wiki/File:Templo_de_Porto_Alegre_(16_November_2008).jpg" target="_blank" rel="noopener">Ricardo630</a>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/3.0/deed.pt_BR" target="_blank" rel="noopener">CC BY 3.0</a></span>
     <div class="templo-galeria">
       <figure>
-        <img src="images/templo-obra-cidade.jpg" alt="Obra do Templo de Porto Alegre, com andaimes e blocos, e a cidade ao fundo" loading="lazy">
+        <img src="fotos/templo-obra-cidade.jpg" alt="Obra do Templo de Porto Alegre, com andaimes e blocos, e a cidade ao fundo" loading="lazy">
         <figcaption><span class="lang-pt">A obra no alto do morro, com a cidade ao fundo.</span><span class="lang-en">The construction site on the hill, with the city beyond.</span></figcaption>
       </figure>
       <figure>
-        <img src="images/templo-obra-placa.jpg" alt="O Élder Hereth diante do tapume e das placas da obra do Templo de Porto Alegre" loading="lazy">
+        <img src="fotos/templo-obra-placa.jpg" alt="O Élder Hereth diante do tapume e das placas da obra do Templo de Porto Alegre" loading="lazy">
         <figcaption><span class="lang-pt">O Élder Hereth diante do tapume e das placas da obra.</span><span class="lang-en">Elder Hereth in front of the construction fence and signs.</span></figcaption>
       </figure>
       <figure>
-        <img src="images/templo-pronto.jpg" alt="Templo de Porto Alegre Brasil pronto, num dia de céu azul" loading="lazy">
+        <img src="fotos/templo-pronto.jpg" alt="Templo de Porto Alegre Brasil pronto, num dia de céu azul" loading="lazy">
         <figcaption><span class="lang-pt">O templo pronto.</span><span class="lang-en">The finished temple.</span></figcaption>
       </figure>
       <figure>
-        <img src="images/templo-noite.jpg" alt="Templo de Porto Alegre Brasil iluminado à noite" loading="lazy">
+        <img src="fotos/templo-noite.jpg" alt="Templo de Porto Alegre Brasil iluminado à noite" loading="lazy">
         <figcaption><span class="lang-pt">O templo iluminado à noite.</span><span class="lang-en">The temple lit up at night.</span></figcaption>
       </figure>
       <p class="credito templo-galeria-credito"><span class="lang-pt">Fotos: cortesia do Élder Hereth</span><span class="lang-en">Photos courtesy of Elder Hereth</span></p>
@@ -1663,9 +1656,6 @@ galeriaSecao("missionarios")
 </div>
 ```
 
-```{ojs}
-galeriaSecao("templo")
-```
 
 ```{=html}
 <div class="reunion-tour" id="video-abertura-terra">
@@ -1728,9 +1718,6 @@ jornalUrl = j => "o-chamado-newsletters/" + encodeURIComponent(j.arquivo)
 </div>
 ```
 
-```{ojs}
-galeriaSecao("jornais")
-```
 :::
 ::::
 
@@ -1777,7 +1764,10 @@ abrirGaleriaFotos = (fotos, nome, inicio = 0) => {
     imagem.alt = T(f.pt, f.en) || T(`Foto ${atual + 1}`, `Photo ${atual + 1}`);
     legenda.replaceChildren(T(f.pt, f.en),
       f.mes ? htl.html`<span class="photo-tag-date">${fmtYM(f.mes)}</span>` : "",
-      htl.html`<span class="credito">${f.link ? htl.html`<a href=${f.link} target="_blank" rel="noopener">${T(f.credito[0], f.credito[1])}</a>` : T(f.credito[0], f.credito[1])}</span>`);
+      htl.html`<span class="credito">${f.link ? htl.html`<a href=${f.link} target="_blank" rel="noopener">${T(f.credito[0], f.credito[1])}</a>` : T(f.credito[0], f.credito[1])}</span>`,
+      // A photo tagged story:<id> links to that story.
+      ...(f.tags ?? []).filter(t => t.type === "story").map(t => historiasDados.historias.find(h => h.id === t.id)).filter(Boolean).map(h =>
+        htl.html`<button type="button" class="photo-story-link" onclick=${() => abrirHistorias([h.id])}><i class="bi bi-book" aria-hidden="true"></i> ${T("Ler a história", "Read the story")}: ${textoHistoria(h).titulo}</button>`));
     legenda.scrollTop = 0;
     contador.textContent = `${atual + 1} ${T("de", "of")} ${fotos.length}`;
   };
@@ -1802,16 +1792,6 @@ botaoFotosTag = (tipo, id, nome, texto = false, mes = null) => {
   const classe = texto ? "pill dlg-acao" : "photo-tag-button";
   const icone = texto ? "bi bi-camera" : "bi bi-camera-fill";
   return htl.html`<button type="button" class=${classe} title=${label} aria-label=${label} onclick=${e => { e.preventDefault(); e.stopPropagation(); abrirGaleriaFotos(fotos, nome); }}><i class=${icone} aria-hidden="true"></i>${texto ? htl.html`<span>${T("Fotos", "Photos")} (${n})</span>` : ""}</button>`;
-}
-// Photos from data/fotos.csv marked for a section (na_secao = sim), shown at the end of that section.
-galeriaSecao = secao => {
-  const l = catalogoFotos.fotos.filter(f => f.secao === secao && f.naSecao && !f.mes);
-  if (!l.length) return htl.html`<span class="galeria-vazia"></span>`;
-  return htl.html`<div class="galeria-secao">${l.map(f => htl.html`<div class="galeria-item">
-    <img src=${f.src} alt=${T(f.pt, f.en)} loading="lazy">
-    <p class="galeria-legenda">${T(f.pt, f.en)}
-      <span class="credito">${f.link ? htl.html`<a href=${f.link} target="_blank" rel="noopener">${T(f.credito[0], f.credito[1])}</a>` : T(f.credito[0], f.credito[1])}</span></p>
-  </div>`)}</div>`;
 }
 ordemFotos = {
   const l = [...catalogoFotos.fotos];
@@ -1872,21 +1852,58 @@ ordemFotos = {
 :::
 
 ```{ojs}
+// Stories (data/historias.json, built from historias/*.json and *.md). Each has pt and/or en text,
+// and tags like photos (area:, zone:, missionary:); a photo joins a story with story:<id> in fotos.csv.
 historiasDados = FileAttachment("data/historias.json").json()
+historiasDaTag = (tipo, id) => historiasDados.historias.filter(h => h.tags.some(t => t.type === tipo && t.id === id))
+// The story in the reader's language, falling back to the other one.
+textoHistoria = h => (idioma === "en" ? h.en ?? h.pt : h.pt ?? h.en)
+// Closes any open window, opens the given stories in the Stories section and scrolls to the first.
+abrirHistorias = ids => {
+  document.querySelectorAll("dialog[open]").forEach(d => d.close());
+  const els = ids.map(id => document.getElementById("historia-" + id)).filter(Boolean);
+  els.forEach(el => { el.open = true; });
+  els[0]?.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+// "Stories (n)" button for an area or missionary window; empty when there are none.
+botaoHistoriasTag = (tipo, id, nome) => {
+  const l = historiasDaTag(tipo, id);
+  if (!l.length) return "";
+  const label = T(`Ler ${l.length === 1 ? "a história" : `as ${l.length} histórias`}: ${nome}`, `Read ${l.length === 1 ? "the story" : `the ${l.length} stories`}: ${nome}`);
+  return htl.html`<button type="button" class="pill dlg-acao" title=${label} aria-label=${label} onclick=${e => { e.preventDefault(); e.stopPropagation(); abrirHistorias(l.map(h => h.id)); }}><i class="bi bi-book" aria-hidden="true"></i><span>${T("Histórias", "Stories")} (${l.length})</span></button>`;
+}
 ```
 
 ```{ojs}
-// Stories from historias/*.md: a card per story that opens to read.
+// A card per story that opens to read, oldest first, with its photos and a note on its source.
 {
   const l = historiasDados.historias;
-  const corpo = h => htl.html`<div class="historia-texto" lang=${h.idioma}>${h.paragrafos.map(p => { const el = htl.html`<p></p>`; el.innerHTML = p; return el; })}</div>`;
-  const meta = h => [h.autor, h.area, h.ano].filter(Boolean).join(" · ");
-  const outraLingua = h => (idioma === "en" && h.idioma === "pt") ? " (in Portuguese)" : (idioma === "pt" && h.idioma === "en") ? " (em inglês)" : "";
+  const corpo = (h, t) => htl.html`<div class="historia-texto" lang=${t === h.en ? "en" : "pt-BR"}>${t.paragrafos.map(p => { const el = htl.html`<p></p>`; el.innerHTML = p; return el; })}</div>`;
+  const quando = h => h.mes ? fmtMesAno({ ano: +h.mes.slice(0, 4), mes: +h.mes.slice(5, 7) }) : h.ano;
+  // Authors are stored by mission name in Portuguese ("Élder Hereth"); English drops the accent.
+  const autor = h => T(h.autor, h.autor.replace(/^Élder\b/, "Elder").replace(/^Síster\b/, "Sister"));
+  const meta = (h, t) => [autor(h), t.area || h.area, quando(h)].filter(Boolean).join(" · ");
+  const outraLingua = h => (idioma === "en" && !h.en) ? " (in Portuguese)" : (idioma === "pt" && !h.pt) ? " (em inglês)" : "";
+  const fotos = (h, t) => {
+    const lista = fotosDaTag("story", h.id);
+    if (!lista.length) return "";
+    return htl.html`<div class="historia-fotos">${lista.map((f, i) => {
+      const titulo = T(f.pt, f.en) || T(`Foto ${i + 1}`, `Photo ${i + 1}`);
+      return htl.html`<button type="button" class="fotos-miniatura" aria-label=${T("Ampliar: ", "Enlarge: ") + titulo} onclick=${() => abrirGaleriaFotos(lista, t.titulo, i)}>
+        <img src=${f.src} alt=${titulo} loading="lazy" decoding="async">
+      </button>`;
+    })}</div>`;
+  };
   return l.length
-    ? htl.html`<div class="historias-lista">${l.map(h => htl.html`<details class="historia">
-        <summary><span class="historia-titulo">${h.titulo}</span><span class="historia-meta">${meta(h)}${outraLingua(h)}</span></summary>
-        ${corpo(h)}
-      </details>`)}</div>`
+    ? htl.html`<div class="historias-lista">${l.map(h => {
+        const t = textoHistoria(h);
+        return htl.html`<details class="historia" id=${"historia-" + h.id}>
+          <summary><span class="historia-titulo">${t.titulo}</span><span class="historia-meta">${meta(h, t)}${outraLingua(h)}</span></summary>
+          ${fotos(h, t)}
+          ${corpo(h, t)}
+          ${h.diario ? htl.html`<p class="historia-fonte"><i class="bi bi-journal-text" aria-hidden="true"></i> ${T("Adaptado do diário de missão do autor.", "Adapted from the author’s mission journal.")}</p>` : ""}
+        </details>`;
+      })}</div>`
     : htl.html`<p class="historias-vazio">${T("Ainda não há histórias publicadas. Que tal mandar a primeira?", "No stories yet. Why not send the first one?")}</p>`;
 }
 ```
@@ -1903,9 +1920,6 @@ historiasDados = FileAttachment("data/historias.json").json()
     <a class="email-btn" href=${href}><i class="bi bi-envelope"></i> ${T("Mandar uma história", "Send a story")}</a>
   </div>`;
 }
-```
-```{ojs}
-galeriaSecao("historias")
 ```
 
 :::
@@ -1936,9 +1950,6 @@ galeriaSecao("historias")
 <p class="credito-video"><i class="bi bi-camera-video"></i> <span class="lang-pt">Vídeo: cortesia do Élder George</span><span class="lang-en">Video courtesy of Elder George</span></p>
 ```
 
-```{ojs}
-galeriaSecao("reencontros")
-```
 :::
 ::::
 
@@ -1949,7 +1960,7 @@ galeriaSecao("reencontros")
 
 ```{=html}
 <div class="woodwards-foto">
-  <img src="images/woodwards.jpg" alt="Sally e Arlan Woodward">
+  <img src="fotos/woodwards.jpg" alt="Sally e Arlan Woodward">
   <span class="credito"><span class="lang-pt">Foto</span><span class="lang-en">Photo</span>: <a href="https://www.thechurchnews.com/2007/11/17/23232387/missionary-training-center-presidents-4/" target="_blank" rel="noopener">Church News, 2007</a></span>
 </div>
 ```
@@ -1960,9 +1971,6 @@ galeriaSecao("reencontros")
 [Presidiram a Missão Brasil Porto Alegre Norte de julho de 1997 a julho de 2000. Em 2007 voltaram ao Brasil para presidir o Centro de Treinamento Missionário.]{.lang-pt}[Presided over the Brazil Porto Alegre North Mission, July 1997 – July 2000. In 2007 they returned to Brazil to preside over the Missionary Training Center.]{.lang-en}
 :::
 
-```{ojs}
-galeriaSecao("woodwards")
-```
 
 :::
 
@@ -1999,15 +2007,12 @@ galeriaSecao("woodwards")
 :::
 
 
-```{ojs}
-galeriaSecao("contato")
-```
 :::
 
 ::: {.column-screen}
 ```{=html}
 <div class="pampa-foto">
-  <img src="images/serra-canela.jpg" alt="Mata de araucárias numa encosta da Serra Gaúcha, em Canela" style="object-position: 50% 62%">
+  <img src="fotos/serra-canela.jpg" alt="Mata de araucárias numa encosta da Serra Gaúcha, em Canela" style="object-position: 50% 62%">
   <span class="credito-campos"><span class="lang-pt">Foto</span><span class="lang-en">Photo</span>: <a href="https://commons.wikimedia.org/wiki/File:Paisagem_Natura_de_Canela.jpg" target="_blank" rel="noopener">Cesar Vieira</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
 </div>
 ```

@@ -2,7 +2,7 @@
  "geradoDe": "data/fotos.csv (não edite este arquivo; edite a planilha)",
  "fotos": [
   {
-   "src": "images/escritorio.png",
+   "src": "fotos/escritorio.png",
    "pt": "O escritório da missão, em Porto Alegre.",
    "en": "The mission office in Porto Alegre.",
    "credito": [
@@ -10,18 +10,11 @@
     "Photo courtesy of Elder George"
    ],
    "link": null,
-   "onde": [
-    "#",
-    "Início da página",
-    "Top of the page"
-   ],
-   "secao": "inicio",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/marau.png",
+   "src": "fotos/marau.png",
    "pt": "Marau.",
    "en": "Marau.",
    "credito": [
@@ -29,13 +22,6 @@
     "Photo courtesy of Elder George"
    ],
    "link": null,
-   "onde": [
-    "#",
-    "Início da página",
-    "Top of the page"
-   ],
-   "secao": "inicio",
-   "naSecao": false,
    "mes": null,
    "tags": [
     {
@@ -45,7 +31,7 @@
    ]
   },
   {
-   "src": "images/santarosa.png",
+   "src": "fotos/santarosa.png",
    "pt": "Santa Rosa.",
    "en": "Santa Rosa.",
    "credito": [
@@ -53,13 +39,6 @@
     "Photo courtesy of Elder George"
    ],
    "link": null,
-   "onde": [
-    "#",
-    "Início da página",
-    "Top of the page"
-   ],
-   "secao": "inicio",
-   "naSecao": false,
    "mes": null,
    "tags": [
     {
@@ -69,7 +48,7 @@
    ]
   },
   {
-   "src": "images/tramandai.png",
+   "src": "fotos/tramandai.png",
    "pt": "Tramandaí.",
    "en": "Tramandaí.",
    "credito": [
@@ -77,18 +56,11 @@
     "Photo courtesy of Elder George"
    ],
    "link": null,
-   "onde": [
-    "#",
-    "Início da página",
-    "Top of the page"
-   ],
-   "secao": "inicio",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/cruzalta.png",
+   "src": "fotos/cruzalta.png",
    "pt": "Cruz Alta.",
    "en": "Cruz Alta.",
    "credito": [
@@ -96,18 +68,11 @@
     "Photo courtesy of Elder George"
    ],
    "link": null,
-   "onde": [
-    "#",
-    "Início da página",
-    "Top of the page"
-   ],
-   "secao": "inicio",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/santoangelo.png",
+   "src": "fotos/santoangelo.png",
    "pt": "Santo Ângelo.",
    "en": "Santo Ângelo.",
    "credito": [
@@ -115,18 +80,11 @@
     "Photo courtesy of Elder George"
    ],
    "link": null,
-   "onde": [
-    "#",
-    "Início da página",
-    "Top of the page"
-   ],
-   "secao": "inicio",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/capaodacanoa.png",
+   "src": "fotos/capaodacanoa.png",
    "pt": "Capão da Canoa.",
    "en": "Capão da Canoa.",
    "credito": [
@@ -134,18 +92,11 @@
     "Photo courtesy of Elder George"
    ],
    "link": null,
-   "onde": [
-    "#",
-    "Início da página",
-    "Top of the page"
-   ],
-   "secao": "inicio",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/vacaria.png",
+   "src": "fotos/vacaria.png",
    "pt": "Vacaria.",
    "en": "Vacaria.",
    "credito": [
@@ -153,13 +104,6 @@
     "Photo courtesy of Elder George"
    ],
    "link": null,
-   "onde": [
-    "#",
-    "Início da página",
-    "Top of the page"
-   ],
-   "secao": "inicio",
-   "naSecao": false,
    "mes": null,
    "tags": [
     {
@@ -169,7 +113,7 @@
    ]
   },
   {
-   "src": "images/templo.jpg",
+   "src": "fotos/templo.jpg",
    "pt": "O Templo de Porto Alegre Brasil (2008).",
    "en": "The Porto Alegre Brazil Temple (2008).",
    "credito": [
@@ -177,18 +121,11 @@
     "Photo: Ricardo630, Wikimedia Commons, CC BY 3.0"
    ],
    "link": "https://commons.wikimedia.org/wiki/File:Templo_de_Porto_Alegre_(16_November_2008).jpg",
-   "onde": [
-    "#templo",
-    "Templo",
-    "Temple"
-   ],
-   "secao": "templo",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/templo-obra-cidade.jpg",
+   "src": "fotos/templo-obra-cidade.jpg",
    "pt": "A obra do templo no alto do morro, com a cidade ao fundo.",
    "en": "The temple construction site on the hill, with the city beyond.",
    "credito": [
@@ -196,13 +133,6 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#templo",
-    "Templo",
-    "Temple"
-   ],
-   "secao": "templo",
-   "naSecao": false,
    "mes": null,
    "tags": [
     {
@@ -212,7 +142,7 @@
    ]
   },
   {
-   "src": "images/templo-obra-placa.jpg",
+   "src": "fotos/templo-obra-placa.jpg",
    "pt": "O Élder Hereth diante do tapume e das placas da obra do templo.",
    "en": "Elder Hereth in front of the temple construction fence and signs.",
    "credito": [
@@ -220,13 +150,6 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#templo",
-    "Templo",
-    "Temple"
-   ],
-   "secao": "templo",
-   "naSecao": false,
    "mes": null,
    "tags": [
     {
@@ -236,7 +159,7 @@
    ]
   },
   {
-   "src": "images/templo-pronto.jpg",
+   "src": "fotos/templo-pronto.jpg",
    "pt": "O templo pronto em 2001.",
    "en": "The finished temple in 2001.",
    "credito": [
@@ -244,13 +167,6 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#templo",
-    "Templo",
-    "Temple"
-   ],
-   "secao": "templo",
-   "naSecao": false,
    "mes": null,
    "tags": [
     {
@@ -260,7 +176,7 @@
    ]
   },
   {
-   "src": "images/templo-noite.jpg",
+   "src": "fotos/templo-noite.jpg",
    "pt": "O templo iluminado à noite em 2001.",
    "en": "The temple lit up at night in 2001.",
    "credito": [
@@ -268,13 +184,6 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#templo",
-    "Templo",
-    "Temple"
-   ],
-   "secao": "templo",
-   "naSecao": false,
    "mes": null,
    "tags": [
     {
@@ -284,7 +193,7 @@
    ]
   },
   {
-   "src": "images/woodwards.jpg",
+   "src": "fotos/woodwards.jpg",
    "pt": "Sally e Arlan Woodward.",
    "en": "Sally and Arlan Woodward.",
    "credito": [
@@ -292,18 +201,11 @@
     "Photo: Church News, 2007"
    ],
    "link": "https://www.thechurchnews.com/2007/11/17/23232387/missionary-training-center-presidents-4/",
-   "onde": [
-    "#woodwards",
-    "Os Woodward",
-    "The Woodwards"
-   ],
-   "secao": "woodwards",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/despedida-1999.jpg",
+   "src": "fotos/despedida-1999.jpg",
    "pt": "Despedida de agosto de 1999 na casa da missão, com o Presidente e a Síster Woodward.",
    "en": "August 1999 farewell at the mission home with President and Sister Woodward.",
    "credito": [
@@ -311,13 +213,6 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#missionarios",
-    "Chegadas e saídas, agosto de 1999",
-    "Arrivals and departures, August 1999"
-   ],
-   "secao": "missionarios",
-   "naSecao": false,
    "mes": "1999-08",
    "tags": [
     {
@@ -331,7 +226,7 @@
    ]
   },
   {
-   "src": "images/serra-canela.jpg",
+   "src": "fotos/serra-canela.jpg",
    "pt": "Mata de araucárias na Serra Gaúcha, em Canela.",
    "en": "Araucaria forest in the Serra Gaúcha, in Canela.",
    "credito": [
@@ -339,18 +234,11 @@
     "Photo: Cesar Vieira, Wikimedia Commons, CC BY-SA 4.0"
    ],
    "link": "https://commons.wikimedia.org/wiki/File:Paisagem_Natura_de_Canela.jpg",
-   "onde": [
-    "#contato",
-    "Contato",
-    "Contact"
-   ],
-   "secao": "contato",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/chegada-oct-1997.jpg",
+   "src": "fotos/chegada-oct-1997.jpg",
    "pt": "Chegada de outubro de 1997 na casa da missão, com o Presidente e a Síster Woodward.",
    "en": "October 1997 arrival at the mission home with President and Sister Woodward.",
    "credito": [
@@ -358,13 +246,6 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#missionarios",
-    "Chegadas e saídas, outubro de 1997",
-    "Arrivals and departures, October 1997"
-   ],
-   "secao": "missionarios",
-   "naSecao": false,
    "mes": "1997-10",
    "tags": [
     {
@@ -378,22 +259,15 @@
    ]
   },
   {
-   "src": "images/santa-rosa-hereth-dez-1997.jpg",
+   "src": "fotos/santa-rosa-hereth-dez-1997.jpg",
    "pt": "Festa de Natal com missionários de Cruzeiro e Santa Rosa, em dezembro de 1997",
-   "en": "Christmas Eve party with Cruzeiro and Santa Rosa missionaries em dezembro de 1997",
+   "en": "Christmas Eve party with Cruzeiro and Santa Rosa missionaries in December 1997",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
-   "mes": null,
+   "mes": "1997-12",
    "tags": [
     {
      "type": "area",
@@ -402,11 +276,15 @@
     {
      "type": "missionary",
      "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "story",
+     "id": "silent-night-in-two-languages"
     }
    ]
   },
   {
-   "src": "images/gramado-cafe-colonial-hereth.jpg",
+   "src": "fotos/gramado-cafe-colonial-hereth.jpg",
    "pt": "Café Colonial em Gramado com a zona Caxias do Sul.",
    "en": "Cafe Colonial in Gramado with Caxias do Sul Zone.",
    "credito": [
@@ -414,13 +292,6 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#areas",
-    "Áreas",
-    "Areas"
-   ],
-   "secao": "areas",
-   "naSecao": false,
    "mes": "1999-05",
    "tags": [
     {
@@ -438,26 +309,32 @@
    ]
   },
   {
-   "src": "images/e-hereth-oct-1997/314_948_APS_Film_004.jpg",
-   "pt": "",
-   "en": "",
+   "src": "fotos/e-hereth-oct-1997/314_948_APS_Film_004.jpg",
+   "pt": "Batismo em Porto Alegre Ala 1",
+   "en": "Baptism in Porto Alegre 1st Ward",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
-   "mes": null,
-   "tags": []
+   "mes": "1998-09",
+   "tags": [
+    {
+     "type": "area",
+     "id": "porto alegre 1"
+    },
+    {
+     "type": "zone",
+     "id": "moinhos de vento"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
-   "src": "images/e-hereth-oct-1997/314_948_APS_Film_005.jpg",
+   "src": "fotos/e-hereth-oct-1997/314_948_APS_Film_005.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -465,18 +342,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/314_948_APS_Film_021.jpg",
+   "src": "fotos/e-hereth-oct-1997/314_948_APS_Film_021.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -484,18 +354,24 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
-   "mes": null,
-   "tags": []
+   "mes": "1998-11",
+   "tags": [
+    {
+     "type": "area",
+     "id": "porto alegre 1"
+    },
+    {
+     "type": "zone",
+     "id": "moinhos de vento"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
-   "src": "images/e-hereth-oct-1997/314_948_APS_Film_022.jpg",
+   "src": "fotos/e-hereth-oct-1997/314_948_APS_Film_022.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -503,75 +379,95 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
-   "mes": null,
-   "tags": []
+   "mes": "1998-11",
+   "tags": [
+    {
+     "type": "area",
+     "id": "porto alegre 1"
+    },
+    {
+     "type": "zone",
+     "id": "moinhos de vento"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
-   "src": "images/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_006.jpg",
-   "pt": "",
-   "en": "",
+   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_006.jpg",
+   "pt": "Celebrando um aniversario depois da reunião de zona",
+   "en": "Celebrating a birthday after zone meeting",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
-   "mes": null,
-   "tags": []
+   "mes": "1997-11",
+   "tags": [
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
-   "src": "images/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg",
-   "pt": "",
-   "en": "",
+   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg",
+   "pt": "Batismo de Talvani",
+   "en": "Talvani's baptism",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
-   "mes": null,
-   "tags": []
+   "mes": "1997-12",
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    },
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
-   "src": "images/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg",
-   "pt": "",
-   "en": "",
+   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg",
+   "pt": "Festa de natal em Cruz Alta",
+   "en": "Christmas Party in Cruz Alta",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
-   "mes": null,
-   "tags": []
+   "mes": "1997-12",
+   "tags": [
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    },
+    {
+     "type": "zone",
+     "id": "ijui"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
-   "src": "images/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_013.jpg",
+   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_013.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -579,18 +475,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_015.jpg",
+   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_015.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -598,18 +487,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_016.jpg",
+   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_016.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -617,18 +499,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_020.jpg",
+   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_020.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -636,18 +511,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_022.jpg",
+   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_022.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -655,18 +523,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_001.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_001.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -674,18 +535,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_002.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_002.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -693,18 +547,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_003.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_003.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -712,18 +559,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_004.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_004.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -731,18 +571,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_005.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_005.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -750,18 +583,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_006.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_006.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -769,18 +595,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_007.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_007.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -788,18 +607,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_008.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_008.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -807,18 +619,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_010.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_010.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -826,18 +631,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_011.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_011.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -845,18 +643,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_012.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_012.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -864,18 +655,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_014.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_014.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -883,18 +667,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_015.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_015.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -902,18 +679,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_018.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_018.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -921,18 +691,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_019.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_019.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -940,18 +703,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_021.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_021.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -959,18 +715,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_022.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_022.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -978,18 +727,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_003.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_003.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -997,18 +739,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_005.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_005.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1016,18 +751,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_007.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_007.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1035,18 +763,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_008.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_008.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1054,18 +775,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_009.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_009.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1073,18 +787,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_011.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_011.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1092,18 +799,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_012.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_012.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1111,18 +811,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_017.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_017.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1130,18 +823,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_018.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_018.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1149,18 +835,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_020.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_020.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1168,18 +847,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_023.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_023.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1187,18 +859,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_025.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_025.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1206,18 +871,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_789_082_APS_Film_008.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_789_082_APS_Film_008.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1225,18 +883,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_789_082_APS_Film_010.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_789_082_APS_Film_010.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1244,18 +895,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_001.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_001.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1263,18 +907,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_002.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_002.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1282,18 +919,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_004.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_004.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1301,18 +931,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_005.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_005.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1320,18 +943,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_006.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_006.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1339,18 +955,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_007.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_007.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1358,18 +967,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_008.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_008.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1377,18 +979,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_010.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_010.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1396,18 +991,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_011.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_011.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1415,18 +1003,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_012.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_012.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1434,18 +1015,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_013.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_013.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1453,18 +1027,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_014.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_014.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1472,18 +1039,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_015.jpg",
+   "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_015.jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1491,18 +1051,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(2).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(2).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1510,18 +1063,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(3).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(3).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1529,18 +1075,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(4).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(4).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1548,18 +1087,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(5).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(5).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1567,18 +1099,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(6).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(6).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1586,18 +1111,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(7).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(7).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1605,18 +1123,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(8).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(8).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1624,18 +1135,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(13).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(13).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1643,18 +1147,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(14).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(14).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1662,18 +1159,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(15).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(15).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1681,18 +1171,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(16).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(16).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1700,18 +1183,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(19).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(19).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1719,18 +1195,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(20).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(20).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1738,18 +1207,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(21).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(21).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1757,18 +1219,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(46).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(46).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1776,18 +1231,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(47).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(47).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1795,18 +1243,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(48).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(48).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1814,18 +1255,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(49).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(49).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1833,18 +1267,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(53).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(53).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1852,18 +1279,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(54).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(54).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1871,18 +1291,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(55).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(55).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1890,18 +1303,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(56).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(56).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1909,18 +1315,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(57).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(57).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1928,18 +1327,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(58).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(58).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1947,18 +1339,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(59).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(59).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1966,18 +1351,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(60).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(60).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -1985,18 +1363,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(61).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(61).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2004,18 +1375,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(62).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(62).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2023,18 +1387,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(64).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(64).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2042,18 +1399,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(65).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(65).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2061,18 +1411,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(66).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(66).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2080,18 +1423,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(67).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(67).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2099,18 +1435,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(72).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(72).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2118,18 +1447,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(73).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(73).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2137,18 +1459,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(74).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(74).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2156,18 +1471,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(78).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(78).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2175,18 +1483,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(82).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(82).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2194,18 +1495,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(83).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(83).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2213,18 +1507,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(86).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(86).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2232,18 +1519,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(96).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(96).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2251,18 +1531,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(105).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(105).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2270,18 +1543,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(106).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(106).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2289,18 +1555,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(108).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(108).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2308,18 +1567,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(111).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(111).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2327,18 +1579,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(112).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(112).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2346,18 +1591,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(114).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(114).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2365,18 +1603,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(116).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(116).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2384,18 +1615,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(117).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(117).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2403,18 +1627,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(118).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(118).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2422,18 +1639,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(119).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(119).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2441,18 +1651,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(120).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(120).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2460,18 +1663,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(122).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(122).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2479,18 +1675,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(123).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(123).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2498,18 +1687,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(124).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(124).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2517,18 +1699,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(125).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(125).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2536,18 +1711,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(126).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(126).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2555,18 +1723,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(127).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(127).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2574,18 +1735,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(128).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(128).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2593,18 +1747,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(129).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(129).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2612,18 +1759,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(130).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(130).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2631,18 +1771,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(131).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(131).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2650,18 +1783,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(132).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(132).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2669,18 +1795,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(133).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(133).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2688,18 +1807,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(171).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(171).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2707,18 +1819,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(196).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(196).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2726,18 +1831,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(209).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(209).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2745,18 +1843,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(210).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(210).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2764,18 +1855,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(212).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(212).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2783,18 +1867,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(214).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(214).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2802,18 +1879,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(215).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(215).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2821,18 +1891,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(216).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(216).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2840,18 +1903,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(217).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(217).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2859,18 +1915,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(218).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(218).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2878,18 +1927,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(221).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(221).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2897,18 +1939,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(222).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(222).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2916,18 +1951,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(223).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(223).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2935,18 +1963,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(224).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(224).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2954,18 +1975,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(226).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(226).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2973,18 +1987,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(230).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(230).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -2992,18 +1999,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(231).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(231).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3011,18 +2011,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(232).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(232).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3030,18 +2023,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(233).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(233).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3049,18 +2035,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(234).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(234).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3068,18 +2047,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(235).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(235).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3087,18 +2059,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(236).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(236).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3106,18 +2071,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(237).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(237).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3125,18 +2083,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(238).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(238).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3144,18 +2095,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(239).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(239).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3163,18 +2107,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(240).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(240).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3182,18 +2119,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(241).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(241).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3201,18 +2131,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(242).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(242).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3220,18 +2143,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(243).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(243).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3239,18 +2155,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(244).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(244).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3258,18 +2167,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(245).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(245).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3277,18 +2179,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(246).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(246).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3296,18 +2191,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(247).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(247).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3315,18 +2203,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(248).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(248).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3334,18 +2215,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(249).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(249).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3353,18 +2227,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(251).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(251).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3372,18 +2239,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(252).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(252).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3391,18 +2251,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(253).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(253).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3410,18 +2263,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(255).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(255).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3429,18 +2275,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(256).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(256).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3448,18 +2287,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(257).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(257).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3467,18 +2299,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(258).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(258).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3486,18 +2311,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(259).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(259).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3505,18 +2323,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(261).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(261).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3524,18 +2335,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(262).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(262).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3543,18 +2347,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(263).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(263).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3562,18 +2359,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(264).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(264).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3581,18 +2371,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(265).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(265).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3600,18 +2383,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(267).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(267).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3619,18 +2395,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(269).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(269).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3638,18 +2407,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(272).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(272).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3657,18 +2419,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(276).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(276).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3676,18 +2431,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(279).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(279).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3695,18 +2443,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(280).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(280).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3714,18 +2455,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(281).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(281).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3733,18 +2467,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(285).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(285).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3752,18 +2479,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(286).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(286).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3771,18 +2491,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(287).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(287).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3790,18 +2503,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(288).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(288).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3809,18 +2515,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(289).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(289).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3828,18 +2527,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(290).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(290).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3847,18 +2539,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(291).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(291).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3866,18 +2551,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(292).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(292).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3885,18 +2563,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(293).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(293).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3904,18 +2575,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(298).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(298).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3923,18 +2587,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(299).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(299).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3942,18 +2599,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(301).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(301).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3961,18 +2611,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(303).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(303).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3980,18 +2623,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(304).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(304).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -3999,18 +2635,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(305).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(305).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4018,18 +2647,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(306).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(306).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4037,18 +2659,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(307).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(307).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4056,18 +2671,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(308).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(308).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4075,18 +2683,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(309).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(309).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4094,18 +2695,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(312).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(312).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4113,18 +2707,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(313).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(313).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4132,18 +2719,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(314).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(314).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4151,18 +2731,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(316).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(316).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4170,18 +2743,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(317).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(317).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4189,18 +2755,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(319).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(319).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4208,18 +2767,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(320).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(320).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4227,18 +2779,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(322).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(322).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4246,18 +2791,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(323).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(323).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4265,18 +2803,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(325).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(325).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4284,18 +2815,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(326).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(326).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4303,18 +2827,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(329).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(329).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4322,18 +2839,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(331).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(331).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4341,18 +2851,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(334).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(334).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4360,18 +2863,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(338).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(338).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4379,18 +2875,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(339).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(339).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4398,18 +2887,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(340).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(340).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4417,18 +2899,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(341).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(341).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4436,18 +2911,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(342).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(342).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4455,18 +2923,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(344).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(344).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4474,18 +2935,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(345).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(345).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4493,18 +2947,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(346).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(346).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4512,18 +2959,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(347).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(347).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4531,18 +2971,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(348).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(348).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4550,18 +2983,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(349).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(349).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4569,18 +2995,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(350).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(350).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4588,18 +3007,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(351).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(351).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4607,18 +3019,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(352).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(352).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4626,18 +3031,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(353).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(353).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4645,18 +3043,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(354).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(354).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4664,18 +3055,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(355).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(355).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4683,18 +3067,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(356).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(356).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4702,18 +3079,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(357).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(357).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4721,18 +3091,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(358).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(358).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4740,18 +3103,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(360).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(360).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4759,18 +3115,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(361).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(361).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4778,18 +3127,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(363).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(363).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4797,18 +3139,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(364).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(364).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4816,18 +3151,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(365).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(365).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4835,18 +3163,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(366).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(366).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4854,18 +3175,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(368).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(368).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4873,18 +3187,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(369).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(369).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4892,18 +3199,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(370).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(370).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4911,18 +3211,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(371).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(371).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4930,18 +3223,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(372).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(372).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4949,18 +3235,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(373).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(373).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4968,18 +3247,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(374).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(374).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -4987,18 +3259,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(375).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(375).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -5006,18 +3271,11 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   },
   {
-   "src": "images/e-hereth-oct-1997/2024-12-31(376).jpg",
+   "src": "fotos/e-hereth-oct-1997/2024-12-31(376).jpg",
    "pt": "",
    "en": "",
    "credito": [
@@ -5025,13 +3283,6 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "onde": [
-    "#fotos",
-    "Fotos",
-    "Photos"
-   ],
-   "secao": "fotos",
-   "naSecao": false,
    "mes": null,
    "tags": []
   }
@@ -5039,46 +3290,76 @@
  "porTag": {
   "area": {
    "marau": [
-    "images/marau.png"
+    "fotos/marau.png"
    ],
    "santa rosa": [
-    "images/santarosa.png"
+    "fotos/santarosa.png"
    ],
    "vacaria": [
-    "images/vacaria.png"
+    "fotos/vacaria.png"
    ],
    "cruzeiro": [
-    "images/santa-rosa-hereth-dez-1997.jpg"
+    "fotos/santa-rosa-hereth-dez-1997.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg"
    ],
    "gramado": [
-    "images/gramado-cafe-colonial-hereth.jpg"
+    "fotos/gramado-cafe-colonial-hereth.jpg"
+   ],
+   "porto alegre 1": [
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_004.jpg",
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_021.jpg",
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_022.jpg"
    ]
   },
   "missionary": {
    "e-hereth-1997-10": [
-    "images/templo-obra-cidade.jpg",
-    "images/templo-obra-placa.jpg",
-    "images/templo-pronto.jpg",
-    "images/templo-noite.jpg",
-    "images/despedida-1999.jpg",
-    "images/chegada-oct-1997.jpg",
-    "images/santa-rosa-hereth-dez-1997.jpg",
-    "images/gramado-cafe-colonial-hereth.jpg"
+    "fotos/templo-obra-cidade.jpg",
+    "fotos/templo-obra-placa.jpg",
+    "fotos/templo-pronto.jpg",
+    "fotos/templo-noite.jpg",
+    "fotos/despedida-1999.jpg",
+    "fotos/chegada-oct-1997.jpg",
+    "fotos/santa-rosa-hereth-dez-1997.jpg",
+    "fotos/gramado-cafe-colonial-hereth.jpg",
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_004.jpg",
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_021.jpg",
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_022.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_006.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg"
    ]
   },
   "departure": {
    "1999-08": [
-    "images/despedida-1999.jpg"
+    "fotos/despedida-1999.jpg"
    ]
   },
   "arrival": {
    "1997-10": [
-    "images/chegada-oct-1997.jpg"
+    "fotos/chegada-oct-1997.jpg"
+   ]
+  },
+  "story": {
+   "silent-night-in-two-languages": [
+    "fotos/santa-rosa-hereth-dez-1997.jpg"
    ]
   },
   "zone": {
    "caxias do sul": [
-    "images/gramado-cafe-colonial-hereth.jpg"
+    "fotos/gramado-cafe-colonial-hereth.jpg"
+   ],
+   "moinhos de vento": [
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_004.jpg",
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_021.jpg",
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_022.jpg"
+   ],
+   "santo angelo": [
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_006.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg"
+   ],
+   "ijui": [
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg"
    ]
   }
  }

@@ -13,6 +13,7 @@ project:
     - "images/globo-*.svg"
     - "images/mapa-rs-*.svg"
     - "images/**"
+    - "fotos/**"
 
 website:
   title: "O Chamado — Missão Porto Alegre Norte com os Woodward (1997–2000)"

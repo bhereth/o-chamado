@@ -1778,15 +1778,6 @@ $cores-regiao: (
 .fotos-contador { font-size: 0.85rem; color: $ink-muted; font-variant-numeric: tabular-nums; }
 @media (max-width: 575.98px) { .fotos-seta { width: 2.2rem; height: 2.2rem; } }
 
-/* Small gallery at the end of a section (photos from data/fotos.csv) */
-.galeria-secao { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin: 2rem auto 0; max-width: 960px; }
-.galeria-item { width: min(280px, 100%); }
-.galeria-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: $border-radius; box-shadow: 0 14px 30px -22px rgba(0, 0, 0, 0.5); }
-.galeria-legenda { margin: 0.4rem 0 0; font-size: 0.82rem; line-height: 1.35; text-align: left; }
-.galeria-legenda .credito { display: block; margin-top: 0.15rem; font-size: 0.7rem; color: $ink-muted; }
-.galeria-legenda .credito a { color: inherit; }
-.section-dark .galeria-legenda { color: $footer-fg; }
-.galeria-vazia { display: none; }
 
 /* Stories */
 .historias-lista { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 0.75rem; text-align: left; }
@@ -1800,6 +1791,16 @@ $cores-regiao: (
 .historia-texto { margin-top: 0.75rem; line-height: 1.6; }
 .historia-texto p { margin: 0 0 0.75rem; }
 .historias-vazio { text-align: center; color: $ink-muted; font-style: italic; }
+/* Leave room for the navbar and the section's sticky title bar when a link scrolls to a story. */
+.historia { scroll-margin-top: calc(var(--nav-h, 67px) + var(--faixa-h, 43px) + 1rem); }
+/* A story's photos sit at the top of the opened card; one photo is shown larger. */
+.historia-fotos { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.5rem; margin: 0.85rem 0 0; }
+.historia-fotos:has(> :only-child) { grid-template-columns: minmax(0, 420px); }
+.historia-fonte { margin: 0.25rem 0 0; font-size: 0.8rem; color: $ink-muted; font-style: italic; }
+.historia-fonte i { margin-right: 0.25rem; font-style: normal; }
+/* "Read the story" link under a photo's caption in the viewer. */
+.photo-story-link { display: inline-flex; align-items: center; gap: 0.35rem; margin-top: 0.4rem; padding: 0; border: 0; background: none; color: $primary; font-size: 0.85rem; text-align: left; text-decoration: underline; cursor: pointer; }
+.photo-story-link:hover { background: none; color: darken($primary, 10%); }
 .historias-convite { text-align: center; margin: 1.75rem auto 0; max-width: 620px; }
 .historias-convite p { color: $ink-muted; }
 .nota-fotos { max-width: 640px; margin: -0.5rem auto 1.5rem; text-align: center; font-size: 0.82rem; color: $ink-muted; }
