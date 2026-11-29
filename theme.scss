@@ -1739,6 +1739,9 @@ $cores-regiao: (
 
 /* Woodwards: Elder Hereth's farewell photo */
 .despedida-foto { display: block; box-sizing: border-box; width: min(720px, 100%); margin: 2rem auto 0; padding: 0; text-align: center; }
+/* Inside an Arrivals/Departures panel: the panel's width, between the heading and the names. */
+.missionary-panel .despedida-foto { width: 100%; margin: 0.25rem 0 1rem; }
+.missionary-panel .despedida-foto img { border-radius: $border-radius; box-shadow: 0 12px 28px -22px rgba(0, 0, 0, 0.5); }
 .despedida-foto img { display: block; box-sizing: border-box; width: 100%; max-width: 100%; height: auto; margin: 0 auto; border-radius: $border-radius-lg; box-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.5); }
 .despedida-foto .despedida-legenda { margin: 0.6rem 0 0; font-size: 0.9rem; color: $body-color; line-height: 1.4; }
 .despedida-foto .credito { display: block; margin-top: 0.2rem; font-size: 0.72rem; color: $ink-muted; }

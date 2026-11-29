@@ -1008,25 +1008,26 @@ mesesDe = a => a === 1997 ? [7, 8, 9, 10, 11, 12] : a === 2000 ? [1, 2, 3, 4, 5,
     const ch = m.ChegadaAno ? `${m.ChegadaAno}-${String(m["ChegadaMês"]).padStart(2, "0")}` : null;
     return quadro.missionarios.find(p => p.titulo === m["Título"] && p.plaqueta === m.Plaqueta && p.chegada === ch)?.id ?? null;
   };
-  const panel = (arr, cls, icon, title, vazio) => htl.html`<div class=${"missionary-panel " + cls}>
+  // Arrival / departure photos for the month, shown in their panel above the names.
+  const fotoPainel = f => htl.html`<div class="despedida-foto">
+      <img src=${f.src} alt=${T(f.pt, f.en)} loading="lazy">
+      <p class="despedida-legenda">${T(f.pt, f.en)}<span class="credito">${T(f.credito[0], f.credito[1])}</span></p>
+    </div>`;
+  const panel = (arr, cls, icon, title, vazio, fotos = []) => htl.html`<div class=${"missionary-panel " + cls}>
     <h4><i class=${"bi " + icon}></i> ${title}<span class="count-badge">${arr.length}</span></h4>
+    ${fotos.map(fotoPainel)}
     ${arr.length
       ? htl.html`<ul class="missionary-list">${[...arr].sort(byName).map(m => htl.html`<li><button class="link-caixa" title=${T("Ver histórico deste missionário", "See this missionary's history")}
           onclick=${() => abrirPessoa({ id: idDe(m), n: `${m["Título"][0]} ${m.Plaqueta}` })}>${m["Título"]} ${m.Plaqueta}</button><span class="tag">${nacionalidade(m.Nacionalidade)}</span></li>`)}</ul>`
       : htl.html`<p class="missionary-empty">${vazio}</p>`}
   </div>`;
-  // Photos tagged arrival:AAAA-MM or departure:AAAA-MM for this month.
+  // Photos tagged arrival:AAAA-MM go in the Arrivals panel, departure:AAAA-MM in the Departures panel.
   const chaveSel = `${anoSel}-${String(mesSel).padStart(2, "0")}`;
-  const fotos = [...new Set([...fotosDaTag("arrival", chaveSel), ...fotosDaTag("departure", chaveSel)])];
   return htl.html`<div>
     <div class="missionary-board">
-      ${panel(ch, "panel-chegadas", "bi-airplane-fill", T("Chegadas", "Arrivals"), T("Nenhuma chegada neste mês.", "No arrivals this month."))}
-      ${panel(sa, "panel-saidas", "bi-house-heart-fill", T("Saídas", "Departures"), T("Nenhuma saída neste mês.", "No departures this month."))}
+      ${panel(ch, "panel-chegadas", "bi-airplane-fill", T("Chegadas", "Arrivals"), T("Nenhuma chegada neste mês.", "No arrivals this month."), fotosDaTag("arrival", chaveSel))}
+      ${panel(sa, "panel-saidas", "bi-house-heart-fill", T("Saídas", "Departures"), T("Nenhuma saída neste mês.", "No departures this month."), fotosDaTag("departure", chaveSel))}
     </div>
-    ${fotos.map(f => htl.html`<div class="despedida-foto">
-      <img src=${f.src} alt=${T(f.pt, f.en)} loading="lazy">
-      <p class="despedida-legenda">${T(f.pt, f.en)}<span class="credito">${T(f.credito[0], f.credito[1])}</span></p>
-    </div>`)}
   </div>`;
 }
 ```
