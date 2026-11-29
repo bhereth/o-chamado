@@ -1941,3 +1941,5 @@ details.zone-card[open] summary { margin-bottom: 0.4rem; }
 .section-intro p + p { margin-top: 0.9rem; }
 /* Reunions: the video descriptions use the full width of the column. */
 #reencontros .section-intro { max-width: 760px; }
+/* About: space between consecutive paragraphs in a block (e.g. the Woodwards and Elder George under "With gratitude"). */
+.contact .organizador + .organizador { margin-top: 0.85rem; }
