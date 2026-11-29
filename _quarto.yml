@@ -6,6 +6,7 @@ project:
     - node scripts/build-conteudo.mjs
   render:
     - index.qmd
+    - woodward/index.qmd
   resources:
     - "o-chamado-newsletters/**"
     - ".nojekyll"
@@ -18,6 +19,8 @@ project:
 website:
   title: "O Chamado — Missão Porto Alegre Norte com os Woodward (1997–2000)"
   site-url: "https://ochamado.org/"
+  # Share previews (title, description, image) for each page.
+  open-graph: true
   page-navigation: false
   navbar:
     title: "O Chamado"
@@ -32,8 +35,6 @@ website:
         text: Missionários
       - href: index.qmd#templo
         text: Templo
-      - href: index.qmd#jornal
-        text: Jornais
       - href: index.qmd#fotos
         text: Fotos
       - href: index.qmd#historias
@@ -42,6 +43,8 @@ website:
         text: Reencontros
       - href: index.qmd#woodwards
         text: Os Woodward
+      - href: index.qmd#jornal
+        text: Jornais
       - href: index.qmd#contato
         text: Sobre
   page-footer:
@@ -137,6 +140,23 @@ format:
             apply(root.getAttribute("data-lang") === "en" ? "en" : "pt");
             // The search box is created later by Observable; fill its placeholder once it exists.
             addEventListener("load", function () { setTimeout(function () { apply(root.getAttribute("data-lang")); }, 1500); });
+
+            // In-page links outside the navbar: scroll with scrollIntoView, which honors each target's
+            // scroll-margin-top (room for the navbar and the sticky section bar). Quarto's smooth scroll
+            // ignores it, so a target in the middle of a section ended up hidden under the bars.
+            window.addEventListener("click", function (e) {
+              if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+              var link = e.target.closest("a[href*='#']");
+              if (!link || link.closest(".navbar") || link.target === "_blank") return;
+              var url = new URL(link.href, location.href);
+              if (url.origin !== location.origin || url.pathname.replace(/index\.html$/, "") !== location.pathname.replace(/index\.html$/, "")) return;
+              var alvo = url.hash.length > 1 && document.getElementById(decodeURIComponent(url.hash.slice(1)));
+              if (!alvo) return;
+              e.preventDefault();
+              e.stopImmediatePropagation();
+              alvo.scrollIntoView({ behavior: "smooth", block: "start" });
+              history.pushState(null, "", url.hash);
+            }, true);
 
             // On small screens, close the hamburger menu once a section is picked, and only then scroll:
             // while the menu is open the page's top padding is the tall open header, so scrolling right away

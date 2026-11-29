@@ -1,0 +1,94 @@
+---
+pagetitle: "Os Woodward no reencontro de 2014"
+title: ""
+description: "As mensagens da Síster e do Presidente Woodward no reencontro da Missão Brasil Porto Alegre Norte em Lehi, Utah, outubro de 2014 · Sister and President Woodward’s messages at the Brazil Porto Alegre North Mission reunion in Lehi, Utah, October 2014."
+image: ../images/woodwards.jpg
+---
+
+<!-- The Woodwards' talks at the October 2014 reunion (Lehi, Utah; video: https://youtu.be/x1zeaMzE1dk). The transcripts are plain page text (not built by
+     script) so the site search finds them; their text lives in _mensagem-*.md, made from the subtitle
+     PDFs in this folder. An address like /woodward/#mofo opens a talk at a passage (see TRECHOS below);
+     the teaser cards on the home page (_teasers.md) link to these. -->
+
+:::: {.band .column-screen #discursos}
+```{=html}
+<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Os Woodward</span><span class="lang-en">The Woodwards</span></span></div>
+```
+
+::: {.discursos-woodward #discursos-woodward}
+
+## [Mensagens da Síster e do Presidente Woodward]{.lang-pt}[Sister and President Woodward’s messages]{.lang-en}
+
+[[Reencontro da missão](../index.qmd#reencontro-2014) · Lehi, Utah · 3 de outubro de 2014 · [Assistir ao vídeo](https://youtu.be/x1zeaMzE1dk){target="_blank" rel="noopener"}]{.lang-pt .discursos-dados}[[Mission reunion](../index.qmd#reencontro-2014) · Lehi, Utah · October 3, 2014 · [Watch the video](https://youtu.be/x1zeaMzE1dk){target="_blank" rel="noopener"}]{.lang-en .discursos-dados}
+
+[Transcritas das legendas do vídeo. O texto foi apenas dividido em parágrafos e levemente revisado; as palavras são deles.]{.lang-pt .discursos-nota}[Transcribed from the video’s subtitles. The text has only been divided into paragraphs and lightly corrected; the words are theirs.]{.lang-en .discursos-nota}
+
+:::: {.panel-tabset}
+
+### [Síster Woodward]{.lang-pt}[Sister Woodward]{.lang-en}
+
+[[Assistir à mensagem no vídeo (a partir de 18:03)](https://youtu.be/x1zeaMzE1dk?t=1083){target="_blank" rel="noopener"}]{.lang-pt .assistir-trecho}[[Watch this message in the video (from 18:03)](https://youtu.be/x1zeaMzE1dk?t=1083){target="_blank" rel="noopener"}]{.lang-en .assistir-trecho}
+
+::::: {.transcricao tabindex="0" role="region" aria-label="Síster Woodward · Sister Woodward"}
+{{< include _mensagem-sister-woodward.md >}}
+:::::
+
+### [Presidente Woodward]{.lang-pt}[President Woodward]{.lang-en}
+
+[[Assistir à mensagem no vídeo (a partir de 34:03)](https://youtu.be/x1zeaMzE1dk?t=2043){target="_blank" rel="noopener"}]{.lang-pt .assistir-trecho}[[Watch this message in the video (from 34:03)](https://youtu.be/x1zeaMzE1dk?t=2043){target="_blank" rel="noopener"}]{.lang-en .assistir-trecho}
+
+::::: {.transcricao tabindex="0" role="region" aria-label="Presidente Woodward · President Woodward"}
+{{< include _mensagem-presidente-woodward.md >}}
+:::::
+
+::::
+
+[[← Voltar ao O Chamado](../index.qmd#woodwards)]{.lang-pt}[[← Back to O Chamado](../index.qmd#woodwards)]{.lang-en}
+
+:::
+
+::::
+
+```{=html}
+<script>
+// Passages an address can open: /woodward/#key. `aba` is the tab (0 = Sister, 1 = President);
+// pt/en are a snippet of the paragraph to scroll to and highlight, in each language.
+var TRECHOS = {
+  sister: { aba: 0 },
+  presidente: { aba: 1 },
+  liberdade: { aba: 0, pt: "mais liberdade", en: "more freedom" },
+  pes: { aba: 0, pt: "inspeção de pés", en: "foot inspection" },
+  filmado: { aba: 0, pt: "está sendo filmado", en: "being filmed" },
+  mofo: { aba: 1, pt: "Amo mofo", en: "I love mold" },
+  noite: { aba: 1, pt: "noite mais azul", en: "no night as blue" }
+};
+function abrirTrecho(chave) {
+  var t = TRECHOS[chave];
+  var bloco = document.getElementById("discursos-woodward");
+  if (!t || !bloco) return;
+  var abas = bloco.querySelectorAll(".panel-tabset .nav-tabs .nav-link");
+  if (abas[t.aba] && window.bootstrap) bootstrap.Tab.getOrCreateInstance(abas[t.aba]).show();
+  // Scroll to the tabs, so the transcript itself is in view; snap again once images above have loaded.
+  var alvo = bloco.querySelector(".panel-tabset");
+  alvo.scrollIntoView({ behavior: "smooth", block: "start" });
+  setTimeout(function () {
+    var margem = parseFloat(getComputedStyle(alvo).scrollMarginTop) || 0;
+    if (Math.abs(alvo.getBoundingClientRect().top - margem) > 24) alvo.scrollIntoView({ block: "start" });
+  }, 1200);
+  if (!t.pt) return;
+  var lang = document.documentElement.getAttribute("data-lang") === "en" ? "en" : "pt";
+  var painel = bloco.querySelectorAll(".tab-pane")[t.aba];
+  var p = Array.prototype.find.call(painel.querySelectorAll(".lang-" + lang + " p"), function (x) { return x.textContent.indexOf(t[lang]) >= 0; });
+  if (!p) return;
+  var caixa = p.closest(".transcricao");
+  setTimeout(function () {
+    caixa.scrollTo({ top: p.offsetTop - caixa.offsetTop - 12, behavior: "smooth" });
+    p.classList.add("trecho-destacado");
+    setTimeout(function () { p.classList.remove("trecho-destacado"); }, 5000);
+  }, 350);
+}
+function abrirDoEndereco() { abrirTrecho(decodeURIComponent(location.hash.slice(1))); }
+window.addEventListener("hashchange", abrirDoEndereco);
+window.addEventListener("load", function () { setTimeout(abrirDoEndereco, 300); });
+</script>
+```

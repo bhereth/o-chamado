@@ -13,15 +13,14 @@ Nada disso exige mexer em código. Depois de qualquer mudança, gere o site de n
 | `mes` | opcional: mês da foto (`AAAA-MM`) | `1999-08` |
 | `tags` | opcional: onde a foto aparece além da seção Fotos (veja abaixo), separadas por `;` | `area:gramado;zone:caxias do sul` |
 | `cortesia` | quem tirou ou mandou a foto | `Élder Hereth` |
-| `link` | opcional: link da fonte, se a foto veio de um site | |
-| `licenca` | opcional: licença, para fotos do Wikimedia Commons etc. | `CC BY-SA 4.0` |
-| `editar` | opcional: anotação de trabalho (o que falta preencher); não aparece no site | `PREENCHER: legenda` |
 | `legenda_pt` | legenda em português | `Batismo em Canoas.` |
 | `legenda_en` | legenda em inglês | `A baptism in Canoas.` |
 
 O programa lê as colunas pelo nome do cabeçalho, então a ordem não importa para o site. Ela existe só para facilitar o preenchimento: dados principais primeiro, legendas por último.
 
-**Onde a foto aparece:** toda foto da planilha aparece na seção **Fotos**, que mostra todas em ordem aleatória. Os outros lugares vêm só das `tags`. Não há mais galerias no fim das seções. As fotos do carrossel do topo, do Templo, dos Woodward e de Contato estão colocadas à mão no site; a linha delas na planilha serve para a seção Fotos e para o crédito.
+**Onde a foto aparece:** toda foto da planilha aparece na seção **Fotos**, que mostra todas em ordem aleatória. Os outros lugares vêm só das `tags`. Não há mais galerias no fim das seções.
+
+**A planilha é só para fotos dos missionários.** As fotos do carrossel do topo (do Élder George) estão colocadas à mão no site e não estão na planilha, então não aparecem na seção Fotos. Imagens de outras fontes (o Templo, o retrato dos Woodward, a Serra Gaúcha em Sobre) ficam em `images/`, fora da planilha: estão colocadas à mão na página, com o crédito e a licença escritos junto delas.
 
 ### Tags: fotos nos quadros e nos detalhes dos missionários
 
@@ -42,10 +41,7 @@ Outros tipos, como `event:natal-1997`, são aceitos e indexados, mas só passam 
 
 Para verificar a lógica: `node --test scripts/photo-tags.test.mjs`. Para atualizar a referência sem renderizar: `node scripts/build-conteudo.mjs` (depois de atualizar `quadro.json` com `node scripts/build-data.mjs`, se os registros mudaram).
 
-O crédito é montado sozinho:
-- sem licença nem link → "Foto: cortesia do Élder Hereth" / "Photo courtesy of Elder Hereth";
-- com link e sem licença → "Foto: Church News, 2007";
-- com licença → "Foto: Ricardo630, Wikimedia Commons, CC BY 3.0".
+O crédito é montado sozinho a partir de `cortesia`: "Foto: cortesia do Élder Hereth" / "Photo courtesy of Elder Hereth".
 
 Ao gerar o site, o terminal mostra `[build-conteudo] N fotos, N histórias` e avisa (⚠) se algum arquivo não existe ou se o mês não foi reconhecido. Uma tag errada ou ambígua interrompe a geração com a lista do que corrigir.
 

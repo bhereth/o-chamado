@@ -2,132 +2,9 @@
  "geradoDe": "data/fotos.csv (não edite este arquivo; edite a planilha)",
  "fotos": [
   {
-   "src": "fotos/escritorio.png",
-   "pt": "O escritório da missão, em Porto Alegre.",
-   "en": "The mission office in Porto Alegre.",
-   "credito": [
-    "Foto: cortesia do Élder George",
-    "Photo courtesy of Elder George"
-   ],
-   "link": null,
-   "mes": null,
-   "tags": []
-  },
-  {
-   "src": "fotos/marau.png",
-   "pt": "Marau.",
-   "en": "Marau.",
-   "credito": [
-    "Foto: cortesia do Élder George",
-    "Photo courtesy of Elder George"
-   ],
-   "link": null,
-   "mes": null,
-   "tags": [
-    {
-     "type": "area",
-     "id": "marau"
-    }
-   ]
-  },
-  {
-   "src": "fotos/santarosa.png",
-   "pt": "Santa Rosa.",
-   "en": "Santa Rosa.",
-   "credito": [
-    "Foto: cortesia do Élder George",
-    "Photo courtesy of Elder George"
-   ],
-   "link": null,
-   "mes": null,
-   "tags": [
-    {
-     "type": "area",
-     "id": "santa rosa"
-    }
-   ]
-  },
-  {
-   "src": "fotos/tramandai.png",
-   "pt": "Tramandaí.",
-   "en": "Tramandaí.",
-   "credito": [
-    "Foto: cortesia do Élder George",
-    "Photo courtesy of Elder George"
-   ],
-   "link": null,
-   "mes": null,
-   "tags": []
-  },
-  {
-   "src": "fotos/cruzalta.png",
-   "pt": "Cruz Alta.",
-   "en": "Cruz Alta.",
-   "credito": [
-    "Foto: cortesia do Élder George",
-    "Photo courtesy of Elder George"
-   ],
-   "link": null,
-   "mes": null,
-   "tags": []
-  },
-  {
-   "src": "fotos/santoangelo.png",
-   "pt": "Santo Ângelo.",
-   "en": "Santo Ângelo.",
-   "credito": [
-    "Foto: cortesia do Élder George",
-    "Photo courtesy of Elder George"
-   ],
-   "link": null,
-   "mes": null,
-   "tags": []
-  },
-  {
-   "src": "fotos/capaodacanoa.png",
-   "pt": "Capão da Canoa.",
-   "en": "Capão da Canoa.",
-   "credito": [
-    "Foto: cortesia do Élder George",
-    "Photo courtesy of Elder George"
-   ],
-   "link": null,
-   "mes": null,
-   "tags": []
-  },
-  {
-   "src": "fotos/vacaria.png",
-   "pt": "Vacaria.",
-   "en": "Vacaria.",
-   "credito": [
-    "Foto: cortesia do Élder George",
-    "Photo courtesy of Elder George"
-   ],
-   "link": null,
-   "mes": null,
-   "tags": [
-    {
-     "type": "area",
-     "id": "vacaria"
-    }
-   ]
-  },
-  {
-   "src": "fotos/templo.jpg",
-   "pt": "O Templo de Porto Alegre Brasil (2008).",
-   "en": "The Porto Alegre Brazil Temple (2008).",
-   "credito": [
-    "Foto: Ricardo630, Wikimedia Commons, CC BY 3.0",
-    "Photo: Ricardo630, Wikimedia Commons, CC BY 3.0"
-   ],
-   "link": "https://commons.wikimedia.org/wiki/File:Templo_de_Porto_Alegre_(16_November_2008).jpg",
-   "mes": null,
-   "tags": []
-  },
-  {
    "src": "fotos/templo-obra-cidade.jpg",
-   "pt": "A obra do templo no alto do morro, com a cidade ao fundo.",
-   "en": "The temple construction site on the hill, with the city beyond.",
+   "pt": "A obra do templo no alto do morro, com a cidade ao fundo",
+   "en": "The temple construction site on the hill, with the city beyond",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -143,8 +20,8 @@
   },
   {
    "src": "fotos/templo-obra-placa.jpg",
-   "pt": "O Élder Hereth diante do tapume e das placas da obra do templo.",
-   "en": "Elder Hereth in front of the temple construction fence and signs.",
+   "pt": "O Élder Hereth diante do tapume e das placas da obra do templo",
+   "en": "Elder Hereth in front of the temple construction fence and signs",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -160,8 +37,8 @@
   },
   {
    "src": "fotos/templo-pronto.jpg",
-   "pt": "O templo pronto em 2001.",
-   "en": "The finished temple in 2001.",
+   "pt": "O templo pronto em 2001",
+   "en": "The finished temple in 2001",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -177,8 +54,8 @@
   },
   {
    "src": "fotos/templo-noite.jpg",
-   "pt": "O templo iluminado à noite em 2001.",
-   "en": "The temple lit up at night in 2001.",
+   "pt": "O templo iluminado à noite em 2001",
+   "en": "The temple lit up at night in 2001",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -193,21 +70,9 @@
    ]
   },
   {
-   "src": "fotos/woodwards.jpg",
-   "pt": "Sally e Arlan Woodward.",
-   "en": "Sally and Arlan Woodward.",
-   "credito": [
-    "Foto: Church News, 2007",
-    "Photo: Church News, 2007"
-   ],
-   "link": "https://www.thechurchnews.com/2007/11/17/23232387/missionary-training-center-presidents-4/",
-   "mes": null,
-   "tags": []
-  },
-  {
    "src": "fotos/despedida-1999.jpg",
-   "pt": "Despedida de agosto de 1999 na casa da missão, com o Presidente e a Síster Woodward.",
-   "en": "August 1999 farewell at the mission home with President and Sister Woodward.",
+   "pt": "Despedida de agosto de 1999 na casa da missão, com o Presidente e a Síster Woodward",
+   "en": "August 1999 farewell at the mission home with President and Sister Woodward",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -226,21 +91,9 @@
    ]
   },
   {
-   "src": "fotos/serra-canela.jpg",
-   "pt": "Mata de araucárias na Serra Gaúcha, em Canela.",
-   "en": "Araucaria forest in the Serra Gaúcha, in Canela.",
-   "credito": [
-    "Foto: Cesar Vieira, Wikimedia Commons, CC BY-SA 4.0",
-    "Photo: Cesar Vieira, Wikimedia Commons, CC BY-SA 4.0"
-   ],
-   "link": "https://commons.wikimedia.org/wiki/File:Paisagem_Natura_de_Canela.jpg",
-   "mes": null,
-   "tags": []
-  },
-  {
    "src": "fotos/chegada-oct-1997.jpg",
-   "pt": "Chegada de outubro de 1997 na casa da missão, com o Presidente e a Síster Woodward.",
-   "en": "October 1997 arrival at the mission home with President and Sister Woodward.",
+   "pt": "Chegada de outubro de 1997 na casa da missão, com o Presidente e a Síster Woodward",
+   "en": "October 1997 arrival at the mission home with President and Sister Woodward",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -259,34 +112,9 @@
    ]
   },
   {
-   "src": "fotos/santa-rosa-hereth-dez-1997.jpg",
-   "pt": "Festa de Natal com missionários de Cruzeiro e Santa Rosa, em dezembro de 1997",
-   "en": "Christmas Eve party with Cruzeiro and Santa Rosa missionaries in December 1997",
-   "credito": [
-    "Foto: cortesia do Élder Hereth",
-    "Photo courtesy of Elder Hereth"
-   ],
-   "link": null,
-   "mes": "1997-12",
-   "tags": [
-    {
-     "type": "area",
-     "id": "cruzeiro"
-    },
-    {
-     "type": "missionary",
-     "id": "e-hereth-1997-10"
-    },
-    {
-     "type": "story",
-     "id": "silent-night-in-two-languages"
-    }
-   ]
-  },
-  {
    "src": "fotos/gramado-cafe-colonial-hereth.jpg",
-   "pt": "Café Colonial em Gramado com a zona Caxias do Sul.",
-   "en": "Cafe Colonial in Gramado with Caxias do Sul Zone.",
+   "pt": "Café Colonial em Gramado com a zona Caxias do Sul",
+   "en": "Cafe Colonial in Gramado with Caxias do Sul Zone",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -347,8 +175,8 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/314_948_APS_Film_021.jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Os três secretários da missão",
+   "en": "The three secretaries of the mission",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -372,8 +200,8 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/314_948_APS_Film_022.jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Juntos com o Presidente e a Síster Woodward no escritório do presidente",
+   "en": "Together with President and Sister Woodward in the president's office",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -397,27 +225,6 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_006.jpg",
-   "pt": "Celebrando um aniversario depois da reunião de zona",
-   "en": "Celebrating a birthday after zone meeting",
-   "credito": [
-    "Foto: cortesia do Élder Hereth",
-    "Photo courtesy of Elder Hereth"
-   ],
-   "link": null,
-   "mes": "1997-11",
-   "tags": [
-    {
-     "type": "zone",
-     "id": "santo angelo"
-    },
-    {
-     "type": "missionary",
-     "id": "e-hereth-1997-10"
-    }
-   ]
-  },
-  {
-   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg",
    "pt": "Batismo de Talvani",
    "en": "Talvani's baptism",
    "credito": [
@@ -425,7 +232,7 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": "1997-12",
+   "mes": "1997-11",
    "tags": [
     {
      "type": "area",
@@ -442,9 +249,9 @@
    ]
   },
   {
-   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg",
-   "pt": "Festa de natal em Cruz Alta",
-   "en": "Christmas Party in Cruz Alta",
+   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg",
+   "pt": "Festa de Natal em Cruz Alta",
+   "en": "Christmas party in Cruz Alta",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -467,64 +274,158 @@
    ]
   },
   {
-   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_013.jpg",
-   "pt": "",
-   "en": "",
+   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg",
+   "pt": "Uma cena da periferia de Santa Rosa",
+   "en": "A scene from the outskirts of Santa Rosa",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1997-12",
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    },
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
+  },
+  {
+   "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_013.jpg",
+   "pt": "Uns membros do ramo de Cruzeiro",
+   "en": "Some members of the Cruzeiro Branch",
+   "credito": [
+    "Foto: cortesia do Élder Hereth",
+    "Photo courtesy of Elder Hereth"
+   ],
+   "link": null,
+   "mes": "1997-12",
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    },
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_015.jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Fora da capela de Cruzeiro",
+   "en": "Outside the Cruzeiro chapel",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1997-12",
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    },
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_016.jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Celebrando um aniversário depois da reunião de zona",
+   "en": "Celebrating a birthday after zone meeting",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1997-12",
+   "tags": [
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_020.jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Festa de Natal com missionários de Cruzeiro e Santa Rosa em dezembro de 1997",
+   "en": "Christmas Eve party with Cruzeiro and Santa Rosa missionaries in December 1997",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1997-12",
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    },
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "story",
+     "id": "silent-night-in-two-languages"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_022.jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Um batismo no dia de Natal em Cruzeiro",
+   "en": "A Christmas Day baptism in Cruzeiro",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1997-12",
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    },
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "story",
+     "id": "silent-night-in-two-languages"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_001.jpg",
@@ -884,7 +785,16 @@
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "story",
+     "id": "the-prayer-we-prayed-together"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_789_082_APS_Film_010.jpg",
@@ -1320,15 +1230,28 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(57).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "A mesa do jantar de Natal do ramo, com o presépio ao fundo",
+   "en": "The branch Christmas dinner table, with the nativity scene behind it",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1997-12",
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    },
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    },
+    {
+     "type": "story",
+     "id": "silent-night-in-two-languages"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(58).jpg",
@@ -3288,29 +3211,6 @@
   }
  ],
  "porTag": {
-  "area": {
-   "marau": [
-    "fotos/marau.png"
-   ],
-   "santa rosa": [
-    "fotos/santarosa.png"
-   ],
-   "vacaria": [
-    "fotos/vacaria.png"
-   ],
-   "cruzeiro": [
-    "fotos/santa-rosa-hereth-dez-1997.jpg",
-    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg"
-   ],
-   "gramado": [
-    "fotos/gramado-cafe-colonial-hereth.jpg"
-   ],
-   "porto alegre 1": [
-    "fotos/e-hereth-oct-1997/314_948_APS_Film_004.jpg",
-    "fotos/e-hereth-oct-1997/314_948_APS_Film_021.jpg",
-    "fotos/e-hereth-oct-1997/314_948_APS_Film_022.jpg"
-   ]
-  },
   "missionary": {
    "e-hereth-1997-10": [
     "fotos/templo-obra-cidade.jpg",
@@ -3319,14 +3219,19 @@
     "fotos/templo-noite.jpg",
     "fotos/despedida-1999.jpg",
     "fotos/chegada-oct-1997.jpg",
-    "fotos/santa-rosa-hereth-dez-1997.jpg",
     "fotos/gramado-cafe-colonial-hereth.jpg",
     "fotos/e-hereth-oct-1997/314_948_APS_Film_004.jpg",
     "fotos/e-hereth-oct-1997/314_948_APS_Film_021.jpg",
     "fotos/e-hereth-oct-1997/314_948_APS_Film_022.jpg",
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_006.jpg",
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg",
-    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg"
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_013.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_015.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_016.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_020.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_022.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_789_082_APS_Film_008.jpg"
    ]
   },
   "departure": {
@@ -3339,9 +3244,23 @@
     "fotos/chegada-oct-1997.jpg"
    ]
   },
-  "story": {
-   "silent-night-in-two-languages": [
-    "fotos/santa-rosa-hereth-dez-1997.jpg"
+  "area": {
+   "gramado": [
+    "fotos/gramado-cafe-colonial-hereth.jpg"
+   ],
+   "porto alegre 1": [
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_004.jpg",
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_021.jpg",
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_022.jpg"
+   ],
+   "cruzeiro": [
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_006.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_013.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_015.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_020.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_022.jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(57).jpg"
    ]
   },
   "zone": {
@@ -3356,10 +3275,26 @@
    "santo angelo": [
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_006.jpg",
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg",
-    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg"
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_013.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_015.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_016.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_020.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_022.jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(57).jpg"
    ],
    "ijui": [
-    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg"
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg"
+   ]
+  },
+  "story": {
+   "silent-night-in-two-languages": [
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_020.jpg",
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_022.jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(57).jpg"
+   ],
+   "the-prayer-we-prayed-together": [
+    "fotos/e-hereth-oct-1997/1999_06_Billy_789_082_APS_Film_008.jpg"
    ]
   }
  }

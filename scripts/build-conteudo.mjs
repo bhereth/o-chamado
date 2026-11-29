@@ -8,12 +8,20 @@ import { createRegistry, parseTags, indexPhotos } from "./photo-tags.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const p = (f) => path.join(root, f);
-// Rewrite a file only when its content changed. Under `quarto preview` on Windows,
-// rewriting an unchanged data file fails with "UNKNOWN: unknown error, open".
+// Rewrite a file only when its content changed. On Windows, a file that was just read (by
+// `quarto preview`, the editor or a virus scan) can briefly refuse to be opened for writing,
+// failing with "UNKNOWN: unknown error, open"; so wait a moment and try again a few times.
 const writeIfChanged = (file, text) => {
   let old = null;
   try { old = fs.readFileSync(file, "utf8"); } catch {}
-  if (old !== text) fs.writeFileSync(file, text);
+  if (old === text) return;
+  for (let tentativa = 1; ; tentativa++) {
+    try { fs.writeFileSync(file, text); return; }
+    catch (e) {
+      if (tentativa >= 6 || !["UNKNOWN", "EBUSY", "EPERM"].includes(e.code)) throw e;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 250 * tentativa); // brief pause
+    }
+  }
 };
 const avisos = [];
 
