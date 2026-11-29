@@ -1816,10 +1816,22 @@ $historias-altura: min(40rem, calc(100vh - var(--nav-h, 67px) - 7rem));
 .historia-texto { margin-top: 0.9rem; line-height: 1.65; }
 .historia-texto p { margin: 0 0 0.8rem; }
 .historia-texto p:last-child { margin-bottom: 0; }
+/* Phones: no scrolling boxes. The page shows either the full list or one full story (.lendo),
+   and the story has links back to the list at its top and bottom. */
+.historia-voltar { display: none; }
 @media (max-width: 767.98px) {
   .historias-grade { grid-template-columns: minmax(0, 1fr); gap: 1rem; height: auto; }
-  .historias-indice { max-height: 35vh; }
-  .historia-leitor { max-height: calc(100vh - var(--nav-h, 67px) - 5rem); padding: 1rem 1.1rem; }
+  .historias-indice, .historia-leitor { max-height: none; overflow: visible; }
+  .historia-leitor { padding: 1rem 1.1rem 1.25rem; }
+  .historias-navegador:not(.lendo) .historia-leitor { display: none; }
+  .historias-navegador.lendo .historias-indice, .historias-navegador.lendo .historias-filtro { display: none; }
+  .historia-voltar { display: inline-flex; align-items: center; gap: 0.35rem; }
+  .historia-voltar-topo { margin: 0 0 0.75rem; padding: 0; border: 0; background: none; color: $primary; font-size: 0.9rem; font-weight: 600; }
+  .historia-voltar-topo:hover { background: none; color: darken($primary, 8%); }
+  .historia-voltar-fim { margin-top: 1.25rem; }
+  /* Several photos: two per row, so the story's text starts sooner. */
+  .historia-leitor .historia-fotos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .historia-leitor .historia-fotos:has(> :only-child) { grid-template-columns: minmax(0, 1fr); }
 }
 .historias-vazio { text-align: center; color: $ink-muted; font-style: italic; }
 /* A story's photos sit at the top of the reader; one photo is shown larger. */

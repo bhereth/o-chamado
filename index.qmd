@@ -1829,13 +1829,14 @@ emailHistoria = "mailto:info@ochamado.org?subject=" + encodeURIComponent(T("Hist
   "Title:\nYour name in the mission (e.g. Elder Silva):\nYear:\nArea or city:\n\nStory:\n\n\n\nI allow this story to be published on the O Chamado site: yes\n"))
 // Which story the reader shows and whether the list is narrowed to some stories ({ ids, nome }).
 // Kept outside the list cell so switching languages keeps the place.
-estadoHistorias = ({ sel: null, filtro: null, desenhar: null })
+estadoHistorias = ({ sel: null, filtro: null, lendo: false, desenhar: null })
 // Closes any open window, shows the given stories in the Stories section (the list narrowed to them
 // when there are several) and scrolls there.
 abrirHistorias = (ids, nome = null) => {
   document.querySelectorAll("dialog[open]").forEach(d => d.close());
   estadoHistorias.filtro = ids.length > 1 ? { ids, nome } : null;
   estadoHistorias.sel = ids[0] ?? null;
+  estadoHistorias.lendo = ids.length === 1;
   estadoHistorias.desenhar?.();
   document.getElementById("historias-navegador")?.scrollIntoView({ behavior: "smooth", block: "start" });
 }
@@ -1850,7 +1851,8 @@ botaoHistoriasTag = (tipo, id, nome) => {
 
 ```{ojs}
 // A scrollable list of stories grouped by year, oldest first, next to a reader that shows the
-// selected one with its photos and a note on its source. On phones the list sits above the reader.
+// selected one with its photos and a note on its source. On phones there is no scrolling box: the page
+// shows either the full list or one full story (est.lendo), with links back to the list.
 {
   const todas = historiasDados.historias;
   if (!todas.length) return htl.html`<p class="historias-vazio">${T("Ainda não há histórias publicadas. Que tal mandar a primeira?", "No stories yet. Why not send the first one?")}</p>`;
@@ -1875,6 +1877,13 @@ botaoHistoriasTag = (tipo, id, nome) => {
   const lista = htl.html`<nav class="historias-indice" aria-label=${T("Lista de histórias", "List of stories")}></nav>`;
   const leitor = htl.html`<article class="historia-leitor" tabindex="-1"></article>`;
   const estreito = () => matchMedia("(max-width: 767.98px)").matches;
+  const raiz = htl.html`<div class="historias-navegador" id="historias-navegador">${filtro}<div class="historias-grade">${lista}${leitor}</div></div>`;
+  // Phones: back from a story to the list, scrolled to the story just read.
+  const voltar = () => {
+    est.lendo = false; desenhar();
+    requestAnimationFrame(() => (lista.querySelector('[aria-current="true"]') ?? raiz).scrollIntoView({ block: "center" }));
+  };
+  const botaoVoltar = classe => htl.html`<button type="button" class=${classe} onclick=${voltar}><i class="bi bi-arrow-left" aria-hidden="true"></i> ${T("Todas as histórias", "All stories")}</button>`;
 
   const desenhar = () => {
     const visiveis = est.filtro ? todas.filter(h => est.filtro.ids.includes(h.id)) : todas;
@@ -1898,7 +1907,7 @@ botaoHistoriasTag = (tipo, id, nome) => {
       <ul>${g.l.map(h => {
         const t = textoHistoria(h);
         return htl.html`<li><button type="button" class="historia-item" aria-current=${h.id === est.sel ? "true" : null}
-            onclick=${() => { est.sel = h.id; desenhar(); if (estreito()) leitor.scrollIntoView({ behavior: "smooth", block: "start" }); }}>
+            onclick=${() => { est.sel = h.id; est.lendo = true; desenhar(); if (estreito()) raiz.scrollIntoView({ block: "start" }); }}>
           <span class="historia-item-titulo">${t.titulo}</span>
           <span class="historia-item-meta">${[autor(h), t.area || h.area, h.mes ? fmtYM(h.mes) : ""].filter(Boolean).join(" · ")}</span>
         </button></li>`;
@@ -1911,10 +1920,13 @@ botaoHistoriasTag = (tipo, id, nome) => {
     leitor.dataset.id = atual.id;
     if (!mesmaHistoria) leitor.scrollTop = 0;
     leitor.replaceChildren(
+      botaoVoltar("historia-voltar historia-voltar-topo"),
       htl.html`<header><h3 class="historia-titulo">${t.titulo}</h3><p class="historia-meta">${meta(atual, t)}${outraLingua(atual)}</p></header>`,
       fotos(atual, t),
       corpo(atual, t),
-      atual.diario ? htl.html`<p class="historia-fonte"><i class="bi bi-journal-text" aria-hidden="true"></i> ${T("Adaptado do diário de missão do autor.", "Adapted from the author’s mission journal.")}</p>` : "");
+      atual.diario ? htl.html`<p class="historia-fonte"><i class="bi bi-journal-text" aria-hidden="true"></i> ${T("Adaptado do diário de missão do autor.", "Adapted from the author’s mission journal.")}</p>` : "",
+      botaoVoltar("pill historia-voltar historia-voltar-fim"));
+    raiz.classList.toggle("lendo", Boolean(est.lendo));
 
     // Keep the selected title in view inside the list without moving the page.
     requestAnimationFrame(() => {
@@ -1928,7 +1940,7 @@ botaoHistoriasTag = (tipo, id, nome) => {
   est.desenhar = desenhar;
   invalidation.then(() => { if (est.desenhar === desenhar) est.desenhar = null; });
   desenhar();
-  return htl.html`<div class="historias-navegador" id="historias-navegador">${filtro}<div class="historias-grade">${lista}${leitor}</div></div>`;
+  return raiz;
 }
 ```
 
