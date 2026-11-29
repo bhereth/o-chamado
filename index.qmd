@@ -1809,8 +1809,8 @@ ordemFotos = {
     <p class="pedido-rotulo">${T("O pedido do Presidente Woodward", "President Woodward’s request")}</p>
     <p class="pedido-chamada">${T("Escreva uma, duas ou mais páginas sobre algo da sua missão.", "Write one, two, or more pages about something from your mission.")}</p>
     <p class="pedido-contexto">${T("No ", "At the ")}<a href="#reencontros">${T("reencontro de abril de 2016", "April 2016 reunion")}</a>${T(
-      ", ele convidou Matthew J. Grow, que serviu conosco na missão e hoje é diretor-gerente do Departamento de História da Igreja, para falar sobre a importância das nossas histórias e pediu que cada missionário escrevesse algo da sua missão, para ser reunido e compartilhado entre nós. Este site continua esse pedido.",
-      ", he invited Matthew J. Grow, who served with us in the mission and is now managing director of the Church History Department, to speak about the importance of our histories and asked each missionary to write something from their mission, to be gathered and shared with one another. This site carries that request forward.")}</p>
+      ", o Presidente Woodward convidou Matthew Grow para falar sobre a importância das nossas histórias. Matthew serviu conosco na missão e hoje é diretor-gerente do Departamento de História da Igreja. O Presidente Woodward também pediu que cada missionário escrevesse algo da sua missão, para ser reunido e compartilhado entre nós. Este site continua esse pedido.",
+      ", President Woodward invited Matthew Grow to speak about the importance of our histories. Matthew served with us in the mission and is now managing director of the Church History Department. President Woodward also asked each missionary to write something from their mission, to be gathered and shared with one another. This site carries that request forward.")}</p>
     <a class="pedido-enviar" href=${emailHistoria}><i class="bi bi-envelope" aria-hidden="true"></i> ${T("Mandar uma história", "Send a story")}</a>
   </div>`;
 }
