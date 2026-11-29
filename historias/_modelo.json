@@ -1,0 +1,28 @@
+{
+  "id": "1998-chuva-em-canoas",
+  "author": "Élder Fulano de Tal",
+  "area": "Canoas",
+  "approximateMonth": "1998-03",
+  "tags": "area:canoas",
+  "languages": {
+    "en": {
+      "title": "Rain in Canoas",
+      "paragraphs": [
+        "This is a template and does not appear on the site (files starting with _ are skipped).",
+        "Copy it with a new name, such as 1998-chuva-em-canoas.json, and make \"id\" match that name without .json.",
+        "One item per paragraph."
+      ]
+    },
+    "pt-BR": {
+      "title": "Chuva em Canoas",
+      "paragraphs": [
+        "Este é um modelo e não aparece no site (arquivos que começam com _ são ignorados).",
+        "Copie com um nome novo, como 1998-chuva-em-canoas.json, e deixe o \"id\" igual a esse nome, sem .json.",
+        "Um item por parágrafo."
+      ]
+    }
+  },
+  "source": {
+    "adaptationNote": "Optional. If the text was adapted from a journal, say what was added."
+  }
+}

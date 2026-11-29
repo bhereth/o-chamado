@@ -97,9 +97,9 @@ writeIfChanged(p("data/photo-tag-reference.csv"), "tag,label,context\n" + tagReg
 
 // ---------- Stories ----------
 
-// Two formats, both in historias/ (files whose name starts with "_", like the template, are skipped):
-// - *.json: bilingual, { id, author, area, approximateMonth, tags, languages: { en|pt-BR: { title, paragraphs } }, source }
-// - *.md: one language; a few "campo: valor" lines between --- and ---, then the story text.
+// One bilingual .json file per story in historias/ (files whose name starts with "_", like the template, are skipped):
+// { id, author, area, approximateMonth, tags, languages: { en|pt-BR: { title, area?, paragraphs } }, source? }
+// A story missing one language still shows (in the other one), with a warning.
 // Each story becomes { id, autor, area, mes, ano, tags, pt, en, diario }, where pt/en are { titulo, paragrafos } or null.
 // Its tags use the same types as photos (area:, zone:, missionary:), and a photo joins a story with story:<id>.
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -113,28 +113,23 @@ const lerMes = (s, onde) => {
 const historias = [];
 const dirH = p("historias");
 if (fs.existsSync(dirH)) {
-  for (const nome of fs.readdirSync(dirH).filter((f) => /\.(md|json)$/.test(f) && !f.startsWith("_")).sort()) {
+  for (const nome of fs.readdirSync(dirH).filter((f) => !f.startsWith("_")).sort()) {
     const onde = `historias/${nome}`;
-    const txt = fs.readFileSync(path.join(dirH, nome), "utf8").replace(/^﻿/, "").replace(/\r\n/g, "\n");
-    let h;
-    if (nome.endsWith(".json")) {
-      let j;
-      try { j = JSON.parse(txt); } catch (e) { avisos.push(`${onde}: JSON inválido (${e.message}).`); continue; }
-      const lingua = (l) => l && l.title ? { titulo: l.title.trim(), area: l.area || null, paragrafos: (l.paragraphs || []).map((par) => inline(par.trim())).filter(Boolean) } : null;
-      const pt = lingua(j.languages?.["pt-BR"] ?? j.languages?.pt), en = lingua(j.languages?.en);
-      if (!pt && !en) { avisos.push(`${onde}: falta "title" em languages.en ou languages.pt-BR.`); continue; }
-      const mes = lerMes(j.approximateMonth, onde);
-      h = { id: j.id || nome.replace(/\.json$/, ""), autor: j.author || "", area: j.area || "", mes, ano: mes ? mes.slice(0, 4) : String(j.year || ""), tagsTexto: j.tags, pt, en, diario: Boolean(j.source) };
-    } else {
-      const m = txt.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
-      if (!m) { avisos.push(`${onde}: falta o cabeçalho entre --- e ---.`); continue; }
-      const campos = Object.fromEntries(m[1].split("\n").map((l) => l.match(/^\s*([\wçãéí]+)\s*:\s*(.*)$/)).filter(Boolean).map((x) => [x[1].toLowerCase(), x[2].trim().replace(/^["']|["']$/g, "")]));
-      if (!campos.titulo) { avisos.push(`${onde}: falta "titulo".`); continue; }
-      const texto = { titulo: campos.titulo, area: null, paragrafos: m[2].trim().split(/\n\s*\n/).map((par) => inline(par.replace(/\n/g, " ").trim())).filter(Boolean) };
-      const en = /^en/i.test(campos.idioma || "");
-      const mes = lerMes(campos.mes, onde);
-      h = { id: nome.replace(/\.md$/, ""), autor: campos.autor || "", area: campos.area || "", mes, ano: mes ? mes.slice(0, 4) : campos.ano || "", tagsTexto: campos.tags, pt: en ? null : texto, en: en ? texto : null, diario: false };
+    if (!nome.endsWith(".json")) {
+      if (/\.(md|txt|docx?)$/i.test(nome)) avisos.push(`${onde}: as histórias agora são só em .json bilíngue; copie historias/_modelo.json (este arquivo não entrou no site).`);
+      continue;
     }
+    const txt = fs.readFileSync(path.join(dirH, nome), "utf8").replace(/^﻿/, "").replace(/\r\n/g, "\n");
+    let j;
+    try { j = JSON.parse(txt); } catch (e) { avisos.push(`${onde}: JSON inválido (${e.message}).`); continue; }
+    const lingua = (l) => l && l.title ? { titulo: l.title.trim(), area: l.area || null, paragrafos: (l.paragraphs || []).map((par) => inline(par.trim())).filter(Boolean) } : null;
+    const pt = lingua(j.languages?.["pt-BR"] ?? j.languages?.pt), en = lingua(j.languages?.en);
+    if (!pt && !en) { avisos.push(`${onde}: falta "title" em languages.en ou languages.pt-BR.`); continue; }
+    if (!pt || !en) avisos.push(`${onde}: falta o texto em ${pt ? "inglês (languages.en)" : "português (languages.pt-BR)"}; a história aparece só em ${pt ? "português" : "inglês"}.`);
+    const id = j.id || nome.replace(/\.json$/, "");
+    if (id !== nome.replace(/\.json$/, "")) avisos.push(`${onde}: o "id" (${id}) é diferente do nome do arquivo.`);
+    const mes = lerMes(j.approximateMonth, onde);
+    const h = { id, autor: j.author || "", area: j.area || "", mes, ano: mes ? mes.slice(0, 4) : String(j.year || ""), tagsTexto: j.tags, pt, en, diario: Boolean(j.source) };
     if (historias.some((x) => x.id === h.id)) { avisos.push(`${onde}: o id "${h.id}" já é usado por outra história.`); continue; }
     const parsed = parseTags(h.tagsTexto, tagRegistry);
     tagErrors.push(...parsed.errors.map((e) => `${onde}: ${e}`));
@@ -151,7 +146,7 @@ fotos.forEach((f) => f.tags.filter((t) => t.type === "story" && !idsHistorias.ha
 
 if (tagErrors.length) throw new Error("Photo and story tags must be corrected before rendering:\n" + tagErrors.join("\n"));
 writeIfChanged(p("data/fotos.json"), JSON.stringify({ geradoDe: "data/fotos.csv (não edite este arquivo; edite a planilha)", fotos, porTag: indexPhotos(fotos) }, null, 1) + "\n");
-writeIfChanged(p("data/historias.json"), JSON.stringify({ geradoDe: "historias/*.json e historias/*.md (não edite este arquivo)", historias }, null, 1) + "\n");
+writeIfChanged(p("data/historias.json"), JSON.stringify({ geradoDe: "historias/*.json (não edite este arquivo)", historias }, null, 1) + "\n");
 
 console.log(`[build-conteudo] ${fotos.length} fotos, ${historias.length} histórias${avisos.length ? `, ${avisos.length} aviso(s):` : "."}`);
 for (const a of avisos) console.log("  ⚠ " + a);

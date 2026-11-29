@@ -12,7 +12,7 @@ image: ../images/woodwards.jpg
 
 :::: {.band .column-screen #discursos}
 ```{=html}
-<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Os Woodward</span><span class="lang-en">The Woodwards</span></span></div>
+<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Os Woodward</span><span class="lang-en">Woodwards</span></span></div>
 ```
 
 ::: {.discursos-woodward #discursos-woodward}
@@ -60,7 +60,11 @@ var TRECHOS = {
   pes: { aba: 0, pt: "inspeção de pés", en: "foot inspection" },
   filmado: { aba: 0, pt: "está sendo filmado", en: "being filmed" },
   mofo: { aba: 1, pt: "Amo mofo", en: "I love mold" },
-  noite: { aba: 1, pt: "noite mais azul", en: "no night as blue" }
+  noite: { aba: 1, pt: "noite mais azul", en: "no night as blue" },
+  reunioes: { aba: 0, pt: "reuniões de missão até mais", en: "mission reunions even more" },
+  sementes: { aba: 1, pt: "plantei muitas sementes", en: "planted lots of seeds" },
+  salvador: { aba: 0, pt: "sei como se sente", en: "I know what it feels like" },
+  trabalhar: { aba: 1, pt: "você se levanta e começa a trabalhar", en: "you get up and get going" }
 };
 function abrirTrecho(chave) {
   var t = TRECHOS[chave];

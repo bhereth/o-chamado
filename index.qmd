@@ -64,7 +64,7 @@ title: ""
 ::: {.band .column-screen #missao}
 ```{=html}
 <div class="secao-topo">
-  <span class="section-eyebrow"><span class="lang-pt">A Missão</span><span class="lang-en">The Mission</span></span>
+  <span class="section-eyebrow"><span class="lang-pt">Missão</span><span class="lang-en">Mission</span></span>
 </div>
 
 <blockquote class="scripture">
@@ -795,7 +795,7 @@ viewof buscaArea = htl.html`<input type="search" id="busca-area" class="form-con
 
 :::: {.band .column-screen #missionarios}
 ```{=html}
-<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Os Missionários</span><span class="lang-en">The Missionaries</span></span></div>
+<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Missionários</span><span class="lang-en">Missionaries</span></span></div>
 ```
 ::: {.wrap}
 
@@ -1611,7 +1611,7 @@ viewof mapaJornada = {
 
 :::: {.band .column-screen .section-muted #templo}
 ```{=html}
-<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">O Templo</span><span class="lang-en">The Temple</span></span></div>
+<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Templo</span><span class="lang-en">Temple</span></span></div>
 ```
 ::: {.wrap}
 
@@ -1972,7 +1972,7 @@ botaoHistoriasTag = (tipo, id, nome) => {
 
 :::: {.band .column-screen .section-dark #reencontros}
 ```{=html}
-<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Os Reencontros</span><span class="lang-en">The Reunions</span></span></div>
+<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Reencontros</span><span class="lang-en">Reunions</span></span></div>
 ```
 ::: {.wrap-narrow}
 
@@ -2027,7 +2027,7 @@ botaoHistoriasTag = (tipo, id, nome) => {
 
 ::: {.band .column-screen #woodwards}
 ```{=html}
-<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Os Woodward</span><span class="lang-en">The Woodwards</span></span></div>
+<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Os Woodward</span><span class="lang-en">Woodwards</span></span></div>
 ```
 
 ```{=html}
@@ -2056,7 +2056,7 @@ botaoHistoriasTag = (tipo, id, nome) => {
 
 :::: {.band .column-screen .section-muted #jornal}
 ```{=html}
-<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Os Jornais</span><span class="lang-en">The Newsletters</span></span></div>
+<div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Jornais</span><span class="lang-en">Newsletters</span></span></div>
 ```
 ::: {.wrap}
 

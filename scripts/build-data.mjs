@@ -313,10 +313,18 @@ const out = {
     ({ id, titulo, plaqueta, nacionalidade, chegada, saida })),
   snapshots,
 };
-// Only touch files whose content changed, so unchanged data doesn't fight editors/locks.
+// Only touch files whose content changed, so unchanged data doesn't fight editors/locks. On Windows a
+// file that was just read (by the editor, `quarto preview` or a virus scan) can briefly refuse to be
+// opened for writing ("UNKNOWN: unknown error, open"), so wait a moment and try again a few times.
 const writeIfChanged = (f, text) => {
   if (fs.existsSync(p(f)) && fs.readFileSync(p(f), "utf8") === text) return;
-  fs.writeFileSync(p(f), text);
+  for (let tentativa = 1; ; tentativa++) {
+    try { fs.writeFileSync(p(f), text); return; }
+    catch (e) {
+      if (tentativa >= 6 || !["UNKNOWN", "EBUSY", "EPERM"].includes(e.code)) throw e;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 250 * tentativa); // brief pause
+    }
+  }
 };
 writeIfChanged("data/quadro.json", JSON.stringify(out) + "\n");
 

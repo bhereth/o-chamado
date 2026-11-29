@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo tagger · O Chamado</title>
+<style>
+  :root { --green: #1b5e46; --ink: #22261f; --muted: #6b6f63; --paper: #fff; --bg: #faf7f1; --line: #e3ddd0; --warn: #9a5b00; --bad: #b3261e; --gold: #e8b923; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); height: 100vh; display: grid; grid-template-columns: 330px 1fr; }
+  button { font: inherit; cursor: pointer; }
+  input, textarea { font: inherit; color: inherit; }
+
+  /* List */
+  aside { border-right: 1px solid var(--line); background: var(--paper); display: flex; flex-direction: column; min-height: 0; }
+  aside header { padding: 0.9rem 0.9rem 0.6rem; border-bottom: 1px solid var(--line); }
+  aside h1 { margin: 0 0 0.6rem; font-size: 1.05rem; }
+  .filtros { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.5rem; }
+  .filtros button { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 0.2rem 0.65rem; font-size: 0.82rem; }
+  .filtros button.on { background: var(--green); border-color: var(--green); color: #fff; }
+  #busca { width: 100%; padding: 0.4rem 0.6rem; border: 1px solid var(--line); border-radius: 6px; }
+  #lista { list-style: none; margin: 0; padding: 0.3rem; overflow-y: auto; flex: 1; }
+  #lista li button { display: grid; grid-template-columns: 64px 1fr; gap: 0.6rem; align-items: center; width: 100%; padding: 0.35rem; border: 0; border-radius: 6px; background: none; text-align: left; }
+  #lista li button:hover { background: #f3efe6; }
+  #lista li button.atual { background: #e6efe9; outline: 2px solid var(--green); }
+  #lista img { width: 64px; height: 48px; object-fit: cover; border-radius: 4px; background: #ddd; }
+  .nome { font-size: 0.78rem; color: var(--muted); word-break: break-all; }
+  .leg { font-size: 0.85rem; display: block; }
+  .leg.vazia { color: var(--bad); font-style: italic; }
+  .contagem { font-size: 0.78rem; color: var(--muted); padding: 0.4rem 0.9rem; border-top: 1px solid var(--line); }
+
+  /* Editor */
+  main { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(360px, 1fr); min-height: 0; }
+  .foto { background: #141414; display: flex; flex-direction: column; min-height: 0; }
+  .foto .img { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+  .foto img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .foto .barra { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.6rem 1rem; color: #ece8df; font-size: 0.85rem; }
+  .foto .barra button { background: transparent; color: #ece8df; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 0.3rem 0.9rem; }
+  .foto .barra button:hover { background: rgba(255,255,255,.12); }
+  #arquivo { word-break: break-all; opacity: 0.8; }
+  form { padding: 1rem 1.2rem; overflow-y: auto; min-height: 0; }
+  label { display: block; font-weight: 600; font-size: 0.85rem; margin: 0.8rem 0 0.25rem; }
+  label small { font-weight: 400; color: var(--muted); }
+  form input[type=text], form textarea { width: 100%; padding: 0.45rem 0.6rem; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+  form textarea { min-height: 3.2rem; resize: vertical; }
+  .linha { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.35rem; min-height: 1.6rem; }
+  .chip { display: inline-flex; align-items: center; gap: 0.3rem; background: #e6efe9; border-radius: 999px; padding: 0.15rem 0.3rem 0.15rem 0.65rem; font-size: 0.82rem; }
+  .chip.ruim { background: #f8dcd9; }
+  .chip button { border: 0; background: none; color: var(--muted); padding: 0 0.3rem; }
+  .chip small { color: var(--muted); }
+  .sugestoes { position: relative; }
+  #sugest { position: absolute; z-index: 5; left: 0; right: 0; top: 100%; margin: 0; padding: 0.25rem; list-style: none; background: #fff; border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 8px 20px rgba(0,0,0,.12); max-height: 260px; overflow-y: auto; }
+  #sugest li { padding: 0.3rem 0.5rem; border-radius: 4px; cursor: pointer; font-size: 0.85rem; }
+  #sugest li.on, #sugest li:hover { background: #e6efe9; }
+  #sugest li small { color: var(--muted); }
+  .dica { font-size: 0.78rem; color: var(--muted); margin-top: 0.25rem; }
+  #avisos { list-style: none; padding: 0; margin: 1rem 0 0; }
+  #avisos li { font-size: 0.85rem; padding: 0.35rem 0.6rem; border-radius: 6px; margin-bottom: 0.3rem; background: #fff4e0; color: var(--warn); }
+  #avisos li.ruim { background: #fbe4e2; color: var(--bad); }
+  .acoes { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; align-items: center; }
+  .acoes button { border-radius: 999px; padding: 0.45rem 1.1rem; border: 1px solid var(--green); background: #fff; color: var(--green); font-weight: 600; }
+  .acoes button.principal { background: var(--green); color: #fff; }
+  .acoes button:disabled { opacity: 0.5; cursor: default; }
+  #estado { font-size: 0.85rem; color: var(--muted); }
+  #estado.ok { color: var(--green); }
+  #estado.erro { color: var(--bad); }
+  details { margin-top: 1.2rem; font-size: 0.85rem; }
+  details pre { white-space: pre-wrap; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 0.6rem; max-height: 240px; overflow: auto; }
+  .vazio { color: var(--muted); padding: 2rem; }
+</style>
+</head>
+<body>
+<aside>
+  <header>
+    <h1>Photo tagger</h1>
+    <div class="filtros" id="filtros">
+      <button data-f="todas" class="on">All</button>
+      <button data-f="semlegenda">Needs caption</button>
+      <button data-f="novas">Not in sheet</button>
+    </div>
+    <input id="busca" type="search" placeholder="Search file, caption or tag" autocomplete="off">
+  </header>
+  <ul id="lista"></ul>
+  <div class="contagem" id="contagem"></div>
+</aside>
+
+<main>
+  <section class="foto">
+    <div class="img"><img id="imagem" alt=""></div>
+    <div class="barra">
+      <button type="button" id="ant" title="Previous (Alt+←)">← Prev</button>
+      <span id="arquivo"></span>
+      <button type="button" id="prox" title="Next (Alt+→)">Next →</button>
+    </div>
+  </section>
+
+  <form id="form" autocomplete="off">
+    <div id="sem-foto" class="vazio" hidden>No photo selected.</div>
+    <div id="campos">
+      <div class="linha">
+        <div>
+          <label for="mes">Month <small>AAAA-MM</small></label>
+          <input type="text" id="mes" placeholder="1998-03">
+        </div>
+        <div>
+          <label for="cortesia">Courtesy of</label>
+          <input type="text" id="cortesia" placeholder="Élder Hereth">
+        </div>
+      </div>
+
+      <label for="legenda_pt">Caption (Portuguese)</label>
+      <textarea id="legenda_pt" placeholder="Batismo em Canoas"></textarea>
+      <label for="legenda_en">Caption (English)</label>
+      <textarea id="legenda_en" placeholder="A baptism in Canoas"></textarea>
+
+      <label for="tag-busca">Tags <small>area, zone, missionary (only who appears), arrival/departure, story</small></label>
+      <div class="chips" id="chips"></div>
+      <div class="sugestoes">
+        <input type="text" id="tag-busca" placeholder="Type an area, zone, missionary or story…">
+        <ul id="sugest" hidden></ul>
+      </div>
+      <div class="dica">Enter adds the highlighted tag. You can also type a full tag, like <code>arrival:1997-10</code>.</div>
+
+      <ul id="avisos"></ul>
+
+      <div class="acoes">
+        <button type="submit" class="principal" id="salvar">Save</button>
+        <button type="button" id="salvar-prox">Save &amp; next</button>
+        <button type="button" id="checar">Check site data</button>
+        <span id="estado"></span>
+      </div>
+      <details id="saida-wrap"><summary>Site data check output</summary><pre id="saida"></pre></details>
+      <p class="dica">Ctrl+S saves. Each save keeps a backup of the previous fotos.csv in tools/photo-tagger/backups/. After tagging, run <code>quarto render</code> and publish as usual.</p>
+    </div>
+  </form>
+</main>
+
+<script>
+const $ = s => document.querySelector(s);
+let dados = { rows: [], unlisted: [], tags: [], stories: [] };
+let itens = [];        // every photo: rows from the sheet plus files not in it yet
+let filtro = "todas", atual = null, tags = [], sujo = false;
+const conhecidas = new Map();  // "type:id" -> label/context for area, zone, missionary, story
+
+async function carregar(manter) {
+  dados = await (await fetch("/api/state")).json();
+  conhecidas.clear();
+  for (const t of dados.tags) conhecidas.set(t.tag, t);
+  for (const s of dados.stories) conhecidas.set("story:" + s.id, { tag: "story:" + s.id, label: s.title, context: "story" });
+  itens = [...dados.rows.map(r => ({ ...r, naPlanilha: true })),
+           ...dados.unlisted.map(f => ({ arquivo: f, mes: "", tags: "", cortesia: "", legenda_pt: "", legenda_en: "", exists: true, naPlanilha: false }))];
+  desenharLista();
+  const alvo = manter && itens.find(i => i.arquivo === manter) || visiveis()[0];
+  if (alvo) abrir(alvo.arquivo, true); else mostrarVazio();
+}
+
+const semLegenda = i => !i.legenda_pt.trim() || !i.legenda_en.trim();
+function visiveis() {
+  const q = $("#busca").value.trim().toLowerCase();
+  return itens.filter(i =>
+    (filtro === "todas" || (filtro === "semlegenda" && semLegenda(i)) || (filtro === "novas" && !i.naPlanilha)) &&
+    (!q || [i.arquivo, i.legenda_pt, i.legenda_en, i.tags].join(" ").toLowerCase().includes(q)));
+}
+
+function desenharLista() {
+  const v = visiveis();
+  $("#lista").replaceChildren(...v.map(i => {
+    const li = document.createElement("li"), b = document.createElement("button");
+    b.type = "button"; b.dataset.arquivo = i.arquivo; if (atual && i.arquivo === atual.arquivo) b.className = "atual";
+    const leg = i.legenda_en || i.legenda_pt;
+    b.innerHTML = `<img loading="lazy" alt=""><span><span class="leg"></span><span class="nome"></span></span>`;
+    b.querySelector("img").src = "/fotos/" + i.arquivo.split("/").map(encodeURIComponent).join("/");
+    b.querySelector(".leg").textContent = leg || (i.naPlanilha ? "No caption" : "Not in sheet yet");
+    if (!leg) b.querySelector(".leg").classList.add("vazia");
+    b.querySelector(".nome").textContent = i.arquivo;
+    b.onclick = () => trocar(i.arquivo);
+    li.append(b); return li;
+  }));
+  const falta = itens.filter(semLegenda).length;
+  $("#contagem").textContent = `${v.length} shown · ${itens.length} photos · ${falta} need a caption · ${dados.unlisted.length} not in sheet`;
+}
+
+function trocar(arquivo) {
+  if (sujo && !confirm("This photo has unsaved changes. Leave without saving?")) return;
+  abrir(arquivo);
+}
+
+function abrir(arquivo, semRolar) {
+  atual = itens.find(i => i.arquivo === arquivo); if (!atual) return;
+  $("#sem-foto").hidden = true; $("#campos").hidden = false;
+  $("#imagem").src = "/fotos/" + arquivo.split("/").map(encodeURIComponent).join("/");
+  $("#arquivo").textContent = arquivo + (atual.naPlanilha ? "" : "  (not in sheet yet)");
+  for (const c of ["mes", "cortesia", "legenda_pt", "legenda_en"]) $("#" + c).value = atual[c] || "";
+  if (!atual.naPlanilha && !atual.cortesia) $("#cortesia").value = "Élder Hereth";
+  tags = (atual.tags || "").split(";").map(s => s.trim()).filter(Boolean);
+  desenharChips(); checar(); sujo = !atual.naPlanilha; estado("");
+  document.querySelectorAll("#lista button").forEach(b => b.classList.toggle("atual", b.dataset.arquivo === arquivo));
+  if (!semRolar) document.querySelector("#lista button.atual")?.scrollIntoView({ block: "nearest" });
+}
+function mostrarVazio() { $("#sem-foto").hidden = false; $("#campos").hidden = true; $("#imagem").removeAttribute("src"); $("#arquivo").textContent = ""; }
+
+// ----- tags -----
+const descrever = t => conhecidas.get(t)?.label;
+function desenharChips() {
+  $("#chips").replaceChildren(...tags.map((t, k) => {
+    const c = document.createElement("span"); c.className = "chip" + (problemaTag(t) ? " ruim" : "");
+    const nome = descrever(t);
+    c.innerHTML = `<span></span><button type="button" title="Remove">×</button>`;
+    c.firstChild.textContent = t; if (nome && nome !== t.split(":")[1]) { const s = document.createElement("small"); s.textContent = nome; c.firstChild.after(" ", s); }
+    c.querySelector("button").onclick = () => { tags.splice(k, 1); desenharChips(); mudou(); };
+    return c;
+  }));
+}
+function adicionarTag(t) {
+  t = t.trim().replace(/^zona:/, "zone:").replace(/^missionario:/, "missionary:");
+  if (!t || tags.includes(t)) return;
+  tags.push(t); desenharChips(); mudou();
+}
+function sugestoes(q) {
+  q = q.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  if (q.length < 2) return [];
+  const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const out = [];
+  for (const t of conhecidas.values()) if (norm(t.tag).includes(q) || norm(t.label).includes(q)) out.push(t);
+  const mes = $("#mes").value.trim();
+  if (/^\d{4}-\d{2}$/.test(mes)) for (const tipo of ["arrival", "departure"]) if (tipo.startsWith(q) || q.startsWith(tipo)) out.unshift({ tag: `${tipo}:${mes}`, label: tipo === "arrival" ? "arrival photo for this month" : "farewell photo for this month", context: "" });
+  return out.slice(0, 40);
+}
+let escolhida = 0;
+function mostrarSugestoes() {
+  const l = sugestoes($("#tag-busca").value); escolhida = 0;
+  const ul = $("#sugest"); ul.hidden = !l.length;
+  ul.replaceChildren(...l.map((t, k) => {
+    const li = document.createElement("li"); if (k === 0) li.className = "on";
+    li.textContent = t.tag + " "; const s = document.createElement("small"); s.textContent = [t.label, t.context].filter(Boolean).join(" · "); li.append(s);
+    li.onmousedown = e => { e.preventDefault(); adicionarTag(t.tag); $("#tag-busca").value = ""; ul.hidden = true; };
+    return li;
+  }));
+}
+$("#tag-busca").addEventListener("input", mostrarSugestoes);
+$("#tag-busca").addEventListener("blur", () => setTimeout(() => $("#sugest").hidden = true, 150));
+$("#tag-busca").addEventListener("keydown", e => {
+  const lis = [...$("#sugest").children];
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    e.preventDefault(); if (!lis.length) return;
+    escolhida = (escolhida + (e.key === "ArrowDown" ? 1 : -1) + lis.length) % lis.length;
+    lis.forEach((li, k) => li.classList.toggle("on", k === escolhida)); lis[escolhida].scrollIntoView({ block: "nearest" });
+  } else if (e.key === "Enter") {
+    e.preventDefault();
+    const v = $("#tag-busca").value.trim();
+    if (!$("#sugest").hidden && lis[escolhida]) adicionarTag(lis[escolhida].firstChild.textContent.trim());
+    else if (v.includes(":")) adicionarTag(v);
+    $("#tag-busca").value = ""; $("#sugest").hidden = true;
+  } else if (e.key === "Escape") $("#sugest").hidden = true;
+});
+
+// ----- checks (the site build does the final validation) -----
+function problemaTag(t) {
+  const m = t.match(/^([a-z]+):(.+)$/);
+  if (!m) return `"${t}" isn't a tag (use type:value)`;
+  const [, tipo, val] = m;
+  if (["area", "zone", "missionary", "story"].includes(tipo) && !conhecidas.has(t)) return `Unknown ${tipo}: "${val}". Pick one from the suggestions.`;
+  if ((tipo === "arrival" || tipo === "departure") && !/^\d{4}-\d{2}$/.test(val)) return `${tipo} needs a month like ${tipo}:1997-10`;
+  return null;
+}
+function checar() {
+  const avisos = [];
+  const mes = $("#mes").value.trim(), pt = $("#legenda_pt").value.trim(), en = $("#legenda_en").value.trim();
+  if (mes && !/^\d{4}-(0[1-9]|1[0-2])$/.test(mes)) avisos.push(["ruim", "Month must look like 1998-03."]);
+  for (const t of tags) { const p = problemaTag(t); if (p) avisos.push(["ruim", p]); }
+  for (const t of tags) { const m = t.match(/^(arrival|departure):(\d{4}-\d{2})$/); if (m && mes && m[2] !== mes) avisos.push(["", `${t} doesn't match the month (${mes}).`]); if (m && !mes) avisos.push(["", `Fill in the month too (${m[2]}) for the ${m[1]} photo.`]); }
+  if (!pt && en) avisos.push(["", "Missing the Portuguese caption."]);
+  if (pt && !en) avisos.push(["", "Missing the English caption."]);
+  for (const [txt, lang] of [[pt, "Portuguese"], [en, "English"]]) {
+    if (/[^.]\.$/.test(txt)) avisos.push(["", `${lang} caption ends with a period: keep it only if it's a full sentence.`]);
+    const m = txt.match(/(^|[^A-Za-zÀ-ÿ])(élder|elder|síster|sister|presidente|president|irmã|irmão)\s+[A-ZÁÉÍÓÚ]/);
+    if (m) avisos.push(["", `${lang} caption: "${m[2]}" before a name is a title and needs a capital letter.`]);
+  }
+  if (/\bSister\s+[A-Z]/.test(pt)) avisos.push(["", "In Portuguese the site uses “Síster” (with the accent)."]);
+  $("#avisos").replaceChildren(...avisos.map(([c, txt]) => { const li = document.createElement("li"); li.className = c; li.textContent = txt; return li; }));
+  return avisos;
+}
+function mudou() { sujo = true; checar(); estado(""); }
+for (const id of ["mes", "cortesia", "legenda_pt", "legenda_en"]) $("#" + id).addEventListener("input", mudou);
+
+// ----- save / navigate -----
+function estado(txt, cls) { const e = $("#estado"); e.textContent = txt; e.className = cls || ""; }
+async function salvar() {
+  if (!atual) return false;
+  const ruins = checar().filter(([c]) => c === "ruim");
+  if (ruins.length && !confirm("Some tags or the month look wrong (shown in red). Save anyway?")) return false;
+  const valores = { arquivo: atual.arquivo, tags: tags.join(";") };
+  for (const c of ["mes", "cortesia", "legenda_pt", "legenda_en"]) valores[c] = $("#" + c).value.trim();
+  $("#salvar").disabled = true;
+  try {
+    const r = await (await fetch("/api/save", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(valores) })).json();
+    if (!r.ok) throw new Error(r.error || "save failed");
+    Object.assign(atual, valores, { naPlanilha: true }); dados.unlisted = dados.unlisted.filter(f => f !== atual.arquivo);
+    sujo = false; estado("Saved ✓", "ok"); desenharLista();
+    document.querySelectorAll("#lista button").forEach(b => b.classList.toggle("atual", b.dataset.arquivo === atual.arquivo));
+    return true;
+  } catch (e) { estado("Not saved: " + e.message, "erro"); return false; }
+  finally { $("#salvar").disabled = false; }
+}
+function vizinho(passo) {
+  const v = visiveis(); const k = v.findIndex(i => i.arquivo === atual?.arquivo);
+  return v[(k + passo + v.length) % v.length];
+}
+$("#form").addEventListener("submit", e => { e.preventDefault(); salvar(); });
+$("#salvar-prox").onclick = async () => {
+  // In "Needs caption", the photo just captioned leaves the list, so pick the next one first.
+  const prox = vizinho(1);
+  if (await salvar()) { desenharLista(); const v = visiveis(); abrir((v.find(i => i.arquivo === prox?.arquivo) || v[0] || atual).arquivo); }
+};
+$("#ant").onclick = () => { const i = vizinho(-1); if (i) trocar(i.arquivo); };
+$("#prox").onclick = () => { const i = vizinho(1); if (i) trocar(i.arquivo); };
+document.addEventListener("keydown", e => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") { e.preventDefault(); salvar(); }
+  if (e.altKey && e.key === "ArrowLeft") { e.preventDefault(); $("#ant").click(); }
+  if (e.altKey && e.key === "ArrowRight") { e.preventDefault(); $("#prox").click(); }
+});
+window.addEventListener("beforeunload", e => { if (sujo) { e.preventDefault(); e.returnValue = ""; } });
+
+$("#filtros").onclick = e => {
+  const b = e.target.closest("button"); if (!b) return;
+  filtro = b.dataset.f; document.querySelectorAll("#filtros button").forEach(x => x.classList.toggle("on", x === b));
+  desenharLista();
+};
+$("#busca").addEventListener("input", desenharLista);
+$("#checar").onclick = async () => {
+  estado("Checking…"); const r = await (await fetch("/api/check", { method: "POST" })).json();
+  $("#saida").textContent = r.output || r.error || ""; $("#saida-wrap").open = true;
+  estado(r.ok ? "Site data OK ✓" : "Site check found problems (see below)", r.ok ? "ok" : "erro");
+};
+
+carregar();
+</script>
+</body>
+</html>

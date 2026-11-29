@@ -1,6 +1,6 @@
 # Como adicionar fotos e histórias ao site
 
-Nada disso exige mexer em código. Depois de qualquer mudança, gere o site de novo com `quarto render` e publique.
+Nada disso exige mexer em código. Depois de qualquer mudança, gere o site de novo com `quarto render` e publique (veja **Publicar**, no fim).
 
 ## Fotos
 
@@ -13,37 +13,35 @@ Nada disso exige mexer em código. Depois de qualquer mudança, gere o site de n
 | `mes` | opcional: mês da foto (`AAAA-MM`) | `1999-08` |
 | `tags` | opcional: onde a foto aparece além da seção Fotos (veja abaixo), separadas por `;` | `area:gramado;zone:caxias do sul` |
 | `cortesia` | quem tirou ou mandou a foto | `Élder Hereth` |
-| `legenda_pt` | legenda em português | `Batismo em Canoas.` |
-| `legenda_en` | legenda em inglês | `A baptism in Canoas.` |
+| `legenda_pt` | legenda em português | `Batismo em Canoas` |
+| `legenda_en` | legenda em inglês | `A baptism in Canoas` |
 
 O programa lê as colunas pelo nome do cabeçalho, então a ordem não importa para o site. Ela existe só para facilitar o preenchimento: dados principais primeiro, legendas por último.
 
-**Onde a foto aparece:** toda foto da planilha aparece na seção **Fotos**, que mostra todas em ordem aleatória. Os outros lugares vêm só das `tags`. Não há mais galerias no fim das seções.
+**Legendas:** sem ponto final, a não ser que a legenda seja uma frase completa ("Batismo em Canoas", não "Batismo em Canoas."). Para os títulos antes de nomes, veja **Nomes e títulos**, abaixo.
+
+**Onde a foto aparece:** toda foto da planilha aparece na seção **Fotos**, que mostra todas em ordem aleatória. Os outros lugares vêm só das `tags`.
 
 **A planilha é só para fotos dos missionários.** As fotos do carrossel do topo (do Élder George) estão colocadas à mão no site e não estão na planilha, então não aparecem na seção Fotos. Imagens de outras fontes (o Templo, o retrato dos Woodward, a Serra Gaúcha em Sobre) ficam em `images/`, fora da planilha: estão colocadas à mão na página, com o crédito e a licença escritos junto delas.
 
-### Tags: fotos nos quadros e nos detalhes dos missionários
+### Tags: fotos nos quadros, nos detalhes dos missionários e nas histórias
 
 Copie os identificadores de **`data/photo-tag-reference.csv`**, gerado automaticamente a cada renderização. Ele lista a tag, o nome e o contexto (zonas de uma área ou datas de um missionário). Não edite esse arquivo: edite a coluna `tags` de `fotos.csv`.
 
 - `area:marau`: câmera ao lado da área no quadro e botão no histórico da área.
 - `zone:caxias do sul`: câmera ao lado do nome da zona, inclusive nos cartões fechados do celular.
 - `missionary:e-hereth-1997-10`: botão Fotos nos detalhes desse missionário; nenhum ícone junto ao nome dele no quadro.
-- Combine tags com ponto e vírgula: `area:gramado;zone:caxias do sul`. A mesma foto pode estar em várias galerias sem duplicação.
-- `arrival:1997-10` ou `departure:1999-08`: foto de chegada ou despedida. Ela aparece no painel **Chegadas e saídas** daquele mês (o mês ganha um ícone de câmera) e na jornada, no escritório, quando a jornada chega à etapa correspondente. Preencha também `mes` com o mesmo mês. Só `mes`, sem essa tag, não coloca a foto no painel.
-- Uma foto pode ter várias tags do mesmo tipo, por exemplo duas zonas numa reunião conjunta: `zone:santo angelo;zone:ijui`.
+- `arrival:1997-10` ou `departure:1999-08`: foto de chegada ou despedida. No mês correspondente da seção Missionários, ela aparece acima da lista de nomes: a de chegada no painel **Chegadas**, a de despedida no painel **Saídas** (e o mês ganha um ícone de câmera). Também aparece na jornada, no escritório, quando a jornada chega à etapa correspondente. Preencha também `mes` com o mesmo mês. Só `mes`, sem essa tag, não coloca a foto no painel.
+- `story:silent-night-in-two-languages`: a foto aparece no topo dessa história (veja **Histórias**, abaixo).
+- Combine tags com ponto e vírgula: `area:gramado;zone:caxias do sul`. A mesma foto pode estar em várias galerias sem duplicação. Uma foto pode ter várias tags do mesmo tipo, por exemplo duas zonas numa reunião conjunta: `zone:santo angelo;zone:ijui`.
 
 As tags são independentes: uma tag de área não marca automaticamente todas as zonas onde ela esteve. No quadro de transferências, as câmeras mostram fotos sem data e fotos do mês selecionado. As galerias abertas na jornada ou nos detalhes mostram todas as fotos vinculadas.
 
-Use a identidade exata para missionários com o mesmo nome e para áreas ambíguas. Por exemplo, `area:rio branco|poa` e `area:rio branco|serra` são áreas diferentes. Tags conhecidas inválidas ou ambíguas interrompem a geração com uma mensagem e sugestões, em vez de ligar a foto ao lugar errado. Iniciais, autoria e cortesia nunca são usadas para deduzir quem aparece numa foto.
+Use a identidade exata para missionários com o mesmo nome e para áreas ambíguas. Por exemplo, `area:rio branco|poa` e `area:rio branco|serra` são áreas diferentes. Tags conhecidas inválidas ou ambíguas interrompem a geração com uma mensagem e sugestões, em vez de ligar a foto ao lugar errado. Iniciais, autoria e cortesia nunca são usadas para deduzir quem aparece numa foto. Só marque com `missionary:` quem aparece na foto.
 
-Outros tipos, como `event:natal-1997`, são aceitos e indexados, mas só passam a aparecer em um novo local quando esse tipo ganha uma regra de exibição. Os tipos internos são `area`, `zone`, `missionary`, `arrival` e `departure`. O programa também aceita `zona` e `missionario`, mas use os nomes em inglês para a planilha ficar uniforme. Se seu CSV usa `;` como separador de colunas, coloque entre aspas o campo que contém várias tags.
-
-Para verificar a lógica: `node --test scripts/photo-tags.test.mjs`. Para atualizar a referência sem renderizar: `node scripts/build-conteudo.mjs` (depois de atualizar `quadro.json` com `node scripts/build-data.mjs`, se os registros mudaram).
+Os tipos com lugar no site são `area`, `zone`, `missionary`, `arrival`, `departure` e `story`. Outros tipos, como `event:natal-1997`, são aceitos e guardados, mas só passam a aparecer em algum lugar quando ganham uma regra de exibição. O programa também aceita `zona` e `missionario`, mas use os nomes em inglês para a planilha ficar uniforme. Se seu CSV usa `;` como separador de colunas, coloque entre aspas o campo que contém várias tags.
 
 O crédito é montado sozinho a partir de `cortesia`: "Foto: cortesia do Élder Hereth" / "Photo courtesy of Elder Hereth".
-
-Ao gerar o site, o terminal mostra `[build-conteudo] N fotos, N histórias` e avisa (⚠) se algum arquivo não existe ou se o mês não foi reconhecido. Uma tag errada ou ambígua interrompe a geração com a lista do que corrigir.
 
 Antes de publicar uma foto com pessoas, confirme que quem mandou concorda com a publicação. Só cite nomes na legenda com a permissão da pessoa. Se alguém pedir para tirar uma foto ou o nome, apague a linha da planilha (ou o nome da legenda) e gere o site de novo. A seção Fotos avisa isso aos visitantes.
 
@@ -55,40 +53,59 @@ Para a esposa do presidente da missão e para as missionárias, o site usa **Sí
 
 ## Histórias
 
-Há dois formatos, ambos na pasta **`historias/`**. Arquivos que começam com `_` são ignorados.
-
-**Bilíngue (`.json`)**, o formato das histórias já publicadas. Uma história por arquivo, com o mesmo texto em português e inglês:
+Cada história é um arquivo **`.json`** bilíngue na pasta **`historias/`**, com o mesmo texto em português e inglês. Para começar uma, copie **`historias/_modelo.json`** com um nome novo, por exemplo `historias/1998-chuva-em-canoas.json`. Arquivos que começam com `_` (o modelo) são ignorados, e outros formatos (`.md`, `.txt`, `.docx`) não entram no site: a geração avisa (⚠) para passá-los para `.json`.
 
 ```json
 {
-  "id": "silent-night-in-two-languages",
+  "id": "1998-chuva-em-canoas",
   "author": "Élder Hereth",
-  "area": "Santa Rosa",
-  "approximateMonth": "1997-12",
-  "tags": "area:cruzeiro;area:santa rosa;missionary:e-hereth-1997-10",
+  "area": "Canoas",
+  "approximateMonth": "1998-03",
+  "tags": "area:canoas;missionary:e-hereth-1997-10",
   "languages": {
-    "en": { "title": "Silent Night in Two Languages", "paragraphs": ["…", "…"] },
-    "pt-BR": { "title": "Noite Feliz em dois idiomas", "area": "Santa Rosa", "paragraphs": ["…", "…"] }
+    "en": { "title": "Rain in Canoas", "paragraphs": ["First paragraph.", "Second paragraph."] },
+    "pt-BR": { "title": "Chuva em Canoas", "paragraphs": ["Primeiro parágrafo.", "Segundo parágrafo."] }
   },
-  "source": { "document": "…", "adaptationNote": "…" }
+  "source": { "adaptationNote": "Adapted from the author's mission journal with light edits." }
 }
 ```
 
-- `id`: igual ao nome do arquivo, sem `.json`. É ele que as fotos usam para se ligar à história.
+- `id`: igual ao nome do arquivo, sem `.json`. É ele que as fotos usam para se ligar à história (`story:<id>`). Depois de publicada, não mude o `id`: troque só o título.
 - `author`: o nome usado na missão (`Élder Hereth`, não o nome completo).
-- `area`: como aparece no cartão. Se o nome muda de um idioma para outro, ponha a versão em português em `languages.pt-BR.area` (por exemplo `MTC` → `CTM`).
-- `approximateMonth`: mês da história (`AAAA-MM`). Ordena a lista e aparece no cartão.
+- `area`: como aparece na lista e no topo da história. Se o nome muda de um idioma para outro, ponha a versão em português em `languages.pt-BR.area` (por exemplo `MTC` → `CTM`).
+- `approximateMonth`: mês da história (`AAAA-MM`). Ordena a lista e aparece junto do título.
 - `tags`: as mesmas tags das fotos (veja acima e `data/photo-tag-reference.csv`). Use a área do quadro, que pode não ser o nome da cidade. Em dezembro de 1997, por exemplo, o Élder Hereth estava na área **Cruzeiro**, em Santa Rosa. Com `area:` a história ganha um botão **Histórias** na janela da área no quadro; com `missionary:`, nos detalhes do missionário.
-- `source`: opcional. Quando existe, o cartão mostra "Adaptado do diário de missão do autor".
+- `paragraphs`: um item por parágrafo. Aspas dentro do texto vão como `\"` (ou use aspas curvas “ ”).
+- `source`: opcional. Quando existe, a história termina com "Adaptado do diário de missão do autor". Se o texto foi adaptado, diga em `adaptationNote` o que foi acrescentado, para que se saiba depois o que é do diário e o que não é.
 
-**Um idioma (`.md`)**, mais simples, para histórias que chegam por e-mail:
+Se faltar um dos idiomas, a história ainda aparece (no outro idioma), mas a geração avisa (⚠) qual está faltando. Ela também avisa se o `id` não for igual ao nome do arquivo.
 
-1. Copie **`historias/_modelo.md`** com um nome novo, por exemplo `historias/1998-chuva-em-canoas.md`.
-2. Troque os campos do topo (`titulo`, `autor`, `ano`, `area`, `idioma`) e escreva a história embaixo, com uma linha em branco entre os parágrafos. Também são aceitos `mes` (`AAAA-MM`) e `tags`.
-3. Gere o site de novo.
+**Fotos de uma história:** em `data/fotos.csv`, acrescente `story:<id>` às `tags` da foto, por exemplo `story:silent-night-in-two-languages`. A foto aparece no topo da história, e o visualizador de fotos ganha um link "Ler a história". Uma foto pode estar em mais de uma história. Um `story:` com um id que não existe interrompe a geração.
 
-**Fotos de uma história:** em `data/fotos.csv`, acrescente `story:<id>` às `tags` da foto, por exemplo `story:silent-night-in-two-languages`. A foto aparece dentro da história, e o visualizador de fotos ganha um link "Ler a história". Uma foto pode estar em mais de uma história. Um `story:` com um id que não existe interrompe a geração.
+**Nomes nas histórias:** como nas legendas, só cite pelo nome quem concordou, ou quem já está nos registros da missão no papel de missionário. Os títulos seguem **Nomes e títulos**.
 
-As histórias aparecem na seção **Histórias**, da mais antiga para a mais recente, no idioma de quem lê (ou no outro, se só houver um).
+As histórias aparecem na seção **Histórias**: uma lista por ano, da mais antiga para a mais recente, e a história escolhida ao lado (no celular, a lista e depois a história inteira). Cada uma aparece no idioma de quem lê (ou no outro, se só houver um).
 
-O botão "Mandar uma história" abre um e-mail para info@ochamado.org com um modelo: título, nome na missão, ano, área, a história e a autorização para publicar. Quando chegar uma, é só passá-la para um arquivo como acima.
+O banner "O pedido do Presidente Woodward" e o botão "Mandar uma história" abrem um e-mail para info@ochamado.org com um modelo: título, nome na missão, ano, área, a história e a autorização para publicar. Quando chegar uma (em português ou em inglês), passe-a para um arquivo `.json` como acima, com o texto nos dois idiomas: escreva a tradução do outro idioma, ou peça ajuda para isso, e confira com quem mandou se possível.
+
+## Mensagens dos Woodward (reencontro de 2014)
+
+A página **`/woodward/`** traz as mensagens da Síster e do Presidente Woodward no reencontro de outubro de 2014.
+
+- O texto de cada mensagem está em **`woodward/_mensagem-sister-woodward.md`** e **`woodward/_mensagem-presidente-woodward.md`**, com um bloco em português e outro em inglês. Pode corrigir à mão; os PDFs de origem (as legendas do vídeo) ficam na mesma pasta.
+- Os cartões com resumo e citações, que aparecem na seção Os Woodward da página inicial, estão em **`woodward/_teasers.md`**. Cada citação leva a um trecho da mensagem por um endereço como `/woodward/#mofo`; a lista desses trechos (`TRECHOS`) fica no fim de `woodward/index.qmd`.
+
+## Outras partes do site
+
+- **Jornais:** coloque o PDF na pasta **`o-chamado-newsletters/`** com o nome `O Chamado - AAAA-MM.pdf` (por exemplo `O Chamado - 1998-05.pdf`). Ele entra sozinho na seção Jornais no lugar do mês que estava faltando.
+- **Reencontros e outros textos da página** (vídeos, descrições, agradecimentos em Sobre) estão escritos diretamente em `index.qmd`, sempre com uma versão em português e outra em inglês.
+
+## Publicar
+
+1. Gere o site: `quarto render`. O terminal mostra `[build-conteudo] N fotos, N histórias` e avisa (⚠) se algum arquivo não existe ou se um mês não foi reconhecido. Uma tag errada ou ambígua interrompe a geração com a lista do que corrigir.
+2. Confira localmente, abrindo a pasta `docs/` num servidor (por exemplo `quarto preview`).
+3. Faça o commit de tudo, incluindo a pasta `docs/`, e o push para o GitHub. O GitHub Pages publica o site em **ochamado.org** em um ou dois minutos. Se o navegador ainda mostrar a versão antiga, recarregue com Ctrl+F5.
+
+No Windows, se a geração parar com "UNKNOWN: unknown error, open" ou "user-mapped section open", outro programa (o editor ou o antivírus) segurou um arquivo por um instante: rode `quarto render` de novo.
+
+Para verificar a lógica das tags: `node --test scripts/photo-tags.test.mjs`. Para atualizar só os dados, sem gerar o site: `node scripts/build-conteudo.mjs` (depois de `node scripts/build-data.mjs`, se os registros da missão mudaram).

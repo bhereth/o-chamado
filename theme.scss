@@ -60,6 +60,26 @@ $rs-amarelo: #e8b923;
 .photo-viewer-arrow:focus-visible { outline: 3px solid $primary; outline-offset: 3px; }
 .photo-viewer-arrow:disabled { opacity: 0.4; cursor: default; }
 
+/* Photo viewer on a dark background, so the photos stand out; one clean header with no lines under it
+   (the site-wide h2 underline is turned off here). */
+$viewer-bg: #141414;
+$viewer-fg: #ece8df;
+.photo-tag-dialog { background: $viewer-bg; color: $viewer-fg; }
+.photo-tag-dialog::backdrop { background: rgba(0, 0, 0, 0.85); }
+.photo-tag-heading { background: $viewer-bg; border-bottom: 0; padding-bottom: 0.5rem; }
+.photo-tag-heading h2 { color: $viewer-fg; border-bottom: 0; padding-bottom: 0; }
+.photo-tag-close { color: $viewer-fg; }
+.photo-tag-close:hover { color: #fff; background: rgba(255, 255, 255, 0.1); border-radius: 50%; }
+.photo-tag-dialog .photo-tag-close:focus-visible, .photo-tag-dialog .photo-viewer-arrow:focus-visible { outline-color: #f1d08a; }
+.photo-tag-dialog .photo-viewer-arrow { background: transparent; border-color: rgba(255, 255, 255, 0.35); color: $viewer-fg; }
+.photo-tag-dialog .photo-viewer-arrow:hover:not(:disabled) { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.photo-tag-dialog .fotos-contador { color: rgba($viewer-fg, 0.75); }
+.photo-tag-dialog figcaption { color: $viewer-fg; }
+.photo-tag-dialog .photo-tag-date, .photo-tag-dialog .credito:not(:empty) { color: rgba($viewer-fg, 0.6); }
+.photo-tag-dialog .credito a { color: inherit; }
+.photo-tag-dialog .photo-story-link { color: #f1d08a; }
+.photo-tag-dialog .photo-story-link:hover { color: #fff; }
+
 .anniversary-banner { background: $primary; color: $cream; padding: 1.6rem 1.25rem; margin-bottom: 2rem; }
 .anniversary-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; gap: 2rem; }
 .anniversary-mark { display: flex; flex-direction: column; align-items: center; flex-shrink: 0; color: #f1d08a; }
@@ -1914,7 +1934,8 @@ details.zone-card[open] summary { margin-bottom: 0.4rem; }
   background: $paper; border: 1px solid rgba($primary, 0.15); border-radius: $border-radius; box-shadow: 0 10px 24px -22px rgba(0, 0, 0, 0.4);
 }
 .discurso-teaser h3 { margin: 0; font-size: 0.78rem; font-family: $font-family-sans-serif; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: $ink-muted; }
-.discurso-resumo { margin: 0; font-size: 0.9rem; line-height: 1.55; }
+.discurso-resumo { margin: 0.15rem 0 0; font-size: 0.85rem; line-height: 1.55; color: $ink-muted; }
+.discurso-resumo strong { color: $headings-color; font-weight: 600; }
 .discurso-citacao {
   display: block; width: 100%; margin: 0; padding: 0.15rem 0 0.15rem 0.8rem; border: 0; border-left: 3px solid rgba($primary, 0.45); border-radius: 0;
   background: none; color: $headings-color; text-align: left; cursor: pointer; text-decoration: none;
@@ -1978,3 +1999,6 @@ details.zone-card[open] summary { margin-bottom: 0.4rem; }
 /* Quarto wraps each interactive block in a scrolling .cell-output, which would stop the phone
    story bar from pinning to the page; the stories block doesn't need it to scroll. */
 .cell-output:has(.historias-navegador), .cell-output-display:has(.historias-navegador) { overflow: visible; }
+/* Leaflet stacks its tiles and controls at z-index 400-1000. Keep that inside each map, so a map
+   scrolling up under a pinned section title bar doesn't paint over it. */
+.leaflet-container { isolation: isolate; z-index: 0; }
