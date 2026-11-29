@@ -1880,10 +1880,14 @@ botaoHistoriasTag = (tipo, id, nome) => {
   const leitor = htl.html`<article class="historia-leitor" tabindex="-1"></article>`;
   const estreito = () => matchMedia("(max-width: 767.98px)").matches;
   const raiz = htl.html`<div class="historias-navegador" id="historias-navegador">${filtro}<div class="historias-grade">${lista}${leitor}</div></div>`;
-  // Phones: back from a story to the list, scrolled to the story just read.
+  // Phones: back from a story to the list, with the story just read in view and briefly highlighted.
+  // Swap and scroll in the same step, without the page's smooth scrolling, so the list simply appears
+  // instead of the page visibly travelling back up.
   const voltar = () => {
     est.lendo = false; desenhar();
-    requestAnimationFrame(() => (lista.querySelector('[aria-current="true"]') ?? raiz).scrollIntoView({ block: "center" }));
+    const item = lista.querySelector('[aria-current="true"]');
+    (item ?? raiz).scrollIntoView({ block: "center", behavior: "instant" });
+    if (item) { item.classList.add("historia-item-voltou"); setTimeout(() => item.classList.remove("historia-item-voltou"), 1600); }
   };
   // Phones: the pinned bar. It shows the title once the story's own title is out of view.
   const barraTitulo = htl.html`<span class="historia-barra-titulo" aria-hidden="true"></span>`;
@@ -1913,7 +1917,7 @@ botaoHistoriasTag = (tipo, id, nome) => {
       <ul>${g.l.map(h => {
         const t = textoHistoria(h);
         return htl.html`<li><button type="button" class="historia-item" aria-current=${h.id === est.sel ? "true" : null}
-            onclick=${() => { est.sel = h.id; est.lendo = true; desenhar(); if (estreito()) raiz.scrollIntoView({ block: "start" }); }}>
+            onclick=${() => { est.sel = h.id; est.lendo = true; desenhar(); if (estreito()) raiz.scrollIntoView({ block: "start", behavior: "instant" }); }}>
           <span class="historia-item-titulo">${t.titulo}</span>
           <span class="historia-item-meta">${[autor(h), t.area || h.area, h.mes ? fmtYM(h.mes) : ""].filter(Boolean).join(" · ")}</span>
         </button></li>`;
