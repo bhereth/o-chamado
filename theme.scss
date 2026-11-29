@@ -1816,19 +1816,33 @@ $historias-altura: min(40rem, calc(100vh - var(--nav-h, 67px) - 7rem));
 .historia-texto { margin-top: 0.9rem; line-height: 1.65; }
 .historia-texto p { margin: 0 0 0.8rem; }
 .historia-texto p:last-child { margin-bottom: 0; }
-/* Phones: no scrolling boxes. The page shows either the full list or one full story (.lendo),
-   and the story has links back to the list at its top and bottom. */
-.historia-voltar { display: none; }
+/* Phones: no scrolling boxes. The page shows either the full list or one full story (.lendo), under a
+   bar pinned below the section's title bar: "All stories", plus the story's title once it has scrolled away. */
+.historia-barra { display: none; }
 @media (max-width: 767.98px) {
   .historias-grade { grid-template-columns: minmax(0, 1fr); gap: 1rem; height: auto; }
   .historias-indice, .historia-leitor { max-height: none; overflow: visible; }
   .historia-leitor { padding: 1rem 1.1rem 1.25rem; }
   .historias-navegador:not(.lendo) .historia-leitor { display: none; }
   .historias-navegador.lendo .historias-indice, .historias-navegador.lendo .historias-filtro { display: none; }
-  .historia-voltar { display: inline-flex; align-items: center; gap: 0.35rem; }
-  .historia-voltar-topo { margin: 0 0 0.75rem; padding: 0; border: 0; background: none; color: $primary; font-size: 0.9rem; font-weight: 600; }
-  .historia-voltar-topo:hover { background: none; color: darken($primary, 8%); }
-  .historia-voltar-fim { margin-top: 1.25rem; }
+  .historia-barra {
+    display: flex; align-items: center; gap: 0.75rem; position: sticky; z-index: 5;
+    top: calc(var(--nav-h, 67px) + 2.5rem); // just under the section's sticky title bar
+    margin: -1rem -1.1rem 0.75rem; padding: 0.55rem 1.1rem;
+    background: rgba($paper, 0.96); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba($primary, 0.12); border-radius: $border-radius $border-radius 0 0;
+  }
+  .historia-voltar {
+    display: inline-flex; align-items: center; gap: 0.35rem; flex: none; padding: 0; border: 0; background: none;
+    color: $primary; font-size: 0.9rem; font-weight: 600;
+  }
+  .historia-voltar:hover { background: none; color: darken($primary, 8%); }
+  .historia-barra-titulo {
+    min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    font-family: $headings-font-family; font-size: 0.95rem; color: $headings-color;
+    opacity: 0; transition: opacity 0.2s ease;
+  }
+  .historia-barra.com-titulo .historia-barra-titulo { opacity: 1; }
   /* Several photos: two per row, so the story's text starts sooner. */
   .historia-leitor .historia-fotos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .historia-leitor .historia-fotos:has(> :only-child) { grid-template-columns: minmax(0, 1fr); }
@@ -1955,3 +1969,6 @@ details.zone-card[open] summary { margin-bottom: 0.4rem; }
 #reencontros .section-intro { max-width: 760px; }
 /* About: space between consecutive paragraphs in a block (e.g. the Woodwards and Elder George under "With gratitude"). */
 .contact .organizador + .organizador { margin-top: 0.85rem; }
+/* Quarto wraps each interactive block in a scrolling .cell-output, which would stop the phone
+   story bar from pinning to the page; the stories block doesn't need it to scroll. */
+.cell-output:has(.historias-navegador), .cell-output-display:has(.historias-navegador) { overflow: visible; }

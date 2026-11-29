@@ -1852,7 +1852,8 @@ botaoHistoriasTag = (tipo, id, nome) => {
 ```{ojs}
 // A scrollable list of stories grouped by year, oldest first, next to a reader that shows the
 // selected one with its photos and a note on its source. On phones there is no scrolling box: the page
-// shows either the full list or one full story (est.lendo), with links back to the list.
+// shows either the full list or one full story (est.lendo), under a pinned bar with "All stories" and,
+// once the story's own title has scrolled away, that title.
 {
   const todas = historiasDados.historias;
   if (!todas.length) return htl.html`<p class="historias-vazio">${T("Ainda não há histórias publicadas. Que tal mandar a primeira?", "No stories yet. Why not send the first one?")}</p>`;
@@ -1883,7 +1884,11 @@ botaoHistoriasTag = (tipo, id, nome) => {
     est.lendo = false; desenhar();
     requestAnimationFrame(() => (lista.querySelector('[aria-current="true"]') ?? raiz).scrollIntoView({ block: "center" }));
   };
-  const botaoVoltar = classe => htl.html`<button type="button" class=${classe} onclick=${voltar}><i class="bi bi-arrow-left" aria-hidden="true"></i> ${T("Todas as histórias", "All stories")}</button>`;
+  // Phones: the pinned bar. It shows the title once the story's own title is out of view.
+  const barraTitulo = htl.html`<span class="historia-barra-titulo" aria-hidden="true"></span>`;
+  const barra = htl.html`<div class="historia-barra"><button type="button" class="historia-voltar" onclick=${voltar}><i class="bi bi-arrow-left" aria-hidden="true"></i> ${T("Todas as histórias", "All stories")}</button>${barraTitulo}</div>`;
+  const observador = new IntersectionObserver(([e]) => barra.classList.toggle("com-titulo", !e.isIntersecting && e.boundingClientRect.top < 0));
+  invalidation.then(() => observador.disconnect());
 
   const desenhar = () => {
     const visiveis = est.filtro ? todas.filter(h => est.filtro.ids.includes(h.id)) : todas;
@@ -1919,13 +1924,16 @@ botaoHistoriasTag = (tipo, id, nome) => {
     const mesmaHistoria = leitor.dataset.id === atual.id;
     leitor.dataset.id = atual.id;
     if (!mesmaHistoria) leitor.scrollTop = 0;
+    const cabecalho = htl.html`<header><h3 class="historia-titulo">${t.titulo}</h3><p class="historia-meta">${meta(atual, t)}${outraLingua(atual)}</p></header>`;
+    barraTitulo.textContent = t.titulo;
+    barra.classList.remove("com-titulo");
+    observador.disconnect(); observador.observe(cabecalho);
     leitor.replaceChildren(
-      botaoVoltar("historia-voltar historia-voltar-topo"),
-      htl.html`<header><h3 class="historia-titulo">${t.titulo}</h3><p class="historia-meta">${meta(atual, t)}${outraLingua(atual)}</p></header>`,
+      barra,
+      cabecalho,
       fotos(atual, t),
       corpo(atual, t),
-      atual.diario ? htl.html`<p class="historia-fonte"><i class="bi bi-journal-text" aria-hidden="true"></i> ${T("Adaptado do diário de missão do autor.", "Adapted from the author’s mission journal.")}</p>` : "",
-      botaoVoltar("pill historia-voltar historia-voltar-fim"));
+      atual.diario ? htl.html`<p class="historia-fonte"><i class="bi bi-journal-text" aria-hidden="true"></i> ${T("Adaptado do diário de missão do autor.", "Adapted from the author’s mission journal.")}</p>` : "");
     raiz.classList.toggle("lendo", Boolean(est.lendo));
 
     // Keep the selected title in view inside the list without moving the page.
