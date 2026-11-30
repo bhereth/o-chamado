@@ -2978,27 +2978,53 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(325).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "A family in the ward throwing me an awesome 21st birthday party",
+   "en": "A family in the ward throwing me an awesome 21st birthday party",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1999-07",
+   "tags": [
+    {
+     "type": "area",
+     "id": "guarani"
+    },
+    {
+     "type": "missionary",
+     "id": "e-kelley-1999-07"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hammond-1998-07"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(326).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Blowing out the candles at my 21st birthday party",
+   "en": "Blowing out the candles at my 21st birthday party",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1999-07",
+   "tags": [
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "area",
+     "id": "guarani"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(329).jpg",
@@ -3014,27 +3040,57 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(331).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Eating rodizio pizza",
+   "en": "Eating rodizio pizza",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1999-07",
+   "tags": [
+    {
+     "type": "missionary",
+     "id": "e-kelley-1999-07"
+    },
+    {
+     "type": "missionary",
+     "id": "e-porter-1999-06"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hammond-1998-07"
+    },
+    {
+     "type": "area",
+     "id": "novo hamburgo"
+    },
+    {
+     "type": "area",
+     "id": "guarani"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(334).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "The Ward Council in Guarani",
+   "en": "The Ward Council in Guarani",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "area",
+     "id": "guarani"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(338).jpg",
@@ -3045,7 +3101,7 @@
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
+   "mes": "1999-07",
    "tags": [
     {
      "type": "zone",
@@ -3848,6 +3904,9 @@
     "fotos/e-hereth-oct-1997/2024-12-31(267).jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(303).jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(319).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(325).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(326).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(334).jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(339).jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(340).jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(341).jpg",
@@ -3917,6 +3976,17 @@
    ],
    "e-c-sorensen-1998-03": [
     "fotos/e-hereth-oct-1997/314_948_APS_Film_021.jpg"
+   ],
+   "e-kelley-1999-07": [
+    "fotos/e-hereth-oct-1997/2024-12-31(325).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(331).jpg"
+   ],
+   "e-hammond-1998-07": [
+    "fotos/e-hereth-oct-1997/2024-12-31(325).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(331).jpg"
+   ],
+   "e-porter-1999-06": [
+    "fotos/e-hereth-oct-1997/2024-12-31(331).jpg"
    ],
    "e-arroyo-1999-05": [
     "fotos/e-hereth-oct-1997/2024-12-31(339).jpg"
@@ -4061,7 +4131,14 @@
    "gravatai": [
     "fotos/e-hereth-oct-1997/2024-12-31(267).jpg"
    ],
+   "guarani": [
+    "fotos/e-hereth-oct-1997/2024-12-31(325).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(326).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(331).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(334).jpg"
+   ],
    "novo hamburgo": [
+    "fotos/e-hereth-oct-1997/2024-12-31(331).jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(340).jpg"
    ],
    "bela vista": [
