@@ -21,6 +21,20 @@ It opens in your browser at http://127.0.0.1:8777 . Close the window (or press C
 - **Save** (Ctrl+S), or **Save & next**. Alt+← / Alt+→ move between photos.
 - **Check site data** runs the site's own data build (`scripts/build-conteudo.mjs`), which validates every tag and story link, and shows its output.
 
+## Translate buttons (optional, AI)
+
+Under each caption, **Translate → English** / **Traduzir → português** fill in the other caption with a translation by Claude (Anthropic's AI model, `claude-opus-5-5`). The translation follows the site's rules: names and places unchanged, titles like Élder / Síster / Presidente capitalized, “Síster” in Portuguese, no final period unless it's a full sentence. It only fills in the field: read it, fix it if needed, then Save.
+
+One-time setup:
+
+1. Install the package: `py -3 -m pip install anthropic`
+2. Create an API key at https://console.anthropic.com (Settings → API Keys; the account needs a little prepaid credit).
+3. Double-click **`set-api-key.bat`** in this folder and paste the key when asked (it is hidden as you type). It is saved for your Windows user as `ANTHROPIC_API_KEY`. Reload the tagger page: the Translate buttons turn on, with no restart needed. (Alternative: `setx ANTHROPIC_API_KEY "sk-ant-..."` in a terminal.)
+
+The key stays on your computer: it is read by the app's local server and never written into the repository or sent to the browser page. Each translation costs a fraction of a cent. The caption text (including any names in it) is sent to Anthropic to be translated.
+
+Without the package or a key, the app works as before and the buttons say what's missing.
+
 ## How it saves
 
 Each save re-reads `data/fotos.csv`, changes only that photo's row (or adds it at the end), and writes the file back in the same format: UTF-8 with BOM, the same columns, the same quoting. Rows edited elsewhere are kept. The previous version is copied to `backups/` first (the last 30 are kept; that folder is not committed).

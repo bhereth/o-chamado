@@ -43,7 +43,16 @@ Os tipos com lugar no site são `area`, `zone`, `missionary`, `arrival`, `depart
 
 O crédito é montado sozinho a partir de `cortesia`: "Foto: cortesia do Élder Hereth" / "Photo courtesy of Elder Hereth".
 
-Antes de publicar uma foto com pessoas, confirme que quem mandou concorda com a publicação. Só cite nomes na legenda com a permissão da pessoa. Se alguém pedir para tirar uma foto ou o nome, apague a linha da planilha (ou o nome da legenda) e gere o site de novo. A seção Fotos avisa isso aos visitantes.
+### Pessoas nas fotos: permissão, nomes e tags
+
+Antes de publicar uma foto com pessoas, confirme que quem mandou concorda com a publicação.
+
+- **Tags de missionários:** pode marcar com `missionary:`, sem pedir permissão antes, os missionários que já estão na lista do site. Marque só quando tiver certeza de quem é. Se a foto for constrangedora ou delicada, pergunte antes ou deixe sem tag.
+- **Nomes nas legendas:** só com a permissão da pessoa, mesmo que seja missionário. O Presidente e a Síster Woodward e quem mandou a foto podem ser citados.
+- **Membros, conversos, famílias, crianças e outras pessoas:** não ponha o nome sem permissão. Descreva a cena: "Batismo em Cruzeiro", "Visitando uma família". Líderes locais podem ser citados pelo cargo, sem o nome: "o bispo da Ala Centro".
+- **Pedidos de retirada:** atenda logo, sem pedir motivo. Para tirar a foto, apague a linha da planilha **e** o arquivo em `fotos/`. Para tirar só o nome, apague a tag ou o nome da legenda. Depois gere e publique o site de novo. As versões antigas continuam no histórico do Git.
+
+A seção Fotos avisa isso aos visitantes (em `index.qmd`). Se estas regras mudarem, mude o aviso também.
 
 ## Nomes e títulos (legendas e histórias)
 

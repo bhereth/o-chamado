@@ -113,6 +113,7 @@ def state():
         "unlisted": [f for f in files if f not in listed],
         "tags": tag_reference(),
         "stories": stories(),
+        "translate": translate_status(),
     }
 
 
@@ -143,6 +144,108 @@ def run_check():
         return {"ok": False, "output": "Node.js was not found, so the site check can't run here."}
     p = subprocess.run([node, "scripts/build-conteudo.mjs"], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
     return {"ok": p.returncode == 0, "output": (p.stdout + p.stderr).strip()}
+
+
+# ---------- translation (optional: needs `pip install anthropic` and an Anthropic API key) ----------
+
+TRANSLATE_MODEL = "claude-opus-5-5"
+LANG_NAMES = {"pt": "Brazilian Portuguese", "en": "English"}
+TRANSLATE_SYSTEM = """You translate short photo captions for O Chamado, a bilingual (Brazilian Portuguese and English) \
+memorial website for the Brazil Porto Alegre North Mission of The Church of Jesus Christ of Latter-day Saints, 1997-2000.
+
+Rules:
+- Reply with only the translated caption: no quotation marks, notes or alternatives.
+- Keep it short and plain, like the original. Don't add or leave out information.
+- Keep names of people and places as they are (Cruzeiro, Novo Hamburgo, Santa Rosa, Cruz Alta, Porto Alegre).
+- Church terms: ward = ala ("Porto Alegre 1st Ward" = "Porto Alegre Ala 1"), branch = ramo, zone = zona, \
+district = distrito, mission home = casa da missão, mission office = escritório da missão, zone meeting = reunião de zona, \
+district meeting = reunião de distrito, baptism = batismo, MTC = CTM, missionary = missionário.
+- Titles before a name are always capitalized: Elder = Élder, President = Presidente. For sister missionaries and the \
+mission president's wife, Portuguese uses "Síster" (with the accent, never "irmã"): Sister Woodward = Síster Woodward. \
+For local members, Sister/Brother = Irmã/Irmão.
+- End with a period only if the caption is a complete sentence. If the original has no final period, don't add one.
+- Dates: "dezembro de 1997" = "December 1997".
+"""
+
+
+def _anthropic():
+    """The SDK module, or None if it isn't installed."""
+    try:
+        import anthropic
+        return anthropic
+    except ImportError:
+        return None
+
+
+def _saved_api_key():
+    """ANTHROPIC_API_KEY from this process, or (on Windows) the one saved for the user by set-api-key.bat or
+    `setx`, read fresh each time so a key saved while the app is running works without a restart."""
+    key = os.environ.get("ANTHROPIC_API_KEY")
+    if key:
+        return key
+    if sys.platform == "win32":
+        try:
+            import winreg
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as k:
+                return winreg.QueryValueEx(k, "ANTHROPIC_API_KEY")[0] or None
+        except OSError:
+            return None
+    return None
+
+
+def translate_status():
+    """Whether the Translate buttons can work, and if not, why (shown on the page)."""
+    anthropic = _anthropic()
+    if anthropic is None:
+        return {"available": False, "reason": "Translation needs the Anthropic package: py -3 -m pip install anthropic"}
+    if not (_saved_api_key() or os.environ.get("ANTHROPIC_AUTH_TOKEN") or shutil.which("ant")):
+        return {"available": False, "reason": "Translation needs an Anthropic API key: double-click tools/photo-tagger/set-api-key.bat (see README)"}
+    return {"available": True, "reason": ""}
+
+
+def translate(text, target):
+    """Translate one caption into `target` ("pt" or "en") with Claude, following the site's conventions."""
+    text = " ".join(str(text or "").split())
+    if not text:
+        raise ValueError("nothing to translate")
+    if target not in LANG_NAMES:
+        raise ValueError("target must be 'pt' or 'en'")
+    anthropic = _anthropic()
+    if anthropic is None:
+        raise ValueError(translate_status()["reason"])
+    source = "en" if target == "pt" else "pt"
+    try:
+        key = _saved_api_key()
+        # The saved key if there is one; otherwise the SDK's own lookup (ANTHROPIC_AUTH_TOKEN, `ant auth login`).
+        client = anthropic.Anthropic(api_key=key) if key else anthropic.Anthropic()
+        response = client.beta.messages.create(
+            model=TRANSLATE_MODEL,
+            max_tokens=4000,
+            output_config={"effort": "low"},  # a caption is a small, routine task
+            # If the model declines (rare for captions), the API re-runs the request on a fallback model.
+            betas=["server-side-fallback-2026-07-01"],
+            fallbacks="default",
+            system=TRANSLATE_SYSTEM,
+            messages=[{"role": "user", "content": f"Translate this caption from {LANG_NAMES[source]} into {LANG_NAMES[target]}:\n\n{text}"}],
+        )
+    except anthropic.AuthenticationError:
+        raise ValueError("The Anthropic API key was rejected. Check ANTHROPIC_API_KEY (see the README).")
+    except anthropic.PermissionDeniedError:
+        raise ValueError("This Anthropic API key isn't allowed to use this model.")
+    except anthropic.RateLimitError:
+        raise ValueError("Anthropic rate limit reached; wait a moment and try again.")
+    except anthropic.APIConnectionError:
+        raise ValueError("Couldn't reach Anthropic. Check the internet connection.")
+    except anthropic.APIStatusError as e:
+        raise ValueError(f"Anthropic API error ({e.status_code}): {e.message}")
+    except anthropic.AnthropicError as e:  # e.g. no credentials found
+        raise ValueError(f"Translation isn't set up: {e}")
+    if response.stop_reason == "refusal":
+        raise ValueError("The model declined to translate this caption. Please translate it by hand.")
+    out = "".join(b.text for b in response.content if b.type == "text").strip().strip('"“”').strip()
+    if not out:
+        raise ValueError("The model returned no translation.")
+    return {"ok": True, "text": out, "model": response.model}
 
 
 # ---------- web server ----------
@@ -191,6 +294,8 @@ class Handler(BaseHTTPRequestHandler):
             payload = json.loads(self.rfile.read(length) or b"{}")
             if self.path == "/api/save":
                 return self.send_json(save_row(payload))
+            if self.path == "/api/translate":
+                return self.send_json(translate(payload.get("text"), payload.get("to")))
             if self.path == "/api/check":
                 return self.send_json(run_check())
         except Exception as e:  # report problems to the page instead of crashing the server

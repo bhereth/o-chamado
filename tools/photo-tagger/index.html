@@ -68,6 +68,11 @@
   details { margin-top: 1.2rem; font-size: 0.85rem; }
   details pre { white-space: pre-wrap; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 0.6rem; max-height: 240px; overflow: auto; }
   .vazio { color: var(--muted); padding: 2rem; }
+  .traduzir { display: flex; justify-content: flex-end; margin-top: 0.3rem; }
+  .btn-traduzir { border: 1px solid var(--line); background: #fff; color: var(--green); border-radius: 999px; padding: 0.15rem 0.75rem; font-size: 0.8rem; }
+  .btn-traduzir:hover:not(:disabled) { border-color: var(--green); }
+  .btn-traduzir:disabled { opacity: 0.5; cursor: default; }
+  textarea.traduzido { background: #fffbe8; }
 </style>
 </head>
 <body>
@@ -111,8 +116,11 @@
 
       <label for="legenda_pt">Caption (Portuguese)</label>
       <textarea id="legenda_pt" placeholder="Batismo em Canoas"></textarea>
+      <div class="traduzir"><button type="button" class="btn-traduzir" data-de="legenda_pt" data-para="legenda_en" data-lang="en">Translate → English</button></div>
       <label for="legenda_en">Caption (English)</label>
       <textarea id="legenda_en" placeholder="A baptism in Canoas"></textarea>
+      <div class="traduzir"><button type="button" class="btn-traduzir" data-de="legenda_en" data-para="legenda_pt" data-lang="pt">Traduzir → português</button></div>
+      <p class="dica" id="traduzir-aviso" hidden></p>
 
       <label for="tag-busca">Tags <small>area, zone, missionary (only who appears), arrival/departure, story</small></label>
       <div class="chips" id="chips"></div>
@@ -150,7 +158,7 @@ async function carregar(manter) {
   for (const s of dados.stories) conhecidas.set("story:" + s.id, { tag: "story:" + s.id, label: s.title, context: "story" });
   itens = [...dados.rows.map(r => ({ ...r, naPlanilha: true })),
            ...dados.unlisted.map(f => ({ arquivo: f, mes: "", tags: "", cortesia: "", legenda_pt: "", legenda_en: "", exists: true, naPlanilha: false }))];
-  desenharLista();
+  desenharLista(); prepararTraducao();
   const alvo = manter && itens.find(i => i.arquivo === manter) || visiveis()[0];
   if (alvo) abrir(alvo.arquivo, true); else mostrarVazio();
 }
@@ -328,6 +336,27 @@ $("#filtros").onclick = e => {
   desenharLista();
 };
 $("#busca").addEventListener("input", desenharLista);
+
+// ----- translate (AI): fills the other caption for review; nothing is saved until you press Save -----
+function prepararTraducao() {
+  // Status comes with /api/state; a key saved while the app runs turns the buttons on after a page reload.
+  const t = dados.translate || { available: false, reason: "" };
+  document.querySelectorAll(".btn-traduzir").forEach(b => { b.disabled = !t.available; b.title = t.available ? "Translate with AI (you review before saving)" : t.reason; });
+  const aviso = $("#traduzir-aviso"); aviso.hidden = t.available; aviso.textContent = t.available ? "" : t.reason;
+}
+document.querySelectorAll(".btn-traduzir").forEach(b => b.onclick = async () => {
+  const de = $("#" + b.dataset.de), para = $("#" + b.dataset.para);
+  if (!de.value.trim()) { estado("Write the caption first, then translate it.", "erro"); return; }
+  if (para.value.trim() && !confirm("Replace the caption that's already there with the translation?")) return;
+  const rotulo = b.textContent; b.disabled = true; b.textContent = "Translating…"; estado("");
+  try {
+    const r = await (await fetch("/api/translate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text: de.value, to: b.dataset.lang }) })).json();
+    if (!r.ok) throw new Error(r.error || "translation failed");
+    para.value = r.text; para.classList.add("traduzido"); setTimeout(() => para.classList.remove("traduzido"), 2500);
+    mudou(); estado("Translated: check it, then Save", "ok");
+  } catch (e) { estado("Not translated: " + e.message, "erro"); }
+  finally { b.textContent = rotulo; b.disabled = false; }
+});
 $("#checar").onclick = async () => {
   estado("Checking…"); const r = await (await fetch("/api/check", { method: "POST" })).json();
   $("#saida").textContent = r.output || r.error || ""; $("#saida-wrap").open = true;

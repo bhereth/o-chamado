@@ -1684,7 +1684,7 @@ viewof mapaJornada = {
 :::
 
 ::: {.nota-fotos}
-[Publicamos fotos enviadas por ex-missionários e amigos da missão. Só identificamos pessoas pelo nome com a permissão delas. Se você aparece numa foto e prefere que ela seja retirada, ou que seu nome não apareça, escreva para [info@ochamado.org](mailto:info@ochamado.org).]{.lang-pt}[We publish photos sent in by former missionaries and friends of the mission. People are only named with their permission. If you appear in a photo and would rather it be removed, or your name left out, email [info@ochamado.org](mailto:info@ochamado.org).]{.lang-en}
+[Publicamos fotos enviadas por ex-missionários e amigos da missão. As fotos podem ser ligadas aos missionários que já aparecem neste site. Não citamos o nome de membros, conversos ou suas famílias nas legendas sem a permissão deles. Se você aparece numa foto e prefere que ela seja retirada, ou que seu nome não apareça, escreva para [info@ochamado.org](mailto:info@ochamado.org).]{.lang-pt}[We publish photos sent in by former missionaries and friends of the mission. Photos may be linked to missionaries already listed on this site. We don’t name members, converts, or their families in captions without their permission. If you appear in a photo and would rather it be removed, or your name left out, email [info@ochamado.org](mailto:info@ochamado.org).]{.lang-en}
 :::
 
 ```{ojs}
@@ -2126,7 +2126,7 @@ jornalUrl = j => "o-chamado-newsletters/" + encodeURIComponent(j.arquivo)
 <section>
 <h3><span class="lang-pt">Com gratidão</span><span class="lang-en">With gratitude</span></h3>
 <p class="organizador"><span class="lang-pt">Agradecemos ao <strong>Presidente Arlan Woodward</strong> e à <strong>Síster Sally Woodward</strong>, em memória, que guardaram e compartilharam os registros da missão e, anos atrás, deixaram recursos para preservá-los e manter as versões anteriores, a atual e as futuras deste site.</span><span class="lang-en">With thanks to <strong>President Arlan Woodward</strong> and, in loving memory, <strong>Sister Sally Woodward</strong>, who kept and shared the mission's records and, years ago, set aside funds to preserve them and keep previous, current, and future versions of this site going.</span></p>
-<p class="organizador"><span class="lang-pt">Um agradecimento especial ao <strong>Élder George</strong>, que documentou em vídeo os reencontros da missão. Ele também filmou o passeio pelas áreas da missão e, com maestria, o transformou num vídeo incrível.</span><span class="lang-en">Special thanks to <strong>Elder George</strong>, who documented the mission reunions on video. He also shot the footage for the tour of the mission’s areas and masterfully put it together in an amazing video.</span></p>
+<p class="organizador"><span class="lang-pt">Um agradecimento especial ao <strong>Élder George</strong>, que gravou e editou os vídeos dos dois reencontros da missão e, junto com sua esposa, os transcreveu e traduziu na íntegra. Ele também filmou o passeio pelas áreas da missão e, com maestria, o transformou num vídeo incrível.</span><span class="lang-en">Special thanks to <strong>Elder George</strong>, who recorded and edited the videos of both mission reunions and, together with his wife, transcribed and translated them in full. He also shot the footage for the tour of the mission’s areas and masterfully put it together in an amazing video.</span></p>
 </section>
 </div>
 </div>

@@ -87,6 +87,54 @@
     {
      "type": "departure",
      "id": "1999-08"
+    },
+    {
+     "type": "missionary",
+     "id": "e-amott-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "e-george-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "e-wolverton-1997-11"
+    },
+    {
+     "type": "missionary",
+     "id": "e-psuik-1997-09"
+    },
+    {
+     "type": "missionary",
+     "id": "s-chaves-1998-02"
+    },
+    {
+     "type": "missionary",
+     "id": "e-pimentel-1997-09"
+    },
+    {
+     "type": "missionary",
+     "id": "e-dornelas-1997-12"
+    },
+    {
+     "type": "missionary",
+     "id": "e-thelin-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "e-riches-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "e-harline-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "e-wagner-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "s-garrido-1998-02"
     }
    ]
   },
@@ -225,8 +273,8 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_006.jpg",
-   "pt": "Batismo de Talvani",
-   "en": "Talvani's baptism",
+   "pt": "Batismo em Cruzeiro",
+   "en": "A baptism in Cruzeiro",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -461,30 +509,48 @@
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "porto alegre 1"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_004.jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Visitando uma família em Porto Alegre Ala 1",
+   "en": "Visiting a family in Porto Alegre 1st Ward",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "porto alegre 1"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_005.jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Assistindo a uma esquete numa festa de Natal da missão",
+   "en": "Watching a skit at a mission Christmas gathering",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
+   "mes": "1998-12",
    "tags": []
   },
   {
@@ -549,15 +615,24 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_012.jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Visitando uma família da ala com os assistentes",
+   "en": "Visiting a family in the ward with the assistants",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "porto alegre 1"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_014.jpg",
@@ -609,15 +684,24 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_021.jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Batismo em Porto Alegre Ala 1",
+   "en": "A baptism in Porto Alegre 1st Ward",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "porto alegre 1"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_022.jpg",
@@ -725,7 +809,16 @@
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "caxias"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_018.jpg",
@@ -737,19 +830,33 @@
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "caxias"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_020.jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Um élder ensinando \"Head, Shoulders, Knees, and Toes\" para a nossa turma de inglês",
+   "en": "An elder teaching \"Head, Shoulders, Knees, and Toes\" to our English class",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "caxias"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_023.jpg",
@@ -834,15 +941,20 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_004.jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Um batismo em Caxias",
+   "en": "A baptism in Caxias",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_005.jpg",
@@ -1170,15 +1282,24 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(49).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Encontrando meu companheiro do CTM na nossa festa de Natal dos missionários",
+   "en": "Running into my MTC companion at our missionary Christmas party",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1997-12",
+   "tags": [
+    {
+     "type": "zone",
+     "id": "ijui"
+    },
+    {
+     "type": "zone",
+     "id": "santo angelo"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(53).jpg",
@@ -1242,10 +1363,6 @@
     {
      "type": "area",
      "id": "cruzeiro"
-    },
-    {
-     "type": "zone",
-     "id": "santo angelo"
     },
     {
      "type": "story",
@@ -1327,27 +1444,41 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(65).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "O bispo da Ala Centro de Caxias do Sul e sua esposa",
+   "en": "The bishop of the Centro Ward in Caxias do Sul and his wife",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "caxias"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(66).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Bela vista de Caxias do Sul",
+   "en": "Beautiful view of Caxias do Sul",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1999-05",
+   "tags": [
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "area",
+     "id": "caxias"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(67).jpg",
@@ -1363,27 +1494,41 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(72).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Visitando uma família recém-batizada na Ala Centro de Caxias do Sul",
+   "en": "Visiting a recently baptized family in the Caxias do Sul Centro Ward",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1999-05",
+   "tags": [
+    {
+     "type": "area",
+     "id": "caxias"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(73).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Sempre bom reencontrar amigos do meu grupo do CTM",
+   "en": "Always great to run into friends from my MTC group",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(74).jpg",
@@ -1423,15 +1568,20 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(83).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Na minha primeira noite na missão, dormi num colchão no escritório da missão. No dia seguinte conheceríamos nossos treinadores.",
+   "en": "My first night in the mission, I slept on a mattress in the mission office. The next day we would meet our trainers.",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1997-10",
+   "tags": [
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(86).jpg",
@@ -1495,75 +1645,105 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(111).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Fomos de ônibus e depois a pé até uma grande cachoeira perto de Santa Rosa.",
+   "en": "We took a bus ride and walked to a large waterfall near Santa Rosa.",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(112).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Fomos de ônibus e depois a pé até uma grande cachoeira perto de Santa Rosa.",
+   "en": "We took a bus ride and walked to a large waterfall near Santa Rosa.",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(114).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Fomos de ônibus e depois a pé até uma grande cachoeira perto de Santa Rosa.",
+   "en": "We took a bus ride and walked to a large waterfall near Santa Rosa.",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(116).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Fomos de ônibus e depois a pé até uma grande cachoeira perto de Santa Rosa.",
+   "en": "We took a bus ride and walked to a large waterfall near Santa Rosa.",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(117).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Horas de serviço ajudando num posto de saúde local",
+   "en": "Service hours helping in a local health clinic",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(118).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Despedida na noite das transferências",
+   "en": "Saying goodbye on the night of transfers",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(119).jpg",
@@ -1615,39 +1795,54 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(124).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Estudos matinais no nosso apartamento",
+   "en": "Morning studies in our apartment",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(125).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Dividido entre duas pátrias",
+   "en": "Torn between allegiances",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(126).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "A lua iluminando a rua de pedras",
+   "en": "The moon casting its light on the stone roadway",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(127).jpg",
@@ -2311,15 +2506,24 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(267).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Saindo de Gravataí para ir ao escritório da missão como secretário financeiro",
+   "en": "Leaving Gravataí to go to the mission office as financial secretary",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
-   "mes": null,
-   "tags": []
+   "mes": "1998-04",
+   "tags": [
+    {
+     "type": "area",
+     "id": "gravatai"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(269).jpg",
@@ -2539,15 +2743,24 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(303).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Uma vinícola de arquitetura interessante nos arredores de Caxias do Sul",
+   "en": "An interesting design for a winery outside Caxias do Sul",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "caxias"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(304).jpg",
@@ -2683,15 +2896,20 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(319).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Três gerações de secretários financeiros",
+   "en": "Three generations of financial secretaries",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(320).jpg",
@@ -3067,15 +3285,24 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(364).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Em frente da capela do Ramo Cruzeiro",
+   "en": "Standing in front of the Cruzeiro Branch chapel",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "area",
+     "id": "cruzeiro"
+    },
+    {
+     "type": "missionary",
+     "id": "e-hereth-1997-10"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(365).jpg",
@@ -3208,6 +3435,23 @@
    "link": null,
    "mes": null,
    "tags": []
+  },
+  {
+   "src": "fotos/e-hereth-oct-1997/2024-12-31-mtc-classroom.jpg",
+   "pt": "",
+   "en": "",
+   "credito": [
+    "Foto: cortesia do Élder Hereth",
+    "Photo courtesy of Elder Hereth"
+   ],
+   "link": null,
+   "mes": "1997-09",
+   "tags": [
+    {
+     "type": "story",
+     "id": "living-the-gospel-across-the-classroom"
+    }
+   ]
   }
  ],
  "porTag": {
@@ -3231,7 +3475,58 @@
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_016.jpg",
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_020.jpg",
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_022.jpg",
-    "fotos/e-hereth-oct-1997/1999_06_Billy_789_082_APS_Film_008.jpg"
+    "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_003.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_004.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_012.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_021.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_017.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_018.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_789_082_APS_Film_008.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_889_044_APS_Film_004.jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(66).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(72).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(73).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(83).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(267).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(303).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(319).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(364).jpg"
+   ],
+   "e-amott-1997-10": [
+    "fotos/despedida-1999.jpg"
+   ],
+   "e-george-1997-10": [
+    "fotos/despedida-1999.jpg"
+   ],
+   "e-wolverton-1997-11": [
+    "fotos/despedida-1999.jpg"
+   ],
+   "e-psuik-1997-09": [
+    "fotos/despedida-1999.jpg"
+   ],
+   "s-chaves-1998-02": [
+    "fotos/despedida-1999.jpg"
+   ],
+   "e-pimentel-1997-09": [
+    "fotos/despedida-1999.jpg"
+   ],
+   "e-dornelas-1997-12": [
+    "fotos/despedida-1999.jpg"
+   ],
+   "e-thelin-1997-10": [
+    "fotos/despedida-1999.jpg"
+   ],
+   "e-riches-1997-10": [
+    "fotos/despedida-1999.jpg"
+   ],
+   "e-harline-1997-10": [
+    "fotos/despedida-1999.jpg"
+   ],
+   "e-wagner-1997-10": [
+    "fotos/despedida-1999.jpg"
+   ],
+   "s-garrido-1998-02": [
+    "fotos/despedida-1999.jpg"
    ]
   },
   "departure": {
@@ -3251,7 +3546,11 @@
    "porto alegre 1": [
     "fotos/e-hereth-oct-1997/314_948_APS_Film_004.jpg",
     "fotos/e-hereth-oct-1997/314_948_APS_Film_021.jpg",
-    "fotos/e-hereth-oct-1997/314_948_APS_Film_022.jpg"
+    "fotos/e-hereth-oct-1997/314_948_APS_Film_022.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_003.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_004.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_012.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_021.jpg"
    ],
    "cruzeiro": [
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_006.jpg",
@@ -3260,7 +3559,29 @@
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_015.jpg",
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_020.jpg",
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_022.jpg",
-    "fotos/e-hereth-oct-1997/2024-12-31(57).jpg"
+    "fotos/e-hereth-oct-1997/2024-12-31(57).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(111).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(112).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(114).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(116).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(117).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(118).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(124).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(125).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(126).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(364).jpg"
+   ],
+   "caxias": [
+    "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_017.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_018.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_020.jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(65).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(66).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(72).jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(303).jpg"
+   ],
+   "gravatai": [
+    "fotos/e-hereth-oct-1997/2024-12-31(267).jpg"
    ]
   },
   "zone": {
@@ -3281,10 +3602,11 @@
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_016.jpg",
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_020.jpg",
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_022.jpg",
-    "fotos/e-hereth-oct-1997/2024-12-31(57).jpg"
+    "fotos/e-hereth-oct-1997/2024-12-31(49).jpg"
    ],
    "ijui": [
-    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg"
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(49).jpg"
    ]
   },
   "story": {
@@ -3295,6 +3617,9 @@
    ],
    "the-prayer-we-prayed-together": [
     "fotos/e-hereth-oct-1997/1999_06_Billy_789_082_APS_Film_008.jpg"
+   ],
+   "living-the-gospel-across-the-classroom": [
+    "fotos/e-hereth-oct-1997/2024-12-31-mtc-classroom.jpg"
    ]
   }
  }
