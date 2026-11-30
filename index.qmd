@@ -2050,7 +2050,13 @@ botaoHistoriasTag = (tipo, id, nome) => {
 
 ::: {.section-intro}
 [Vamos planejar um reencontro dos missionários para outubro de 2027, 30 anos depois do início da missão dos Woodward em Porto Alegre. A data e o local serão publicados aqui quando forem definidos.]{.lang-pt}[We’ll be planning a missionary reunion for October 2027, 30 years after the Woodwards began their mission in Porto Alegre. The date and place will be posted here once they’re set.]{.lang-en}
+
+[Quem tem interesse em participar pode avisar por e-mail para entrar na lista. Um “talvez” também ajuda.]{.lang-pt}[Anyone interested in attending can email to be added to the list. A “maybe” helps too.]{.lang-en}
 :::
+
+```{=html}
+<p class="reencontro-interesse"><a class="lang-pt" href="mailto:info@ochamado.org?subject=Reencontro%20de%202027%3A%20tenho%20interesse&amp;body=Nome%3A%0ANome%20na%20miss%C3%A3o%20(ex.%3A%20%C3%89lder%20Silva)%3A%0AAnos%20da%20miss%C3%A3o%3A%0ACidade%20e%20pa%C3%ADs%20onde%20moro%3A%0AInteresse%20em%20participar%20(sim%20%2F%20talvez)%3A%0AQuantas%20pessoas%20viriam%2C%20contando%20comigo%3A%0A"><i class="bi bi-envelope" aria-hidden="true"></i> Tenho interesse</a><a class="lang-en" href="mailto:info@ochamado.org?subject=2027%20reunion%3A%20I%E2%80%99m%20interested&amp;body=Name%3A%0AMission%20name%20(e.g.%20Elder%20Silva)%3A%0AMission%20years%3A%0ACity%20and%20country%20where%20I%20live%3A%0AInterested%20in%20attending%20(yes%20%2F%20maybe)%3A%0AHow%20many%20people%2C%20including%20me%3A%0A"><i class="bi bi-envelope" aria-hidden="true"></i> I’m interested</a></p>
+```
 
 ## [Abril de 2016]{.lang-pt}[April 2016]{.lang-en}
 
