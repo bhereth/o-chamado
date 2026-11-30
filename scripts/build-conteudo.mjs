@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { createRegistry, parseTags, indexPhotos } from "./photo-tags.mjs";
+import { createRegistry, parseTags, indexPhotos, findSender } from "./photo-tags.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const p = (f) => path.join(root, f);
@@ -85,6 +85,12 @@ for (const r of lerCsv(fs.readFileSync(p("data/fotos.csv"), "utf8"))) {
     : quem ? [`Foto: cortesia ${artigo(quem)} ${quem}`, `Photo courtesy of ${emIngles(quem)}`] : ["", ""];
   const parsedTags = parseTags(r.tags, tagRegistry);
   tagErrors.push(...parsedTags.errors.map(e => `${onde}: ${e}`));
+  // Who sent it ("Photos submitted" in their window): from the courtesy name, or a sender: tag when the name isn't enough.
+  if (quem && !r.licenca && !r.link && !parsedTags.tags.some(t => t.type === "sender")) {
+    const s = findSender(quem, tagRegistry);
+    if (s.id) parsedTags.tags.push({ type: "sender", id: s.id });
+    else avisos.push(`${onde}: a cortesia "${quem}" ${s.ambiguous ? `serve para mais de um missionário; acrescente a tag ${s.ambiguous.map(i => "sender:" + i).join(" ou ")}` : "não corresponde a nenhum missionário da lista; se for de um deles, acrescente a tag sender:<id>"}.`);
+  }
   fotos.push({
     src: "fotos/" + arq,
     pt: r.legenda_pt || r.legenda_en || "",

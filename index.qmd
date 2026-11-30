@@ -412,6 +412,7 @@ dialogos = {
       <div class="dlg-corpo">
         <div class="dlg-acoes">
           ${p.id ? botaoFotosTag("missionary", p.id, x ? `${x.titulo} ${x.plaqueta}` : nomeCompleto(p.n), true) : ""}
+          ${x ? botaoFotosEnviadas(x) : ""}
           ${p.id ? botaoHistoriasTag("missionary", p.id, x ? `${x.titulo} ${x.plaqueta}` : nomeCompleto(p.n)) : ""}
           ${ap.length ? htl.html`<button type="button" class="pill dlg-acao" onclick=${() => verJornada(chavePessoa(p))}><i class="bi bi-signpost-2" aria-hidden="true"></i><span>${T("Ver a jornada no mapa", "See the journey on the map")}</span></button>` : ""}
         </div>
@@ -1038,7 +1039,7 @@ mesesDe = a => a === 1997 ? [7, 8, 9, 10, 11, 12] : a === 2000 ? [1, 2, 3, 4, 5,
 ## [Siga a jornada de um missionário]{.lang-pt}[Follow a missionary's journey]{.lang-en} {#jornada .titulo-espaco}
 
 ::: {.section-intro}
-[Digite um sobrenome e toque no nome para ver a jornada do missionário no mapa: o nome sai do escritório da missão em Porto Alegre, passa pelas áreas dos Quadros do Presidente e volta a Porto Alegre no fim da missão. Abaixo do mapa ficam o itinerário e todos os quadros e companheiros.]{.lang-pt}[Type a last name and tap the name to see that missionary's journey on the map: the name leaves the mission office in Porto Alegre, moves through the areas on the President’s Boards and returns to Porto Alegre at the end of the mission. Below the map are the itinerary and every board and companion.]{.lang-en}
+[Digite um sobrenome e escolha Detalhes, para abrir a janela do missionário, ou Jornada, para ver o percurso no mapa: o nome sai do escritório da missão em Porto Alegre, passa pelas áreas dos Quadros do Presidente e volta a Porto Alegre no fim da missão. Abaixo do mapa ficam o itinerário e todos os quadros e companheiros.]{.lang-pt}[Type a last name and choose Details, to open the missionary's window, or Journey, to see the route on the map: the name leaves the mission office in Porto Alegre, moves through the areas on the President’s Boards and returns to Porto Alegre at the end of the mission. Below the map are the itinerary and every board and companion.]{.lang-en}
 :::
 
 ```{ojs}
@@ -1100,18 +1101,23 @@ viewof busca = htl.html`<input type="search" id="busca" class="form-control busc
 ```
 
 ```{ojs}
-// Search result: a card that plays the missionary's journey on the map (or, with no boards, opens their window).
+// Search result: a card with two choices, the journey on the map (if they're on any board) and their window.
 function cartaoPessoa({ p, label, ap }) {
   const chave = p ? p.id : "?" + label;
   const nQuadros = `${ap.length} ${ap.length === 1 ? T("quadro", "board") : T("quadros", "boards")}`;
   const ativo = jornadaModo.tipo === "pessoa" && jornadaModo.chave === chave;
-  return htl.html`<button class=${ativo ? "area-resultado ativo" : "area-resultado"} onclick=${() => ap.length ? seguirPessoa(chave) : abrirPessoa(p ? { id: p.id } : { id: null, n: label })}>
-    <span class="nome">${p ? `${p.titulo} ${p.plaqueta}` : nomeCompleto(label)}<i class=${ap.length ? "bi bi-signpost-2" : "bi bi-person-lines-fill"}></i></span>
+  const nome = p ? `${p.titulo} ${p.plaqueta}` : nomeCompleto(label);
+  return htl.html`<div class=${"area-resultado pessoa-resultado" + (ativo ? " ativo" : "")} role="group" aria-label=${nome}>
+    <span class="nome">${nome}</span>
     <span class="meta">${p
       ? `${nacionalidade(p.nacionalidade ?? "")} · ${fmtYM(p.chegada)} – ${fmtYM(p.saida)}`
       : T("Sem registro de chegada/saída", "No arrival/departure record")}</span>
     <span class="meta">${nQuadros}</span>
-  </button>`;
+    <span class="pessoa-escolhas">
+      ${ap.length ? htl.html`<button type="button" class="pill" aria-label=${`${T("Jornada", "Journey")}: ${nome}`} onclick=${() => seguirPessoa(chave)}><i class="bi bi-signpost-2" aria-hidden="true"></i> ${T("Jornada", "Journey")}</button>` : ""}
+      <button type="button" class="pill" aria-label=${`${T("Detalhes", "Details")}: ${nome}`} onclick=${() => abrirPessoa(p ? { id: p.id } : { id: null, n: label })}><i class="bi bi-person-lines-fill" aria-hidden="true"></i> ${T("Detalhes", "Details")}</button>
+    </span>
+  </div>`;
 }
 ```
 
@@ -1713,7 +1719,7 @@ nestaFoto = (f, fechar) => {
   return htl.html`<span class="photo-people"><span class="photo-people-rotulo">${T("Nesta foto:", "In this photo:")}</span> ${l.flatMap((x, i) => [i ? " " : "",
     htl.html`<span class="photo-person-item"><button type="button" class="photo-person" onclick=${() => { fechar(); pessoaDaFoto.abrir?.({ id: x.id, n: `${x.titulo[0]} ${x.plaqueta}` }); }}>${x.titulo} ${x.plaqueta}</button>${i < l.length - 1 ? "," : ""}</span>`])}</span>`;
 }
-abrirGaleriaFotos = (fotos, nome, inicio = 0) => {
+abrirGaleriaFotos = (fotos, nome, inicio = 0, titulo = null) => {
   if (!fotos.length) return;
   const d = dialogoFotosTag;
   let atual = 0;
@@ -1737,7 +1743,7 @@ abrirGaleriaFotos = (fotos, nome, inicio = 0) => {
   };
   const anterior = htl.html`<button type="button" class="photo-viewer-arrow" aria-label=${T("Foto anterior", "Previous photo")} disabled=${fotos.length < 2} onclick=${() => mostrar(atual - 1)}><i class="bi bi-chevron-left" aria-hidden="true"></i></button>`;
   const proxima = htl.html`<button type="button" class="photo-viewer-arrow" aria-label=${T("Próxima foto", "Next photo")} disabled=${fotos.length < 2} onclick=${() => mostrar(atual + 1)}><i class="bi bi-chevron-right" aria-hidden="true"></i></button>`;
-  d.replaceChildren(htl.html`<div class="photo-tag-heading"><h2 id="photo-tag-title">${T("Fotos", "Photos")}: ${nome}</h2><button type="button" class="photo-tag-close" aria-label=${T("Fechar fotos", "Close photos")} onclick=${() => d.close()}><i class="bi bi-x-lg" aria-hidden="true"></i></button></div>`,
+  d.replaceChildren(htl.html`<div class="photo-tag-heading"><h2 id="photo-tag-title">${titulo ?? `${T("Fotos", "Photos")}: ${nome}`}</h2><button type="button" class="photo-tag-close" aria-label=${T("Fechar fotos", "Close photos")} onclick=${() => d.close()}><i class="bi bi-x-lg" aria-hidden="true"></i></button></div>`,
     htl.html`<div class="photo-tag-gallery"><figure>${imagem}<div class="photo-viewer-controls">${anterior}${contador}${proxima}</div>${legenda}</figure></div>`);
   d.onkeydown = e => {
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
@@ -1756,6 +1762,14 @@ botaoFotosTag = (tipo, id, nome, texto = false, mes = null) => {
   const classe = texto ? "pill dlg-acao" : "photo-tag-button";
   const icone = texto ? "bi bi-camera" : "bi bi-camera-fill";
   return htl.html`<button type="button" class=${classe} title=${label} aria-label=${label} onclick=${e => { e.preventDefault(); e.stopPropagation(); abrirGaleriaFotos(fotos, nome); }}><i class=${icone} aria-hidden="true"></i>${texto ? htl.html`<span>${T("Fotos", "Photos")} (${n})</span>` : ""}</button>`;
+}
+// "Photos submitted (n)" button for a missionary's window: the photos they sent in, whoever appears in them.
+botaoFotosEnviadas = x => {
+  const fotos = fotosDaTag("sender", x.id), n = fotos.length;
+  if (!n) return "";
+  const nome = `${x.titulo} ${x.plaqueta}`;
+  const titulo = T(`Fotos enviadas ${x.titulo === "Síster" ? "pela" : "pelo"} ${nome}`, `Photos submitted by ${nome.replace(/^Élder/, "Elder").replace(/^Síster/, "Sister")}`);
+  return htl.html`<button type="button" class="pill dlg-acao" title=${titulo} aria-label=${`${titulo} (${n})`} onclick=${() => abrirGaleriaFotos(fotos, nome, 0, titulo)}><i class="bi bi-images" aria-hidden="true"></i><span>${T("Fotos enviadas", "Photos submitted")} (${n})</span></button>`;
 }
 ordemFotos = {
   const l = [...catalogoFotos.fotos];

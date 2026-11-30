@@ -669,6 +669,15 @@ section[id], .band, [id="missao"], [id="areas"], [id="missionarios"], [id="reenc
   .nome i { margin-left: 0.35rem; font-size: 0.8em; opacity: 0.6; }
   .meta { font-size: 0.78rem; color: $ink-muted; line-height: 1.35; }
 }
+// Missionary search card: the card itself isn't a button; its two choices are.
+.area-resultado.pessoa-resultado {
+  &:hover, &:active { background: $paper; border-color: rgba($primary, 0.18); }
+  &.ativo, &.ativo:hover { border-color: $primary; background: rgba($primary, 0.06); }
+}
+.pessoa-escolhas {
+  display: flex; gap: 0.35rem; width: 100%; margin-top: auto; padding-top: 0.5rem;
+  .pill { flex: 1 1 0; white-space: nowrap; min-height: 2.5rem; padding: 0.2rem 0.3rem; font-size: 0.82rem; }
+}
 .link-caixa:hover .ditto-marca { color: $primary; }
 .link-caixa.open .ditto-marca { color: #fff; }
 .area-name .area-link.btn {

@@ -31,6 +31,7 @@ Copie os identificadores de **`data/photo-tag-reference.csv`**, gerado automatic
 - `area:marau`: câmera ao lado da área no quadro e botão no histórico da área.
 - `zone:caxias do sul`: câmera ao lado do nome da zona, inclusive nos cartões fechados do celular.
 - `missionary:e-hereth-1997-10`: botão Fotos nos detalhes desse missionário; nenhum ícone junto ao nome dele no quadro. O nome também aparece embaixo da foto ampliada, em **Nesta foto**, na ordem das tags (por exemplo, da esquerda para a direita).
+- `sender:e-silva-1999-02`: quem mandou a foto, só quando a `cortesia` não basta (veja **Fotos enviadas**, abaixo).
 - `arrival:1997-10` ou `departure:1999-08`: foto de chegada ou despedida. No mês correspondente da seção Missionários, ela aparece acima da lista de nomes: a de chegada no painel **Chegadas**, a de despedida no painel **Saídas** (e o mês ganha um ícone de câmera). Também aparece na jornada, no escritório, quando a jornada chega à etapa correspondente. Preencha também `mes` com o mesmo mês. Só `mes`, sem essa tag, não coloca a foto no painel.
 - `story:silent-night-in-two-languages`: a foto aparece no topo dessa história (veja **Histórias**, abaixo).
 - Combine tags com ponto e vírgula: `area:gramado;zone:caxias do sul`. A mesma foto pode estar em várias galerias sem duplicação. Uma foto pode ter várias tags do mesmo tipo, por exemplo duas zonas numa reunião conjunta: `zone:santo angelo;zone:ijui`.
@@ -39,9 +40,21 @@ As tags são independentes: uma tag de área não marca automaticamente todas as
 
 Use a identidade exata para missionários com o mesmo nome e para áreas ambíguas. Por exemplo, `area:rio branco|poa` e `area:rio branco|serra` são áreas diferentes. Tags conhecidas inválidas ou ambíguas interrompem a geração com uma mensagem e sugestões, em vez de ligar a foto ao lugar errado. Iniciais, autoria e cortesia nunca são usadas para deduzir quem aparece numa foto. Só marque com `missionary:` quem aparece na foto.
 
-Os tipos com lugar no site são `area`, `zone`, `missionary`, `arrival`, `departure` e `story`. Outros tipos, como `event:natal-1997`, são aceitos e guardados, mas só passam a aparecer em algum lugar quando ganham uma regra de exibição. O programa também aceita `zona` e `missionario`, mas use os nomes em inglês para a planilha ficar uniforme. Se seu CSV usa `;` como separador de colunas, coloque entre aspas o campo que contém várias tags.
+Os tipos com lugar no site são `area`, `zone`, `missionary`, `sender`, `arrival`, `departure` e `story`. Outros tipos, como `event:natal-1997`, são aceitos e guardados, mas só passam a aparecer em algum lugar quando ganham uma regra de exibição. O programa também aceita `zona` e `missionario`, mas use os nomes em inglês para a planilha ficar uniforme. Se seu CSV usa `;` como separador de colunas, coloque entre aspas o campo que contém várias tags.
 
 O crédito é montado sozinho a partir de `cortesia`: "Foto: cortesia do Élder Hereth" / "Photo courtesy of Elder Hereth".
+
+### Fotos enviadas: de quem é a foto
+
+O botão **Fotos enviadas**, nos detalhes do missionário, reúne as fotos que ele mandou ou compartilhou. Isso não diz que ele aparece na foto: para isso existe a tag `missionary:`, que alimenta o botão **Fotos**.
+
+- **Normalmente basta a `cortesia`.** Na geração, o programa procura na lista de missionários o nome que está em `cortesia`. Se só um missionário tem esse nome, a foto é ligada a ele, sem nenhuma tag. Por exemplo, as fotos com `Élder Barcellos` em `cortesia` vão para o único Élder Barcellos da lista.
+- **Escreva o nome como na coluna `label`** de `data/photo-tag-reference.csv`, com título e acentos: `Síster Corrêa` e `Síster Correa` são duas pessoas.
+- **Use a tag `sender:` só quando o nome não basta:** há mais de um missionário com o mesmo nome (dois Élder Silva, dois Élder Jackson) ou o nome não é igual ao da lista (`Élder C Leite`). Copie o identificador de `data/photo-tag-reference.csv`, trocando `missionary:` por `sender:`. Por exemplo, `missionary:e-silva-1999-02` vira `sender:e-silva-1999-02`. A `cortesia` continua sendo o texto do crédito, e a tag vale mais que ela na escolha do missionário.
+- **A geração avisa (⚠)** quando a `cortesia` serve para mais de um missionário ou para nenhum. A foto aparece no site mesmo assim, mas sem botão. Se quem mandou não foi missionário da lista, o aviso pode ser ignorado.
+- **Para corrigir de quem é a foto,** mude a `cortesia` (e a tag `sender:`, se houver) e gere o site de novo.
+- **Onde fica a ligação:** em `data/fotos.json`, gerado a cada renderização. Por isso ela não aparece em `fotos.csv`. Não edite o `.json`.
+- Fotos com `licenca` ou `link` (de outras fontes) não são ligadas a ninguém pela `cortesia`.
 
 ### Pessoas nas fotos: permissão, nomes e tags
 

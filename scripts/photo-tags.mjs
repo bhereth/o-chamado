@@ -20,7 +20,7 @@ export function createRegistry(board) {
   return [...entries.values()].map(e => ({ ...e, contexts: [...e.contexts].sort() })).sort((a, b) => `${a.type}:${a.id}`.localeCompare(`${b.type}:${b.id}`, "pt"));
 }
 export function parseTags(text, registry) {
-  const aliases = { zona: "zone", area: "area", missionary: "missionary", missionario: "missionary", zone: "zone" };
+  const aliases = { zona: "zone", area: "area", missionary: "missionary", missionario: "missionary", zone: "zone", sender: "sender" };
   const tags = new Map(), errors = [];
   for (const raw of String(text ?? "").split(";").map(s => s.trim()).filter(Boolean)) {
     const colon = raw.indexOf(":");
@@ -28,8 +28,8 @@ export function parseTags(text, registry) {
     const value = raw.slice(colon + 1).trim();
     if (colon < 1 || !/^[a-z][a-z0-9_-]*$/.test(type) || !value) { errors.push(`Invalid tag "${raw}"; use type:value.`); continue; }
     let id = value;
-    if (["area", "zone", "missionary"].includes(type)) {
-      const candidates = registry.filter(e => e.type === type);
+    if (["area", "zone", "missionary", "sender"].includes(type)) {
+      const candidates = registry.filter(e => e.type === (type === "sender" ? "missionary" : type));
       const exact = candidates.find(e => e.id === value);
       const matches = exact ? [exact] : candidates.filter(e => normalize(e.id) === normalize(value) || normalize(e.label) === normalize(value));
       if (matches.length !== 1) {
@@ -41,6 +41,14 @@ export function parseTags(text, registry) {
     tags.set(`${type}:${id}`, { type, id });
   }
   return { tags: [...tags.values()], errors };
+}
+// Who sent a photo in, from its courtesy name ("Élder Hereth"): { id } when exactly one missionary has that name
+// (an accent can tell two people apart, so an exact match wins), { ambiguous: [ids] } when several do, else {}.
+export function findSender(name, registry) {
+  const people = registry.filter(e => e.type === "missionary");
+  const exact = people.filter(e => e.label === name);
+  const matches = exact.length ? exact : people.filter(e => normalize(e.label) === normalize(name));
+  return matches.length === 1 ? { id: matches[0].id } : matches.length ? { ambiguous: matches.map(e => e.id) } : {};
 }
 export function indexPhotos(photos) {
   const types = new Map();

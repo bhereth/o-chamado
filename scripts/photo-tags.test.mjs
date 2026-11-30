@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import vm from "node:vm";
-import { areaKey, createRegistry, parseTags, indexPhotos } from "./photo-tags.mjs";
+import { areaKey, createRegistry, parseTags, indexPhotos, findSender } from "./photo-tags.mjs";
 
 const board = JSON.parse(fs.readFileSync(new URL("../data/quadro.json", import.meta.url), "utf8"));
 const registry = createRegistry(board);
@@ -37,6 +37,15 @@ test("unrecognized and ambiguous people never silently link", () => {
   assert.match(parseTags("missionary:Elder Smith", duplicates).errors[0], /Ambiguous/);
   assert.equal(parseTags("missionary:one", duplicates).errors.length, 0);
   for (const value of ["area:Never existed", "missionary:missing", "area:", "no colon"]) assert.equal(parseTags(value, registry).errors.length, 1);
+});
+test("a courtesy name links to its sender only when one missionary has it", () => {
+  assert.equal(findSender("Élder Hereth", registry).id, "e-hereth-1997-10");
+  assert.equal(findSender("Síster Corrêa", registry).id, "s-correa-1998-10");
+  assert.equal(findSender("Élder Silva", registry).id, undefined);
+  assert.ok(findSender("Élder Silva", registry).ambiguous.length > 1);
+  assert.deepEqual(findSender("Nobody", registry), {});
+  assert.deepEqual(parseTags("sender:e-silva-1999-02", registry).tags, [{ type: "sender", id: "e-silva-1999-02" }]);
+  assert.equal(parseTags("sender:missing", registry).errors.length, 1);
 });
 test("one photo can appear in multiple galleries, never twice in one", () => {
   const tags = parseTags("area:gramado;zone:caxias do sul;event:reunion", registry).tags;
