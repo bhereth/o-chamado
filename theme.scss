@@ -1879,6 +1879,13 @@ $historias-altura: min(40rem, calc(100vh - var(--nav-h, 67px) - 7rem));
 .historia-fotos:has(> :only-child) { grid-template-columns: minmax(0, 420px); }
 .historia-fonte { margin: 0.25rem 0 0; font-size: 0.8rem; color: $ink-muted; font-style: italic; }
 .historia-fonte i { margin-right: 0.25rem; font-style: normal; }
+/* "In this photo: …" under a photo's caption in the viewer; each name opens that missionary. */
+.photo-people { display: block; margin-top: 0.35rem; font-size: 0.9rem; }
+.photo-people-rotulo { color: rgba($viewer-fg, 0.6); }
+.photo-person-item { white-space: nowrap; } // keeps the comma with the name
+.photo-person { display: inline; padding: 0; border: 0; background: none; color: #f1d08a; font: inherit; text-align: left; text-decoration: underline; text-underline-offset: 0.15em; cursor: pointer; }
+.photo-person:hover { background: none; color: #fff; }
+.photo-person:focus-visible { outline: 2px solid #f1d08a; outline-offset: 2px; }
 /* "Read the story" link under a photo's caption in the viewer. */
 .photo-story-link { display: inline-flex; align-items: center; gap: 0.35rem; margin-top: 0.4rem; padding: 0; border: 0; background: none; color: $primary; font-size: 0.85rem; text-align: left; text-decoration: underline; cursor: pointer; }
 .photo-story-link:hover { background: none; color: darken($primary, 10%); }

@@ -479,6 +479,9 @@ abrirArea = dialogos.abrirArea
 
 abrirPessoa = dialogos.abrirPessoa
 
+// Lets the photo viewer open a missionary (see pessoaDaFoto).
+ligarPessoaDaFoto = { pessoaDaFoto.abrir = abrirPessoa; }
+
 // Repeat mark: a down arrow, set in a little from the left edge of the text above.
 function dittoConteudo(txt) {
   return htl.html`<span class="ditto-marca" aria-hidden="true"><i class="bi bi-arrow-down"></i></span>`;
@@ -1684,7 +1687,7 @@ viewof mapaJornada = {
 :::
 
 ::: {.nota-fotos}
-[Publicamos fotos enviadas por ex-missionários e amigos da missão. As fotos podem ser ligadas aos missionários que já aparecem neste site. Não citamos o nome de membros, conversos, suas famílias ou outras pessoas nas legendas sem a permissão delas. Se você aparece numa foto e prefere que ela seja retirada, ou que seu nome não apareça, escreva para [info@ochamado.org](mailto:info@ochamado.org).]{.lang-pt}[We publish photos sent in by former missionaries and friends of the mission. Photos may be linked to missionaries already listed on this site. We don’t name members, converts, their families, or others in captions without their permission. If you appear in a photo and would rather it be removed, or your name left out, email [info@ochamado.org](mailto:info@ochamado.org).]{.lang-en}
+[Publicamos fotos enviadas por ex-missionários e amigos da missão. As fotos podem identificar pelo nome os missionários que já aparecem neste site. Não citamos o nome de membros, conversos, suas famílias ou outras pessoas nas legendas sem a permissão delas. Se você aparece numa foto e prefere que ela seja retirada, ou que seu nome não apareça, escreva para [info@ochamado.org](mailto:info@ochamado.org).]{.lang-pt}[We publish photos sent in by former missionaries and friends of the mission. Photos may name missionaries already listed on this site. We don’t name members, converts, their families, or others in captions without their permission. If you appear in a photo and would rather it be removed, or your name left out, email [info@ochamado.org](mailto:info@ochamado.org).]{.lang-en}
 :::
 
 ```{ojs}
@@ -1700,6 +1703,16 @@ dialogoFotosTag = {
   invalidation.then(() => { d.close(); d.remove(); });
   return d;
 }
+// How the photo viewer opens a missionary's window. A plain holder, filled in next to abrirPessoa: the window
+// has photo buttons that open the viewer, and OJS cells may not reference each other in a cycle.
+pessoaDaFoto = ({ abrir: null })
+// "In this photo: …", the missionaries tagged in a photo, in the order of the sheet's tags. Each name opens their window.
+nestaFoto = (f, fechar) => {
+  const l = (f.tags ?? []).filter(t => t.type === "missionary").map(t => pessoas.get(t.id)).filter(Boolean);
+  if (!l.length) return "";
+  return htl.html`<span class="photo-people"><span class="photo-people-rotulo">${T("Nesta foto:", "In this photo:")}</span> ${l.flatMap((x, i) => [i ? " " : "",
+    htl.html`<span class="photo-person-item"><button type="button" class="photo-person" onclick=${() => { fechar(); pessoaDaFoto.abrir?.({ id: x.id, n: `${x.titulo[0]} ${x.plaqueta}` }); }}>${x.titulo} ${x.plaqueta}</button>${i < l.length - 1 ? "," : ""}</span>`])}</span>`;
+}
 abrirGaleriaFotos = (fotos, nome, inicio = 0) => {
   if (!fotos.length) return;
   const d = dialogoFotosTag;
@@ -1714,6 +1727,7 @@ abrirGaleriaFotos = (fotos, nome, inicio = 0) => {
     imagem.alt = T(f.pt, f.en) || T(`Foto ${atual + 1}`, `Photo ${atual + 1}`);
     legenda.replaceChildren(T(f.pt, f.en),
       f.mes ? htl.html`<span class="photo-tag-date">${fmtYM(f.mes)}</span>` : "",
+      nestaFoto(f, () => d.close()),
       htl.html`<span class="credito">${f.link ? htl.html`<a href=${f.link} target="_blank" rel="noopener">${T(f.credito[0], f.credito[1])}</a>` : T(f.credito[0], f.credito[1])}</span>`,
       // A photo tagged story:<id> links to that story.
       ...(f.tags ?? []).filter(t => t.type === "story").map(t => historiasDados.historias.find(h => h.id === t.id)).filter(Boolean).map(h =>
@@ -1735,7 +1749,7 @@ abrirGaleriaFotos = (fotos, nome, inicio = 0) => {
   d.scrollTop = 0;
 }
 botaoFotosTag = (tipo, id, nome, texto = false, mes = null) => {
-  const fotos = fotosDaTag(tipo, id).filter(f => !mes || !f.mes || f.mes === mes);
+  const fotos = fotosDaTag(tipo, id).filter(f => !mes || f.mes === mes); // on the board (mes): only photos dated that month
   const n = fotos.length;
   if (!n) return "";
   const label = T(`Ver ${n} foto(s): ${nome}`, `View ${n} photo(s): ${nome}`);

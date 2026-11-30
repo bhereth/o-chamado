@@ -546,6 +546,14 @@
     {
      "type": "missionary",
      "id": "e-hereth-1997-10"
+    },
+    {
+     "type": "missionary",
+     "id": "e-polacchini-1998-04"
+    },
+    {
+     "type": "missionary",
+     "id": "e-dornelas-1997-12"
     }
    ]
   },
@@ -2978,7 +2986,7 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(325).jpg",
-   "pt": "A family in the ward throwing me an awesome 21st birthday party",
+   "pt": "Uma família da ala fazendo uma festa incrível para o meu aniversário de 21 anos",
    "en": "A family in the ward throwing me an awesome 21st birthday party",
    "credito": [
     "Foto: cortesia do Élder Hereth",
@@ -3007,7 +3015,7 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(326).jpg",
-   "pt": "Blowing out the candles at my 21st birthday party",
+   "pt": "Apagando as velas na minha festa de 21 anos",
    "en": "Blowing out the candles at my 21st birthday party",
    "credito": [
     "Foto: cortesia do Élder Hereth",
@@ -3040,8 +3048,8 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(331).jpg",
-   "pt": "Eating rodizio pizza",
-   "en": "Eating rodizio pizza",
+   "pt": "Comendo pizza num rodízio",
+   "en": "Eating pizza at a rodízio",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -3073,8 +3081,8 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(334).jpg",
-   "pt": "The Ward Council in Guarani",
-   "en": "The Ward Council in Guarani",
+   "pt": "O conselho da ala em Guarani",
+   "en": "The ward council in Guarani",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
@@ -3950,6 +3958,7 @@
     "fotos/despedida-1999.jpg",
     "fotos/e-hereth-oct-1997/314_948_APS_Film_004.jpg",
     "fotos/e-hereth-oct-1997/314_948_APS_Film_021.jpg",
+    "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_003.jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(360).jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(363).jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(373).jpg"
@@ -3977,6 +3986,10 @@
    "e-c-sorensen-1998-03": [
     "fotos/e-hereth-oct-1997/314_948_APS_Film_021.jpg"
    ],
+   "e-polacchini-1998-04": [
+    "fotos/e-hereth-oct-1997/1999_06_Billy_127_810_APS_Film_003.jpg",
+    "fotos/e-hereth-oct-1997/2024-12-31(342).jpg"
+   ],
    "e-kelley-1999-07": [
     "fotos/e-hereth-oct-1997/2024-12-31(325).jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(331).jpg"
@@ -3990,9 +4003,6 @@
    ],
    "e-arroyo-1999-05": [
     "fotos/e-hereth-oct-1997/2024-12-31(339).jpg"
-   ],
-   "e-polacchini-1998-04": [
-    "fotos/e-hereth-oct-1997/2024-12-31(342).jpg"
    ],
    "e-santarelli-x": [
     "fotos/e-hereth-oct-1997/2024-12-31(344).jpg",

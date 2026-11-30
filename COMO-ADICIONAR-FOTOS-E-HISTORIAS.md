@@ -30,12 +30,12 @@ Copie os identificadores de **`data/photo-tag-reference.csv`**, gerado automatic
 
 - `area:marau`: câmera ao lado da área no quadro e botão no histórico da área.
 - `zone:caxias do sul`: câmera ao lado do nome da zona, inclusive nos cartões fechados do celular.
-- `missionary:e-hereth-1997-10`: botão Fotos nos detalhes desse missionário; nenhum ícone junto ao nome dele no quadro.
+- `missionary:e-hereth-1997-10`: botão Fotos nos detalhes desse missionário; nenhum ícone junto ao nome dele no quadro. O nome também aparece embaixo da foto ampliada, em **Nesta foto**, na ordem das tags (por exemplo, da esquerda para a direita).
 - `arrival:1997-10` ou `departure:1999-08`: foto de chegada ou despedida. No mês correspondente da seção Missionários, ela aparece acima da lista de nomes: a de chegada no painel **Chegadas**, a de despedida no painel **Saídas** (e o mês ganha um ícone de câmera). Também aparece na jornada, no escritório, quando a jornada chega à etapa correspondente. Preencha também `mes` com o mesmo mês. Só `mes`, sem essa tag, não coloca a foto no painel.
 - `story:silent-night-in-two-languages`: a foto aparece no topo dessa história (veja **Histórias**, abaixo).
 - Combine tags com ponto e vírgula: `area:gramado;zone:caxias do sul`. A mesma foto pode estar em várias galerias sem duplicação. Uma foto pode ter várias tags do mesmo tipo, por exemplo duas zonas numa reunião conjunta: `zone:santo angelo;zone:ijui`.
 
-As tags são independentes: uma tag de área não marca automaticamente todas as zonas onde ela esteve. No quadro de transferências, as câmeras mostram fotos sem data e fotos do mês selecionado. As galerias abertas na jornada ou nos detalhes mostram todas as fotos vinculadas.
+As tags são independentes: uma tag de área não marca automaticamente todas as zonas onde ela esteve. No Quadro do Presidente, as câmeras mostram só as fotos com `mes` igual ao mês selecionado; fotos sem `mes` não aparecem ali. As galerias abertas na jornada ou nos detalhes mostram todas as fotos vinculadas, com ou sem data.
 
 Use a identidade exata para missionários com o mesmo nome e para áreas ambíguas. Por exemplo, `area:rio branco|poa` e `area:rio branco|serra` são áreas diferentes. Tags conhecidas inválidas ou ambíguas interrompem a geração com uma mensagem e sugestões, em vez de ligar a foto ao lugar errado. Iniciais, autoria e cortesia nunca são usadas para deduzir quem aparece numa foto. Só marque com `missionary:` quem aparece na foto.
 
@@ -47,7 +47,7 @@ O crédito é montado sozinho a partir de `cortesia`: "Foto: cortesia do Élder 
 
 Antes de publicar uma foto com pessoas, confirme que quem mandou concorda com a publicação.
 
-- **Tags de missionários:** pode marcar com `missionary:`, sem pedir permissão antes, os missionários que já estão na lista do site. Marque só quando tiver certeza de quem é. Se a foto for constrangedora ou delicada, pergunte antes ou deixe sem tag.
+- **Tags de missionários:** pode marcar com `missionary:`, sem pedir permissão antes, os missionários que já estão na lista do site. O nome aparece embaixo da foto, então marque só quando tiver certeza de quem é. Se a foto for constrangedora ou delicada, pergunte antes ou deixe sem tag.
 - **Nomes nas legendas:** só com a permissão da pessoa, mesmo que seja missionário. O Presidente e a Síster Woodward e quem mandou a foto podem ser citados.
 - **Membros, conversos, famílias, crianças e outras pessoas:** não ponha o nome sem permissão. Descreva a cena: "Batismo em Cruzeiro", "Visitando uma família". Líderes locais podem ser citados pelo cargo, sem o nome: "o bispo da Ala Centro".
 - **Pedidos de retirada:** atenda logo, sem pedir motivo. Para tirar a foto, apague a linha da planilha **e** o arquivo em `fotos/`. Para tirar só o nome, apague a tag ou o nome da legenda. Depois gere e publique o site de novo. As versões antigas continuam no histórico do Git.
