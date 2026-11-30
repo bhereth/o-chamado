@@ -316,10 +316,6 @@
      "id": "cruzeiro"
     },
     {
-     "type": "zone",
-     "id": "santo angelo"
-    },
-    {
      "type": "missionary",
      "id": "e-hereth-1997-10"
     }
@@ -366,10 +362,6 @@
      "id": "cruzeiro"
     },
     {
-     "type": "zone",
-     "id": "santo angelo"
-    },
-    {
      "type": "missionary",
      "id": "e-hereth-1997-10"
     }
@@ -391,10 +383,6 @@
      "id": "cruzeiro"
     },
     {
-     "type": "zone",
-     "id": "santo angelo"
-    },
-    {
      "type": "missionary",
      "id": "e-hereth-1997-10"
     }
@@ -414,10 +402,6 @@
     {
      "type": "area",
      "id": "cruzeiro"
-    },
-    {
-     "type": "zone",
-     "id": "santo angelo"
     },
     {
      "type": "missionary",
@@ -462,16 +446,16 @@
      "id": "cruzeiro"
     },
     {
-     "type": "zone",
-     "id": "santo angelo"
-    },
-    {
      "type": "missionary",
      "id": "e-hereth-1997-10"
     },
     {
      "type": "story",
      "id": "silent-night-in-two-languages"
+    },
+    {
+     "type": "area",
+     "id": "santa rosa"
     }
    ]
   },
@@ -489,10 +473,6 @@
     {
      "type": "area",
      "id": "cruzeiro"
-    },
-    {
-     "type": "zone",
-     "id": "santo angelo"
     },
     {
      "type": "missionary",
@@ -4126,6 +4106,9 @@
     "fotos/e-hereth-oct-1997/2024-12-31(374).jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(375).jpg"
    ],
+   "santa rosa": [
+    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_020.jpg"
+   ],
    "caxias": [
     "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_017.jpg",
     "fotos/e-hereth-oct-1997/1999_06_Billy_421_072_APS_Film_018.jpg",
@@ -4166,14 +4149,8 @@
     "fotos/e-hereth-oct-1997/314_948_APS_Film_022.jpg"
    ],
    "santo angelo": [
-    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_006.jpg",
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_008.jpg",
-    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_012.jpg",
-    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_013.jpg",
-    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_015.jpg",
     "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_016.jpg",
-    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_020.jpg",
-    "fotos/e-hereth-oct-1997/1997_10_12_Billy_469_782_APS_Film_022.jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(49).jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(373).jpg"
    ],
