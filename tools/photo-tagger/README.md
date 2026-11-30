@@ -19,6 +19,7 @@ It opens in your browser at http://127.0.0.1:8777 . Close the window (or press C
 - **Tags:** type part of an area, zone, missionary or story title and pick from the suggestions (from `data/photo-tag-reference.csv` and `historias/*.json`). With a month filled in, typing `arrival` or `departure` suggests the right tag. Tags it doesn't know are shown in red.
 - **Checks as you type:** month format, a missing caption, a final period (keep it only for full sentences), lowercase titles before names (Élder, Síster, Presidente, Irmã…), and “Sister” instead of “Síster” in Portuguese.
 - **Save** (Ctrl+S), or **Save & next**. Alt+← / Alt+→ move between photos.
+- **Delete photo…** asks first, then sends the file to the Recycle Bin and removes its row from `fotos.csv`. Photos placed directly on a page (the carousel, the temple photos) are refused: take them out of the page first. To take the photo off the live site, render and publish. Earlier versions stay in the Git history.
 - **Check site data** runs the site's own data build (`scripts/build-conteudo.mjs`), which validates every tag and story link, and shows its output.
 
 ## Translate buttons (optional, AI)

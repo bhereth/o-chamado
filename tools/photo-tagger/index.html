@@ -62,6 +62,8 @@
   .acoes button { border-radius: 999px; padding: 0.45rem 1.1rem; border: 1px solid var(--green); background: #fff; color: var(--green); font-weight: 600; }
   .acoes button.principal { background: var(--green); color: #fff; }
   .acoes button:disabled { opacity: 0.5; cursor: default; }
+  .acoes button.apagar { border-color: var(--bad); color: var(--bad); margin-left: auto; }
+  .acoes button.apagar:hover:not(:disabled) { background: #fbe4e2; }
   #estado { font-size: 0.85rem; color: var(--muted); }
   #estado.ok { color: var(--green); }
   #estado.erro { color: var(--bad); }
@@ -137,6 +139,7 @@
         <button type="button" id="salvar-prox">Save &amp; next</button>
         <button type="button" id="checar">Check site data</button>
         <span id="estado"></span>
+        <button type="button" id="apagar" class="apagar" title="Remove the photo file and its row in fotos.csv">Delete photo…</button>
       </div>
       <details id="saida-wrap"><summary>Site data check output</summary><pre id="saida"></pre></details>
       <p class="dica">Ctrl+S saves. Each save keeps a backup of the previous fotos.csv in tools/photo-tagger/backups/. After tagging, run <code>quarto render</code> and publish as usual.</p>
@@ -311,6 +314,29 @@ async function salvar() {
   } catch (e) { estado("Not saved: " + e.message, "erro"); return false; }
   finally { $("#salvar").disabled = false; }
 }
+async function apagar() {
+  if (!atual) return;
+  const alvo = atual.arquivo;
+  const aviso = [`Delete this photo?`, alvo, `The file goes to the Recycle Bin${atual.naPlanilha ? ", and its row (captions and tags) is removed from fotos.csv" : ""}.`];
+  if (tags.length) aviso.push(`Tags: ${tags.join(", ")}`);
+  if (!confirm(aviso.join("\n\n"))) return;
+  // Pick the photo to show next before this one leaves the list.
+  const v = visiveis(), k = v.findIndex(i => i.arquivo === alvo), prox = k < 0 ? null : v[k + 1] || v[k - 1];
+  $("#apagar").disabled = true;
+  try {
+    const resp = await fetch("/api/delete", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ arquivo: alvo }) });
+    if (resp.status === 404) throw new Error("close and restart the photo tagger to use Delete");
+    const r = await resp.json();
+    if (!r.ok) throw new Error(r.error || "delete failed");
+    itens = itens.filter(i => i.arquivo !== alvo); dados.unlisted = dados.unlisted.filter(f => f !== alvo);
+    if (atual?.arquivo === alvo) { sujo = false; atual = null; }
+    desenharLista();
+    if (!atual) { const p = visiveis().find(i => i.arquivo === prox?.arquivo) || visiveis()[0]; if (p) abrir(p.arquivo); else mostrarVazio(); }
+    estado("Deleted " + alvo.split("/").pop(), "ok");
+  } catch (e) { estado("Not deleted: " + e.message, "erro"); }
+  finally { $("#apagar").disabled = false; }
+}
+$("#apagar").onclick = apagar;
 function vizinho(passo) {
   const v = visiveis(); const k = v.findIndex(i => i.arquivo === atual?.arquivo);
   return v[(k + passo + v.length) % v.length];

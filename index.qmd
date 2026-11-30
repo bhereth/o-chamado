@@ -1684,7 +1684,7 @@ viewof mapaJornada = {
 :::
 
 ::: {.nota-fotos}
-[Publicamos fotos enviadas por ex-missionários e amigos da missão. As fotos podem ser ligadas aos missionários que já aparecem neste site. Não citamos o nome de membros, conversos ou suas famílias nas legendas sem a permissão deles. Se você aparece numa foto e prefere que ela seja retirada, ou que seu nome não apareça, escreva para [info@ochamado.org](mailto:info@ochamado.org).]{.lang-pt}[We publish photos sent in by former missionaries and friends of the mission. Photos may be linked to missionaries already listed on this site. We don’t name members, converts, or their families in captions without their permission. If you appear in a photo and would rather it be removed, or your name left out, email [info@ochamado.org](mailto:info@ochamado.org).]{.lang-en}
+[Publicamos fotos enviadas por ex-missionários e amigos da missão. As fotos podem ser ligadas aos missionários que já aparecem neste site. Não citamos o nome de membros, conversos, suas famílias ou outras pessoas nas legendas sem a permissão delas. Se você aparece numa foto e prefere que ela seja retirada, ou que seu nome não apareça, escreva para [info@ochamado.org](mailto:info@ochamado.org).]{.lang-pt}[We publish photos sent in by former missionaries and friends of the mission. Photos may be linked to missionaries already listed on this site. We don’t name members, converts, their families, or others in captions without their permission. If you appear in a photo and would rather it be removed, or your name left out, email [info@ochamado.org](mailto:info@ochamado.org).]{.lang-en}
 :::
 
 ```{ojs}

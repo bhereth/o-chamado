@@ -3,11 +3,13 @@
 Run it with `py -3 tools/photo-tagger/app.py` (or double-click start.bat). It opens in the browser at
 http://127.0.0.1:8777 and only listens on this computer. Standard library only; nothing to install.
 
-It is a local tool: it lives in tools/, which Quarto never publishes, and it only changes data/fotos.csv
-(keeping a dated backup of the previous version in tools/photo-tagger/backups/).
+It is a local tool: it lives in tools/, which Quarto never publishes. It changes data/fotos.csv (keeping a dated
+backup of the previous version in tools/photo-tagger/backups/) and, only with the Delete button, removes a photo
+from fotos/ (to the Recycle Bin on Windows).
 """
 
 import csv
+import ctypes
 import datetime as dt
 import io
 import json
@@ -135,6 +137,56 @@ def save_row(values):
         rows.append({"arquivo": arquivo, **clean})
     write_csv(header, rows)
     return {"ok": True, "saved": arquivo}
+
+
+def pages_using(arquivo):
+    """Pages that show this photo directly (the carousel, the temple photos), so it can't just be deleted."""
+    needle = f"fotos/{arquivo}".lower()
+    pages = [*ROOT.glob("*.qmd"), *(ROOT / "woodward").rglob("*.qmd"), ROOT / "_quarto.yml", ROOT / "theme.scss"]
+    return [p.relative_to(ROOT).as_posix() for p in pages
+            if p.is_file() and needle in urllib.parse.unquote(p.read_text(encoding="utf-8-sig")).lower()]
+
+
+def remove_file(path):
+    """Send the file to the Recycle Bin (Windows); elsewhere, delete it."""
+    if sys.platform != "win32":
+        path.unlink()
+        return
+    from ctypes import wintypes
+
+    class SHFILEOPSTRUCTW(ctypes.Structure):
+        _fields_ = [("hwnd", wintypes.HWND), ("wFunc", wintypes.UINT), ("pFrom", wintypes.LPCWSTR),
+                    ("pTo", wintypes.LPCWSTR), ("fFlags", ctypes.c_ushort), ("fAnyOperationsAborted", wintypes.BOOL),
+                    ("hNameMappings", ctypes.c_void_p), ("lpszProgressTitle", wintypes.LPCWSTR)]
+
+    # ALLOWUNDO (Recycle Bin) | NOCONFIRMATION | SILENT | NOERRORUI | WANTNUKEWARNING (ask before a permanent delete)
+    flags = 0x40 | 0x10 | 0x4 | 0x400 | 0x4000
+    op = SHFILEOPSTRUCTW(None, 3, str(path) + "\0\0", None, flags, False, None, None)  # 3 = FO_DELETE
+    code = ctypes.windll.shell32.SHFileOperationW(ctypes.byref(op))
+    if code or op.fAnyOperationsAborted or path.exists():
+        raise OSError(f"Windows could not move the photo to the Recycle Bin (code {code}). Nothing was removed from the sheet.")
+
+
+def delete_photo(values):
+    """Remove a photo: the file in fotos/ and its row in data/fotos.csv. The file goes first, so if that fails
+    the row (with its captions and tags) is still there."""
+    arquivo = str(values.get("arquivo") or "").strip()
+    target = (FOTOS / arquivo).resolve()
+    if not arquivo or not target.is_relative_to(FOTOS.resolve()) or target.suffix.lower() not in IMAGE_EXT:
+        raise ValueError("not a photo inside fotos/")
+    had_file = target.is_file()
+    if not had_file and not any(r["arquivo"] == arquivo for r in read_csv()[1]):
+        raise ValueError("this photo no longer exists; reload the page")
+    used = pages_using(arquivo)
+    if used:
+        raise ValueError(f"this photo is placed directly on a page ({', '.join(used)}). Take it out of the page first")
+    if had_file:
+        remove_file(target)
+    header, rows = read_csv()
+    kept = [r for r in rows if r["arquivo"] != arquivo]
+    if len(kept) != len(rows):
+        write_csv(header, kept)
+    return {"ok": True, "deleted": arquivo}
 
 
 def run_check():
@@ -294,6 +346,8 @@ class Handler(BaseHTTPRequestHandler):
             payload = json.loads(self.rfile.read(length) or b"{}")
             if self.path == "/api/save":
                 return self.send_json(save_row(payload))
+            if self.path == "/api/delete":
+                return self.send_json(delete_photo(payload))
             if self.path == "/api/translate":
                 return self.send_json(translate(payload.get("text"), payload.get("to")))
             if self.path == "/api/check":
