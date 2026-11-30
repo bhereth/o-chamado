@@ -307,6 +307,7 @@ section[id], .band, [id="missao"], [id="areas"], [id="missionarios"], [id="reenc
   color: $footer-fg;
 }
 .section-dark h2 { color: #fff; }
+.section-dark .section-intro { color: rgba($footer-fg, 0.85); }
 .section-dark .section-eyebrow { color: #e2bd6e; }
 .section-dark a { color: #f1d08a; }
 .reunion-tour { display: flex; gap: 1rem; text-align: left; max-width: 760px; margin: 1.5rem auto 2rem; padding: 1.5rem; border: 1px solid rgba(#f1d08a, 0.45); border-left: 4px solid #f1d08a; border-radius: 0.65rem; background: linear-gradient(rgba(#f1d08a, 0.08), rgba(#f1d08a, 0.08)), $footer-bg; color: $footer-fg; }
@@ -678,6 +679,9 @@ section[id], .band, [id="missao"], [id="areas"], [id="missionarios"], [id="reenc
   display: flex; gap: 0.35rem; width: 100%; margin-top: auto; padding-top: 0.5rem;
   .pill { flex: 1 1 0; white-space: nowrap; min-height: 2.5rem; padding: 0.2rem 0.3rem; font-size: 0.82rem; }
 }
+.fotos-filtro { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.6rem; margin-bottom: 1rem; }
+.fotos-filtro label { font-size: 0.9rem; color: $ink-muted; }
+.fotos-filtro-select { width: auto; max-width: 100%; font-size: 1rem; }
 .link-caixa:hover .ditto-marca { color: $primary; }
 .link-caixa.open .ditto-marca { color: #fff; }
 .area-name .area-link.btn {

@@ -1772,12 +1772,15 @@ botaoFotosTag = (tipo, id, nome, texto = false, mes = null) => {
   const icone = texto ? "bi bi-camera" : "bi bi-camera-fill";
   return htl.html`<button type="button" class=${classe} title=${label} aria-label=${label} onclick=${e => { e.preventDefault(); e.stopPropagation(); abrirGaleriaFotos(fotos, nome); }}><i class=${icone} aria-hidden="true"></i>${texto ? htl.html`<span>${T("Fotos", "Photos")} (${n})</span>` : ""}</button>`;
 }
+// A missionary's name as in the photo credits ("Élder Hereth" / "Elder Hereth"), and the title of the photos they sent in.
+nomeCredito = x => T(`${x.titulo} ${x.plaqueta}`, `${x.titulo === "Síster" ? "Sister" : x.titulo === "Élder" ? "Elder" : x.titulo} ${x.plaqueta}`)
+tituloFotosEnviadas = x => T(`Fotos enviadas ${x.titulo === "Síster" ? "pela" : "pelo"} ${nomeCredito(x)}`, `Photos submitted by ${nomeCredito(x)}`)
 // "Photos submitted (n)" button for a missionary's window: the photos they sent in, whoever appears in them.
 botaoFotosEnviadas = x => {
   const fotos = fotosDaTag("sender", x.id), n = fotos.length;
   if (!n) return "";
   const nome = `${x.titulo} ${x.plaqueta}`;
-  const titulo = T(`Fotos enviadas ${x.titulo === "Síster" ? "pela" : "pelo"} ${nome}`, `Photos submitted by ${nome.replace(/^Élder/, "Elder").replace(/^Síster/, "Sister")}`);
+  const titulo = tituloFotosEnviadas(x);
   return htl.html`<button type="button" class="pill dlg-acao" title=${titulo} aria-label=${`${titulo} (${n})`} onclick=${() => abrirGaleriaFotos(fotos, nome, 0, titulo)}><i class="bi bi-images" aria-hidden="true"></i><span>${T("Fotos enviadas", "Photos submitted")} (${n})</span></button>`;
 }
 ordemFotos = {
@@ -1788,16 +1791,45 @@ ordemFotos = {
     seed = (Math.imul(1664525, seed) + 1013904223) >>> 0;
     return seed / 4294967296;
   };
-  for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; }
-  return { fotos: l, atual: 0 };
+  const embaralhar = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  embaralhar(l);
+  // Most photos come from one sender. So the others aren't lost among them, every page of six has up to two
+  // photos from other people, from different senders when possible, until those run out.
+  const porRemetente = new Map();
+  for (const f of l) {
+    const r = f.tags.find(t => t.type === "sender")?.id ?? "";
+    if (!porRemetente.has(r)) porRemetente.set(r, []);
+    porRemetente.get(r).push(f);
+  }
+  const [principal, ...demais] = [...porRemetente.values()].sort((a, b) => b.length - a.length);
+  const outros = [];
+  while (demais.some(a => a.length)) outros.push(...embaralhar(demais.filter(a => a.length)).map(a => a.pop()));
+  const ordem = [];
+  while (principal?.length || outros.length) {
+    const deOutros = outros.splice(0, Math.max(2, 6 - principal.length));
+    ordem.push(...embaralhar([...deOutros, ...principal.splice(0, 6 - deOutros.length)]));
+  }
+  // filtro = the missionary chosen in "Courtesy of" ("" = everyone).
+  return { fotos: ordem, atual: 0, filtro: "" };
 }
 ```
 
 ```{ojs}
-// Browse six photos at a time; preserve the page when switching languages.
+// Browse six photos at a time, everyone's or one sender's; preserve the page and the choice when switching languages.
 {
-  const { fotos } = ordemFotos, n = fotos.length;
   const tamanho = 6;
+  const remetentes = Object.entries(catalogoFotos.porTag?.sender ?? {}).map(([id, srcs]) => ({ x: pessoas.get(id), n: srcs.length })).filter(r => r.x)
+    .sort((a, b) => a.x.plaqueta.localeCompare(b.x.plaqueta, "pt") || (a.x.chegada ?? "").localeCompare(b.x.chegada ?? ""));
+  // Two senders with the same name are told apart by their dates.
+  const repetido = r => remetentes.filter(o => nomeCredito(o.x) === nomeCredito(r.x)).length > 1;
+  const seletor = htl.html`<select class="form-select fotos-filtro-select" id="fotos-filtro">
+    <option value="">${T("Todas as fotos", "All photos")} (${ordemFotos.fotos.length})</option>
+    ${remetentes.map(r => htl.html`<option value=${r.x.id}>${nomeCredito(r.x)}${repetido(r) ? `, ${fmtYM(r.x.chegada)} – ${fmtYM(r.x.saida)}` : ""} (${r.n})</option>`)}
+  </select>`;
+  seletor.value = ordemFotos.filtro;
+  const escolhido = () => pessoas.get(ordemFotos.filtro);
+  const visiveis = () => ordemFotos.filtro ? ordemFotos.fotos.filter(f => f.tags.some(t => t.type === "sender" && t.id === ordemFotos.filtro)) : ordemFotos.fotos;
+  let fotos = visiveis(), n = fotos.length;
   const grade = htl.html`<div class="fotos-grade"></div>`;
   const contador = htl.html`<span class="fotos-contador" role="status" aria-live="polite"></span>`;
   const anterior = htl.html`<button type="button" class="fotos-pagina" aria-label=${T("Fotos anteriores", "Previous photos")} title=${T("Fotos anteriores", "Previous photos")}><i class="bi bi-chevron-left" aria-hidden="true"></i></button>`;
@@ -1808,7 +1840,7 @@ ordemFotos = {
     const lote = fotos.slice(ordemFotos.atual, ordemFotos.atual + tamanho);
     grade.replaceChildren(...lote.map((f, i) => {
       const titulo = T(f.pt, f.en) || T(`Foto ${ordemFotos.atual + i + 1}`, `Photo ${ordemFotos.atual + i + 1}`);
-      return htl.html`<button type="button" class="fotos-miniatura" aria-label=${T("Ampliar: ", "Enlarge: ") + titulo} onclick=${() => abrirGaleriaFotos(fotos, T("Missão", "Mission"), ordemFotos.atual + i)}>
+      return htl.html`<button type="button" class="fotos-miniatura" aria-label=${T("Ampliar: ", "Enlarge: ") + titulo} onclick=${() => abrirGaleriaFotos(fotos, T("Missão", "Mission"), ordemFotos.atual + i, escolhido() ? tituloFotosEnviadas(escolhido()) : null)}>
         <img src=${f.src} alt=${titulo} loading="lazy" decoding="async">
       </button>`;
     }));
@@ -1816,10 +1848,11 @@ ordemFotos = {
     anterior.disabled = ordemFotos.atual === 0;
     proxima.disabled = ordemFotos.atual + tamanho >= n;
   };
+  seletor.onchange = () => { ordemFotos.filtro = seletor.value; fotos = visiveis(); n = fotos.length; mostrar(0); };
   anterior.onclick = () => mostrar(ordemFotos.atual - tamanho);
   proxima.onclick = () => mostrar(ordemFotos.atual + tamanho);
   mostrar(ordemFotos.atual);
-  return htl.html`<div class="fotos-show">${grade}<div class="fotos-controles">${anterior}${contador}${proxima}</div></div>`;
+  return htl.html`<div class="fotos-show"><div class="fotos-filtro"><label for="fotos-filtro">${T("Cortesia de", "Courtesy of")}</label>${seletor}</div>${grade}<div class="fotos-controles">${anterior}${contador}${proxima}</div></div>`;
 }
 ```
 
@@ -2012,6 +2045,12 @@ botaoHistoriasTag = (tipo, id, nome) => {
 <div class="secao-topo"><span class="section-eyebrow"><span class="lang-pt">Reencontros</span><span class="lang-en">Reunions</span></span></div>
 ```
 ::: {.wrap-narrow}
+
+## [Outubro de 2027: 30 anos]{.lang-pt}[October 2027: 30 years]{.lang-en} {#reencontro-2027}
+
+::: {.section-intro}
+[Vamos planejar um reencontro para outubro de 2027, para celebrar os 30 anos da chegada dos Woodward a Porto Alegre. A data e o local serão publicados aqui quando forem definidos.]{.lang-pt}[We’ll be planning a reunion for October 2027 to celebrate 30 years since the Woodwards arrived in Porto Alegre. The date and place will be posted here once they’re set.]{.lang-en}
+:::
 
 ## [Abril de 2016]{.lang-pt}[April 2016]{.lang-en}
 

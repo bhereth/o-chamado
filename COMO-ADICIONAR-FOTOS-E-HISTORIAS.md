@@ -20,7 +20,7 @@ O programa lê as colunas pelo nome do cabeçalho, então a ordem não importa p
 
 **Legendas:** sem ponto final, a não ser que a legenda seja uma frase completa ("Batismo em Canoas", não "Batismo em Canoas."). Para os títulos antes de nomes, veja **Nomes e títulos**, abaixo.
 
-**Onde a foto aparece:** toda foto da planilha aparece na seção **Fotos**, que mostra todas em ordem aleatória. Os outros lugares vêm só das `tags`.
+**Onde a foto aparece:** toda foto da planilha aparece na seção **Fotos**, em ordem aleatória. Cada página tem até duas fotos de quem mandou menos, para que não se percam entre as de quem mandou mais. Os outros lugares vêm só das `tags`.
 
 **A planilha é só para fotos dos missionários.** As fotos do carrossel do topo (do Élder George) estão colocadas à mão no site e não estão na planilha, então não aparecem na seção Fotos. Imagens de outras fontes (o Templo, o retrato dos Woodward, a Serra Gaúcha em Sobre) ficam em `images/`, fora da planilha: estão colocadas à mão na página, com o crédito e a licença escritos junto delas.
 
@@ -50,8 +50,9 @@ O botão **Fotos enviadas**, nos detalhes do missionário, reúne as fotos que e
 
 - **Normalmente basta a `cortesia`.** Na geração, o programa procura na lista de missionários o nome que está em `cortesia`. Se só um missionário tem esse nome, a foto é ligada a ele, sem nenhuma tag. Por exemplo, as fotos com `Élder Barcellos` em `cortesia` vão para o único Élder Barcellos da lista.
 - **Escreva o nome como na coluna `label`** de `data/photo-tag-reference.csv`, com título e acentos: `Síster Corrêa` e `Síster Correa` são duas pessoas.
-- **Use a tag `sender:` só quando o nome não basta:** há mais de um missionário com o mesmo nome (dois Élder Silva, dois Élder Jackson) ou o nome não é igual ao da lista (`Élder C Leite`). Copie o identificador de `data/photo-tag-reference.csv`, trocando `missionary:` por `sender:`. Por exemplo, `missionary:e-silva-1999-02` vira `sender:e-silva-1999-02`. A `cortesia` continua sendo o texto do crédito, e a tag vale mais que ela na escolha do missionário.
-- **A geração avisa (⚠)** quando a `cortesia` serve para mais de um missionário ou para nenhum. A foto aparece no site mesmo assim, mas sem botão. Se quem mandou não foi missionário da lista, o aviso pode ser ignorado.
+- **Use a tag `sender:` só quando o nome não basta:** há mais de um missionário com o mesmo nome (dois Élder Silva, dois Élder Jackson) ou o nome não é igual ao da lista. Copie o identificador de `data/photo-tag-reference.csv`, trocando `missionary:` por `sender:`. Por exemplo, `missionary:e-silva-1999-02` vira `sender:e-silva-1999-02`. A `cortesia` continua sendo o texto do crédito, e a tag vale mais que ela na escolha do missionário.
+- **O filtro "Cortesia de"**, na seção Fotos, usa a mesma ligação e se atualiza sozinho.
+- **A geração avisa (⚠)** quando a `cortesia` serve para mais de um missionário ou para nenhum. A foto aparece no site mesmo assim, mas sem botão e fora do filtro. Se quem mandou não foi missionário da lista, o aviso pode ser ignorado.
 - **Para corrigir de quem é a foto,** mude a `cortesia` (e a tag `sender:`, se houver) e gere o site de novo.
 - **Onde fica a ligação:** em `data/fotos.json`, gerado a cada renderização. Por isso ela não aparece em `fotos.csv`. Não edite o `.json`.
 - Fotos com `licenca` ou `link` (de outras fontes) não são ligadas a ninguém pela `cortesia`.

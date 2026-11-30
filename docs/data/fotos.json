@@ -5590,7 +5590,7 @@
    "tags": [
     {
      "type": "sender",
-     "id": "e-leite-x"
+     "id": "e-c-leite-x"
     }
    ]
   },
@@ -5607,7 +5607,7 @@
    "tags": [
     {
      "type": "sender",
-     "id": "e-leite-x"
+     "id": "e-c-leite-x"
     }
    ]
   },
@@ -6183,7 +6183,7 @@
    "s-roberta-2000-06": [
     "fotos/livro-sister-woodward-2019/sister-roberta-1.jpg"
    ],
-   "e-leite-x": [
+   "e-c-leite-x": [
     "fotos/livro-sister-woodward-2019/elder-c-leite-1.jpg",
     "fotos/livro-sister-woodward-2019/elder-c-leite-2.jpg"
    ],

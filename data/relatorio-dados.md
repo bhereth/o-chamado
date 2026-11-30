@@ -4,9 +4,9 @@ Gerado por `node scripts/build-data.mjs`. Corrija a planilha ou `data/correcoes.
 
 - Quadros (meses): 27
 - Nomes no total: 4772
-- exato: 4287
-- inferido: 214
-- sem-iniciais: 58
+- exato: 4319
+- inferido: 196
+- sem-iniciais: 44
 - sem-registro: 164
 - tolerancia: 49
 
@@ -145,7 +145,6 @@ Para resolver, adicione um item em `vinculos` no `data/correcoes.json`.
 
 Sugestão: acrescentar a inicial na Plaqueta (ou na planilha) para casar exatamente.
 
-- E C Leite → `e-leite-x` (Élder Leite, ? → ?) — 14×
 - E B Allen → `e-allen-1998-03` (Élder Allen, 1998-03 → 2000-01) — 9×
 - E K Jackson → `e-jackson-1998-03` (Élder Jackson, 1998-03 → 2000-01) — 8×
 - E D Thomas → `e-thomas-1998-12` (Élder Thomas, 1998-12 → 2000-10) — 6×
