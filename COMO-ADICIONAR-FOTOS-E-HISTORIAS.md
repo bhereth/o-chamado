@@ -45,10 +45,10 @@ O crédito é montado sozinho a partir de `cortesia`: "Foto: cortesia do Élder 
 
 ### Pessoas nas fotos: permissão, nomes e tags
 
-Antes de publicar uma foto com pessoas, confirme que quem mandou concorda com a publicação.
+Fotos já compartilhadas antes (por exemplo, no livro em memória da Síster Woodward, de 2019, ou no grupo da missão no Facebook) podem ser acrescentadas sem pedir nova permissão. Dê a cortesia a quem compartilhou. Para as outras fotos com pessoas, confirme antes de publicar que quem mandou concorda com a publicação. As regras abaixo, sobre nomes, tags e pedidos de retirada, valem para todas.
 
 - **Tags de missionários:** pode marcar com `missionary:`, sem pedir permissão antes, os missionários que já estão na lista do site. O nome aparece embaixo da foto, então marque só quando tiver certeza de quem é. Se a foto for constrangedora ou delicada, pergunte antes ou deixe sem tag.
-- **Nomes nas legendas:** só com a permissão da pessoa, mesmo que seja missionário. O Presidente e a Síster Woodward e quem mandou a foto podem ser citados.
+- **Nomes nas legendas:** só com a permissão da pessoa, mesmo que seja missionário. O Presidente e a Síster Woodward e quem mandou ou compartilhou a foto podem ser citados. Autoridades Gerais e suas esposas também podem ser citadas, sem pedir permissão: "o Élder e a Síster Zwick".
 - **Membros, conversos, famílias, crianças e outras pessoas:** não ponha o nome sem permissão. Descreva a cena: "Batismo em Cruzeiro", "Visitando uma família". Líderes locais podem ser citados pelo cargo, sem o nome: "o bispo da Ala Centro".
 - **Pedidos de retirada:** atenda logo, sem pedir motivo. Para tirar a foto, apague a linha da planilha **e** o arquivo em `fotos/`. Para tirar só o nome, apague a tag ou o nome da legenda. Depois gere e publique o site de novo. As versões antigas continuam no histórico do Git.
 
