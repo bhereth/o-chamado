@@ -2049,7 +2049,7 @@ botaoHistoriasTag = (tipo, id, nome) => {
 ## [Outubro de 2027: 30 anos]{.lang-pt}[October 2027: 30 years]{.lang-en} {#reencontro-2027}
 
 ::: {.section-intro}
-[Vamos planejar um reencontro dos missionários para outubro de 2027, 30 anos depois do início da missão dos Woodward em Porto Alegre. A data e o local serão publicados aqui quando forem definidos.]{.lang-pt}[We’ll be planning a missionary reunion for October 2027, 30 years after the Woodwards began their mission in Porto Alegre. The date and place will be posted here once they’re set.]{.lang-en}
+[Vamos planejar um reencontro dos missionários para outubro de 2027 na região de Salt Lake City, em Utah, 30 anos depois do início da missão dos Woodward em Porto Alegre. A data e o local exatos serão publicados aqui quando forem definidos.]{.lang-pt}[We’ll be planning a missionary reunion for October 2027 in the greater Salt Lake City area, 30 years after the Woodwards began their mission in Porto Alegre. The exact date and place will be posted here once they’re set.]{.lang-en}
 
 [Quem tem interesse em participar pode avisar por e-mail para entrar na lista. Um “talvez” também ajuda.]{.lang-pt}[Anyone interested in attending can email to be added to the list. A “maybe” helps too.]{.lang-en}
 :::
