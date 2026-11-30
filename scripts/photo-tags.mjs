@@ -1,6 +1,6 @@
 // Shared photo-tag validation. Area keys deliberately match chaveArea in index.qmd.
 export const normalize = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/-/g, " ").replace(/\s+/g, " ").trim();
-const baseArea = n => n.replace(/(\s+(LD|LZ|Casal|[A-D]))+$/i, "").trim();
+export const baseArea = n => n.replace(/(\s+(LD|LZ|Casal|[A-D]))+$/i, "").trim();
 export function areaKey(name, zone) {
   const key = normalize(baseArea(name));
   return /^rio branco/.test(key) ? key + (["Moinhos de Vento", "Porto Alegre"].includes(zone) ? "|poa" : "|serra") : key;

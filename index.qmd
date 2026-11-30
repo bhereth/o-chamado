@@ -483,6 +483,15 @@ abrirPessoa = dialogos.abrirPessoa
 // Lets the photo viewer open a missionary (see pessoaDaFoto).
 ligarPessoaDaFoto = { pessoaDaFoto.abrir = abrirPessoa; }
 
+// Lets the site's search button (script in _quarto.yml) open a missionary or an area. Someone coming from
+// another page, or searching before the page was ready, has a pending choice to open now.
+ligarBuscaDoSite = {
+  window.ochamadoAbrir = d => d.tipo === "area" ? abrirArea({ nome: d.nome }, { nome: d.zona }) : abrirPessoa({ id: d.id || null, n: d.n });
+  const pendente = window.ochamadoPendente;
+  window.ochamadoPendente = null;
+  if (pendente) window.ochamadoAbrir(pendente);
+}
+
 // Repeat mark: a down arrow, set in a little from the left edge of the text above.
 function dittoConteudo(txt) {
   return htl.html`<span class="ditto-marca" aria-hidden="true"><i class="bi bi-arrow-down"></i></span>`;

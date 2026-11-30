@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { createRegistry, parseTags, indexPhotos, findSender } from "./photo-tags.mjs";
+import { areaKey, baseArea, createRegistry, parseTags, indexPhotos, findSender } from "./photo-tags.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const p = (f) => path.join(root, f);
@@ -153,6 +153,29 @@ fotos.forEach((f) => f.tags.filter((t) => t.type === "story" && !idsHistorias.ha
 if (tagErrors.length) throw new Error("Photo and story tags must be corrected before rendering:\n" + tagErrors.join("\n"));
 writeIfChanged(p("data/fotos.json"), JSON.stringify({ geradoDe: "data/fotos.csv (não edite este arquivo; edite a planilha)", fotos, porTag: indexPhotos(fotos) }, null, 1) + "\n");
 writeIfChanged(p("data/historias.json"), JSON.stringify({ geradoDe: "historias/*.json (não edite este arquivo)", historias }, null, 1) + "\n");
+
+// ---------- Site search ----------
+
+// data/busca.json: the missionaries and areas the site's search button finds (see the search script in _quarto.yml).
+// Missionaries come from the mission list, plus the board names not matched to anyone on it (id null).
+const quadro = JSON.parse(fs.readFileSync(p("data/quadro.json"), "utf8"));
+const semRegistro = new Set();
+const areasBusca = new Map();
+for (const s of quadro.snapshots) for (const z of s.zonas) for (const a of z.areas) {
+  for (const d of a.dupla) if (!d.id) semRegistro.add(d.n);
+  if (z.especial || !a.nome) continue;
+  const k = areaKey(a.nome, z.nome);
+  if (!areasBusca.has(k)) areasBusca.set(k, { nome: baseArea(a.nome), zonas: [] });
+  const zonas = areasBusca.get(k).zonas;
+  if (!zonas.includes(z.nome)) zonas.push(z.nome);
+}
+writeIfChanged(p("data/busca.json"), JSON.stringify({
+  pessoas: [
+    ...quadro.missionarios.map((m) => ({ id: m.id, nome: `${m.titulo} ${m.plaqueta}`, nac: m.nacionalidade, chegada: m.chegada, saida: m.saida })),
+    ...[...semRegistro].map((n) => ({ id: null, n, nome: n.replace(/^E\s+/, "Élder ").replace(/^S\s+/, "Síster ") })),
+  ],
+  areas: [...areasBusca.values()],
+}) + "\n");
 
 console.log(`[build-conteudo] ${fotos.length} fotos, ${historias.length} histórias${avisos.length ? `, ${avisos.length} aviso(s):` : "."}`);
 for (const a of avisos) console.log("  ⚠ " + a);

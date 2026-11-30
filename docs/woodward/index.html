@@ -877,6 +877,105 @@ window.addEventListener("load", function () { setTimeout(abrirDoEndereco, 300); 
 })();
 </script>
 
+<script>
+// Site search: before the page results, list the missionaries and areas whose names match; choosing one opens
+// its details window. Quarto's search has no hook for this, so its autocomplete() is wrapped before it starts.
+(function () {
+  var KEY = "@algolia/autocomplete-js", lib = window[KEY];
+  var off = (document.querySelector("meta[name='quarto:offset']") || {}).content || "";
+  var noInicio = !!document.getElementById("jornada");
+  // Arriving from another page's search: remember the choice until the page is ready (ligarBuscaDoSite).
+  var url = new URL(location.href), abrir = url.searchParams.get("abrir");
+  if (noInicio && abrir) {
+    try { window.ochamadoPendente = JSON.parse(abrir); } catch (e) {}
+    url.searchParams.delete("abrir");
+    history.replaceState({}, "", url);
+  }
+  if (!lib || !lib.autocomplete) return;
+  function en() { return document.documentElement.getAttribute("data-lang") === "en"; }
+  function T(pt, e) { return en() ? e : pt; }
+  function norm(s) { return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/-/g, " ").replace(/\s+/g, " ").trim(); }
+  function mes(k) {
+    if (!k) return "—";
+    var p = k.split("-"), i = p[1] - 1;
+    var m = en() ? "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec" : "jan fev mar abr mai jun jul ago set out nov dez";
+    return m.split(" ")[i] + (en() ? " " : "/") + p[0];
+  }
+  var dados = null;
+  function carregar() {
+    if (!dados) dados = fetch(off + "data/busca.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(function () { dados = null; return { pessoas: [], areas: [] }; });
+    return dados;
+  }
+  // 0 = whole name or surname, 1 = a word starts with it, 2 = inside a word; -1 = no match.
+  function nota(nome, q) {
+    var n = norm(nome), i = n.indexOf(q);
+    if (i < 0) return -1;
+    if (n === q || (" " + n).endsWith(" " + q)) return 0;
+    return (" " + n).indexOf(" " + q) >= 0 ? 1 : 2;
+  }
+  function ordenar(lista, limite) {
+    return lista.filter(function (x) { return x.nota >= 0; })
+      .sort(function (a, b) { return a.nota - b.nota || a.item.titulo.localeCompare(b.item.titulo, "pt"); })
+      .slice(0, limite).map(function (x) { return x.item; });
+  }
+  function procurar(q, d) {
+    q = norm(q);
+    if (q.length < 2) return [];
+    var pessoas = d.pessoas.map(function (p) {
+      return { nota: nota(p.nome, q), item: { tipo: "pessoa", id: p.id, n: p.n || p.nome, titulo: p.nome, icone: "person-lines-fill",
+        meta: p.id ? (en() ? ({ "brasileiro": "Brazilian", "norte americano": "North American" }[p.nac] || p.nac || "") : (p.nac || "")) + " · " + mes(p.chegada) + " – " + mes(p.saida)
+          : T("Sem registro de chegada/saída", "No arrival/departure record") } };
+    });
+    // An area also matches by its zone, after the ones that match by name.
+    var areas = d.areas.map(function (a) {
+      var n = nota(a.nome, q);
+      if (n < 0 && a.zonas.some(function (z) { return nota(z, q) >= 0; })) n = 3;
+      return { nota: n, item: { tipo: "area", nome: a.nome, zona: a.zonas[0], titulo: a.nome, icone: "geo-alt",
+        meta: T("Área", "Area") + " · " + T("Zona", "Zone") + ": " + a.zonas.join(", ") } };
+    });
+    return ordenar(pessoas, 20).concat(ordenar(areas, 12));
+  }
+  function escolher(item) {
+    var alvo = item.tipo === "area" ? { tipo: "area", nome: item.nome, zona: item.zona } : { tipo: "pessoa", id: item.id, n: item.n };
+    if (!noInicio) { location.assign(off + "index.html?abrir=" + encodeURIComponent(JSON.stringify(alvo))); return; }
+    // Let the search close first.
+    setTimeout(function () { if (window.ochamadoAbrir) window.ochamadoAbrir(alvo); else window.ochamadoPendente = alvo; }, 60);
+  }
+  function fonte() {
+    return {
+      sourceId: "missao",
+      getItems: function (o) { return o.query ? carregar().then(function (d) { return procurar(o.query, d); }) : []; },
+      onSelect: function (o) { escolher(o.item); o.setIsOpen(false); },
+      templates: {
+        header: function (o) { return o.createElement("div", { class: "search-result-header" }, T("Missionários e áreas", "Missionaries and areas")); },
+        item: function (o) {
+          var h = o.createElement;
+          return h("div", { class: "search-result-doc search-item busca-missao" }, h("div", { class: "search-result-container" }, [
+            h("div", { class: "search-result-title-container" }, [
+              h("i", { class: "bi bi-" + o.item.icone + " search-result-icon" }), h("p", { class: "search-result-title" }, o.item.titulo)]),
+            h("div", { class: "search-result-text-container" }, h("p", { class: "search-result-text" }, o.item.meta))]));
+        }
+      }
+    };
+  }
+  window[KEY] = Object.assign({}, lib, { autocomplete: function (opcoes) {
+    var fontes = opcoes.getSources, remontar = opcoes.reshape;
+    return lib.autocomplete(Object.assign({}, opcoes, {
+      getSources: function (o) { return [fonte()].concat(fontes(o)); },
+      // Quarto's reshape only knows its own results; and when only ours match, skip its "no results" line.
+      reshape: function (o) {
+        var nossas = o.sources.filter(function (s) { return s.sourceId === "missao"; });
+        var delas = o.sources.filter(function (s) { return s.sourceId !== "missao"; });
+        var temNossas = nossas.some(function (s) { return s.getItems().length; });
+        delas = remontar(Object.assign({}, o, { sources: delas }));
+        return nossas.concat(temNossas ? delas.filter(function (s) { return s.getItems().length; }) : delas);
+      }
+    }));
+  } });
+})();
+</script>
+
 
 
 
