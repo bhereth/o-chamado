@@ -1,14 +1,15 @@
 ---
-pagetitle: "Os Woodward no reencontro de 2014"
+pagetitle: "Os Woodward nos reencontros de 2001 e 2014"
 title: ""
-description: "As mensagens da Síster e do Presidente Woodward no reencontro da Missão Brasil Porto Alegre Norte em Lehi, Utah, outubro de 2014 · Sister and President Woodward’s messages at the Brazil Porto Alegre North Mission reunion in Lehi, Utah, October 2014."
+description: "As mensagens da Síster e do Presidente Woodward nos reencontros da Missão Brasil Porto Alegre Norte de abril de 2001 e outubro de 2014 · Sister and President Woodward’s messages at the Brazil Porto Alegre North Mission reunions of April 2001 and October 2014."
 image: ../images/woodwards.jpg
 ---
 
 <!-- The Woodwards' talks at the October 2014 reunion (Lehi, Utah; video: https://youtu.be/x1zeaMzE1dk). The transcripts are plain page text (not built by
      script) so the site search finds them; their text lives in _mensagem-*.md, made from the subtitle
      PDFs in this folder. An address like /woodward/#mofo opens a talk at a passage (see TRECHOS below);
-     the teaser cards on the home page (_teasers.md) link to these. -->
+     the teaser cards on the home page (_teasers.md and _teasers-2001.md) link to these.
+     The April 2001 messages (_mensagem-2001-*.md) come from WordPerfect transcripts; their Portuguese is a translation. -->
 
 :::: {.band .column-screen #discursos}
 ```{=html}
@@ -43,6 +44,36 @@ image: ../images/woodwards.jpg
 
 ::::
 
+## [Mensagens de abril de 2001]{.lang-pt}[Messages from April 2001]{.lang-en} {#abril-2001}
+
+[Reencontro da missão · abril de 2001]{.lang-pt .discursos-dados}[Mission reunion · April 2001]{.lang-en .discursos-dados}
+
+[De transcrições em inglês, em WordPerfect. O texto em inglês foi levemente revisado, e o português é uma tradução.]{.lang-pt .discursos-nota}[From WordPerfect transcripts in English. The text has been lightly corrected; the words are theirs.]{.lang-en .discursos-nota}
+
+:::: {.panel-tabset}
+
+### [Síster Woodward]{.lang-pt}[Sister Woodward]{.lang-en}
+
+::::: {.transcricao tabindex="0" role="region" aria-label="Síster Woodward, 2001 · Sister Woodward, 2001"}
+{{< include _mensagem-2001-sister-woodward.md >}}
+:::::
+
+### [Presidente Woodward]{.lang-pt}[President Woodward]{.lang-en}
+
+::::: {.transcricao tabindex="0" role="region" aria-label="Presidente Woodward, 2001 · President Woodward, 2001"}
+{{< include _mensagem-2001-presidente-woodward.md >}}
+:::::
+
+### [Perguntas e respostas]{.lang-pt}[Questions and answers]{.lang-en}
+
+[Com o Presidente Woodward]{.lang-pt .discursos-nota}[With President Woodward]{.lang-en .discursos-nota}
+
+::::: {.transcricao tabindex="0" role="region" aria-label="Perguntas e respostas, 2001 · Questions and answers, 2001"}
+{{< include _mensagem-2001-perguntas.md >}}
+:::::
+
+::::
+
 [[← Voltar ao O Chamado](../index.qmd#woodwards)]{.lang-pt}[[← Back to O Chamado](../index.qmd#woodwards)]{.lang-en}
 
 :::
@@ -51,7 +82,8 @@ image: ../images/woodwards.jpg
 
 ```{=html}
 <script>
-// Passages an address can open: /woodward/#key. `aba` is the tab (0 = Sister, 1 = President);
+// Passages an address can open: /woodward/#key. `aba` is the tab (2014: 0 = Sister, 1 = President;
+// 2001: 2 = Sister, 3 = President, 4 = questions);
 // pt/en are a snippet of the paragraph to scroll to and highlight, in each language.
 var TRECHOS = {
   sister: { aba: 0 },
@@ -64,7 +96,14 @@ var TRECHOS = {
   reunioes: { aba: 0, pt: "reuniões de missão até mais", en: "mission reunions even more" },
   sementes: { aba: 1, pt: "plantei muitas sementes", en: "planted lots of seeds" },
   salvador: { aba: 0, pt: "sei como se sente", en: "I know what it feels like" },
-  trabalhar: { aba: 1, pt: "você se levanta e começa a trabalhar", en: "you get up and get going" }
+  trabalhar: { aba: 1, pt: "você se levanta e começa a trabalhar", en: "you get up and get going" },
+  "sister-2001": { aba: 2 },
+  "presidente-2001": { aba: 3 },
+  "perguntas-2001": { aba: 4 },
+  "simples-2001": { aba: 2, pt: "citem essa frase", en: "quote that phrase" },
+  "ceu-2001": { aba: 2, pt: "pedacinho do céu", en: "little bit of heaven" },
+  "conselhos-2001": { aba: 3, pt: "estudem e leiam as escrituras", en: "go to school, and read the scriptures" },
+  "lembranca-2001": { aba: 3, pt: "lembrança querida", en: "fond memory" }
 };
 function abrirTrecho(chave) {
   var t = TRECHOS[chave];
@@ -73,7 +112,7 @@ function abrirTrecho(chave) {
   var abas = bloco.querySelectorAll(".panel-tabset .nav-tabs .nav-link");
   if (abas[t.aba] && window.bootstrap) bootstrap.Tab.getOrCreateInstance(abas[t.aba]).show();
   // Scroll to the tabs, so the transcript itself is in view; snap again once images above have loaded.
-  var alvo = bloco.querySelector(".panel-tabset");
+  var alvo = abas[t.aba] ? abas[t.aba].closest(".panel-tabset") : bloco.querySelector(".panel-tabset");
   alvo.scrollIntoView({ behavior: "smooth", block: "start" });
   setTimeout(function () {
     var margem = parseFloat(getComputedStyle(alvo).scrollMarginTop) || 0;

@@ -110,9 +110,13 @@ As histórias aparecem na seção **Histórias**: uma lista por ano, da mais ant
 
 O banner "O pedido do Presidente Woodward" e o botão "Mandar uma história" abrem um e-mail para info@ochamado.org com um modelo: título, nome na missão, ano, área, a história e a autorização para publicar. Quando chegar uma (em português ou em inglês), passe-a para um arquivo `.json` como acima, com o texto nos dois idiomas: escreva a tradução do outro idioma, ou peça ajuda para isso, e confira com quem mandou se possível.
 
-## Mensagens dos Woodward (reencontro de 2014)
+## Mensagens dos Woodward (reencontros de 2001 e 2014)
 
-A página **`/woodward/`** traz as mensagens da Síster e do Presidente Woodward no reencontro de outubro de 2014.
+A página **`/woodward/`** traz as mensagens da Síster e do Presidente Woodward nos reencontros de outubro de 2014 e abril de 2001.
+
+- **Abril de 2001:** os textos estão em `woodward/_mensagem-2001-*.md` (o inglês vem de arquivos WordPerfect, e o português é tradução) e os cartões em `woodward/_teasers-2001.md`.
+
+Para 2014:
 
 - O texto de cada mensagem está em **`woodward/_mensagem-sister-woodward.md`** e **`woodward/_mensagem-presidente-woodward.md`**, com um bloco em português e outro em inglês. Pode corrigir à mão; os PDFs de origem (as legendas do vídeo) ficam na mesma pasta.
 - Os cartões com resumo e citações, que aparecem na seção Os Woodward da página inicial, estão em **`woodward/_teasers.md`**. Cada citação leva a um trecho da mensagem por um endereço como `/woodward/#mofo`; a lista desses trechos (`TRECHOS`) fica no fim de `woodward/index.qmd`.

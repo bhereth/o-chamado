@@ -2086,6 +2086,10 @@ botaoHistoriasTag = (tipo, id, nome) => {
 
 {{< include woodward/_teasers.md >}}
 
+## [E em abril de 2001]{.lang-pt}[And in April 2001]{.lang-en}
+
+{{< include woodward/_teasers-2001.md >}}
+
 :::
 
 
