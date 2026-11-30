@@ -3038,15 +3038,20 @@
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(338).jpg",
-   "pt": "",
-   "en": "",
+   "pt": "Missionários da zona Novo Hamburgo se despedindo de mim na minha última reunião de zona da missão",
+   "en": "Missionaries from the Novo Hamburgo Zone saying goodbye to me at my last zone meeting of the mission",
    "credito": [
     "Foto: cortesia do Élder Hereth",
     "Photo courtesy of Elder Hereth"
    ],
    "link": null,
    "mes": null,
-   "tags": []
+   "tags": [
+    {
+     "type": "zone",
+     "id": "novo hamburgo"
+    }
+   ]
   },
   {
    "src": "fotos/e-hereth-oct-1997/2024-12-31(339).jpg",
@@ -4090,6 +4095,7 @@
     "fotos/e-hereth-oct-1997/2024-12-31(49).jpg"
    ],
    "novo hamburgo": [
+    "fotos/e-hereth-oct-1997/2024-12-31(338).jpg",
     "fotos/e-hereth-oct-1997/2024-12-31(339).jpg"
    ]
   },
