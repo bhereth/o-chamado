@@ -1737,12 +1737,8 @@ viewof mapaJornada = {
 
 ## [Fotos da missão]{.lang-pt}[Mission photos]{.lang-en}
 
-::: {.section-intro}
-[Tem fotos da missão? Escreva para [info@ochamado.org](mailto:info@ochamado.org).]{.lang-pt}[Have photos from the mission? Email [info@ochamado.org](mailto:info@ochamado.org).]{.lang-en}
-:::
-
 ::: {.nota-fotos}
-[Publicamos fotos enviadas ou já compartilhadas por ex-missionários e amigos da missão. As fotos podem identificar pelo nome os missionários que já aparecem neste site e Autoridades Gerais. Não citamos o nome de membros, conversos, suas famílias ou outras pessoas nas legendas sem a permissão delas. Se você aparece numa foto e prefere que ela seja retirada, ou que seu nome não apareça, escreva para [info@ochamado.org](mailto:info@ochamado.org).]{.lang-pt}[We publish photos sent in or previously shared by former missionaries and friends of the mission. Photos may name missionaries already listed on this site and General Authorities. We don’t name members, converts, their families, or others in captions without their permission. If you appear in a photo and would rather it be removed, or your name left out, email [info@ochamado.org](mailto:info@ochamado.org).]{.lang-en}
+[Publicamos fotos compartilhadas por ex-missionários e amigos da missão. Nas legendas, identificamos apenas missionários já listados no site; outros nomes, só com permissão. Para enviar fotos ou pedir a remoção de uma foto ou do seu nome, escreva para [info@ochamado.org](mailto:info@ochamado.org).]{.lang-pt}[We publish photos shared by former missionaries and friends of the mission. Captions name only missionaries already listed on the site; other names require permission. To send photos or request removal of a photo or your name, email [info@ochamado.org](mailto:info@ochamado.org).]{.lang-en}
 :::
 
 ```{ojs}
