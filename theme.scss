@@ -514,7 +514,7 @@ section[id], .band, [id="missao"], [id="areas"], [id="missionarios"], [id="reenc
 #areas > .quadro-bloco { display: block; width: 100%; min-width: 0; }
 #areas > .wrap, #areas > .quadro-bloco > .wrap { display: block; box-sizing: border-box; width: 100%; max-width: 1140px; min-width: 0; margin-inline: auto; }
 #areas > .wrap { padding-top: 2.5rem; }
-.section-intro.quadro-intro { width: min(640px, 100%); max-width: 640px; margin: 0 auto 1.5rem; text-align: left; }
+.section-intro.quadro-intro { width: min(640px, 100%); max-width: 640px; margin: 0 auto 1.5rem; text-align: center; }
 .section-intro.quadro-intro p + p { margin-top: 1rem; }
 // Quarto adds page-columns/column-screen to this raw figure. Keep it contained
 // and below the sticky headings instead of inheriting column-screen's z-index.
