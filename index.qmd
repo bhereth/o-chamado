@@ -1867,24 +1867,27 @@ ordemFotos = {
 
 ## [Histórias da missão]{.lang-pt}[Mission stories]{.lang-en}
 
-::: {.section-intro}
-[Batismos, chuvas de verão, ônibus lotados, aquela família que ninguém esquece. Toda missão tem histórias. Mande a sua para que ela fique guardada aqui junto com as dos outros missionários.]{.lang-pt}[Baptisms, summer storms, packed buses, that one family no one forgets. Every mission has its stories. Send yours so it can be kept here with those of other missionaries.]{.lang-en}
-:::
+```{=html}
+<blockquote class="scripture historias-escritura">
+  <span class="lang-pt" lang="pt">Portanto, recorro às coisas fracas do mundo, aos que são indoutos e desprezados, para que debulhem as nações pelo poder do meu Espírito;</span>
+  <span class="lang-en" lang="en">I call upon the weak things of the world, those who are unlearned and despised, to thresh the nations by the power of my Spirit.</span>
+  <footer><a class="lang-pt" href="https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/35?lang=por&amp;id=p13#p13">Doutrina e Convênios 35:13</a><a class="lang-en" href="https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/35?lang=eng&amp;id=p13#p13">Doctrine and Covenants 35:13</a></footer>
+</blockquote>
 
-```{ojs}
-// Above the list: President Woodward's request for the April 2016 reunion (in our words, from the reunion's
-// planning notes), and a link to answer it.
-{
-  // The request comes first; the context (when and why he asked) follows, then the button.
-  return htl.html`<div class="pedido-woodward" id="pedido-woodward">
-    <p class="pedido-rotulo">${T("O pedido do Presidente Woodward", "President Woodward’s request")}</p>
-    <p class="pedido-chamada">${T("Escreva uma, duas ou mais páginas sobre algo da sua missão.", "Write one, two, or more pages about something from your mission.")}</p>
-    <p class="pedido-contexto">${T("No ", "At the ")}<a href="#reencontros">${T("reencontro de abril de 2016", "April 2016 reunion")}</a>${T(
-      ", o Presidente Woodward convidou Matthew Grow para falar sobre a importância das nossas histórias. Matthew serviu conosco na missão e hoje é diretor-gerente do Departamento de História da Igreja. O Presidente Woodward também pediu que cada missionário escrevesse algo da sua missão, para ser reunido e compartilhado entre nós. Este site continua esse pedido.",
-      ", President Woodward invited Matthew Grow to speak about the importance of our histories. Matthew served with us in the mission and is now managing director of the Church History Department. President Woodward also asked each missionary to write something from their mission, to be gathered and shared with one another. This site carries that request forward.")}</p>
-    <a class="pedido-enviar" href=${emailHistoria}><i class="bi bi-envelope" aria-hidden="true"></i> ${T("Mandar uma história", "Send a story")}</a>
-  </div>`;
-}
+<div class="section-intro">
+  <div class="lang-pt" lang="pt">
+    <p>O Senhor muitas vezes confiou a pessoas comuns a extraordinária responsabilidade de proclamar Seu evangelho. Como ensinou Paulo, “Deus escolheu as coisas fracas deste mundo para confundir as fortes” (1 Coríntios 1:27).</p>
+    <p>Ao atendermos ao chamado do Salvador — “Ide por todo o mundo, pregai o evangelho a toda criatura” (Marcos 16:15) —, fomos testemunhas do poder da fé, da atuação do Espírito e da influência transformadora do evangelho de Jesus Cristo.</p>
+    <p>Pelo caminho, também houve ônibus perdidos, expressões mal compreendidas e momentos que até hoje nos fazem rir.</p>
+    <p>Estas são as nossas histórias.</p>
+  </div>
+  <div class="lang-en" lang="en">
+    <p>The Lord has often entrusted ordinary people with the extraordinary responsibility of proclaiming His gospel. As Paul taught, “God hath chosen the weak things of the world to confound the things which are mighty” (1 Corinthians 1:27).</p>
+    <p>In answering the Savior’s call to “go ye into all the world, and preach the gospel to every creature” (Mark 16:15), we were witnesses to the power of faith, the workings of the Spirit, and the transforming influence of the gospel of Jesus Christ.</p>
+    <p>Along the way, there were also missed buses, misunderstood expressions, and moments that still make us laugh.</p>
+    <p>These are our stories.</p>
+  </div>
+</div>
 ```
 
 ```{ojs}
@@ -2024,6 +2027,22 @@ botaoHistoriasTag = (tipo, id, nome) => {
   invalidation.then(() => { if (est.desenhar === desenhar) est.desenhar = null; });
   desenhar();
   return raiz;
+}
+```
+
+```{ojs}
+// Below the stories: President Woodward's request for the April 2016 reunion (in our words, from the reunion's
+// planning notes), and a link to answer it.
+{
+  // The request comes first; the context (when and why he asked) follows, then the button.
+  return htl.html`<div class="pedido-woodward" id="pedido-woodward">
+    <p class="pedido-rotulo">${T("O pedido do Presidente Woodward", "President Woodward’s request")}</p>
+    <p class="pedido-chamada">${T("Escreva uma, duas ou mais páginas sobre algo da sua missão.", "Write one, two, or more pages about something from your mission.")}</p>
+    <p class="pedido-contexto">${T("No ", "At the ")}<a href="#reencontros">${T("reencontro de abril de 2016", "April 2016 reunion")}</a>${T(
+      ", o Presidente Woodward convidou Matthew Grow para falar sobre a importância das nossas histórias. Matthew serviu conosco na missão e hoje é diretor-gerente do Departamento de História da Igreja. O Presidente Woodward também pediu que cada missionário escrevesse algo da sua missão, para ser reunido e compartilhado entre nós. Este site continua esse pedido.",
+      ", President Woodward invited Matthew Grow to speak about the importance of our histories. Matthew served with us in the mission and is now managing director of the Church History Department. President Woodward also asked each missionary to write something from their mission, to be gathered and shared with one another. This site carries that request forward.")}</p>
+    <a class="pedido-enviar" href=${emailHistoria}><i class="bi bi-envelope" aria-hidden="true"></i> ${T("Mandar uma história", "Send a story")}</a>
+  </div>`;
 }
 ```
 

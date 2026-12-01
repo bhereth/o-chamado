@@ -336,6 +336,10 @@ section[id], .band, [id="missao"], [id="areas"], [id="missionarios"], [id="reenc
   margin: 0 auto;
 }
 
+#historias .historias-escritura {
+  margin-bottom: 2rem;
+}
+
 .scripture::before {
   content: "“";
   display: block;
