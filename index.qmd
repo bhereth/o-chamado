@@ -1062,7 +1062,7 @@ mesesDe = a => a === 1997 ? [7, 8, 9, 10, 11, 12] : a === 2000 ? [1, 2, 3, 4, 5,
 ```
 
 ```{=html}
-<blockquote class="scripture section-scripture">
+<blockquote class="scripture section-scripture jornada-escritura">
   <span class="lang-pt" lang="pt">Pois irei adiante de vós.</span>
   <span class="lang-en" lang="en">For I will go before your face.</span>
   <footer><a class="lang-pt" href="https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=por&amp;id=p88#p88">Doutrina e Convênios 84:88</a><a class="lang-en" href="https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=eng&amp;id=p88#p88">Doctrine and Covenants 84:88</a></footer>

@@ -337,8 +337,10 @@ section[id], .band, [id="missao"], [id="areas"], [id="missionarios"], [id="reenc
 }
 
 #historias .historias-escritura, .scripture.section-scripture {
-  margin-bottom: 2rem;
+  margin-bottom: 3rem;
 }
+
+.scripture.jornada-escritura { margin-top: 3rem; }
 
 .section-dark .scripture { color: $footer-fg; }
 .section-dark .scripture::before, .section-dark .scripture footer { color: #e2bd6e; }
