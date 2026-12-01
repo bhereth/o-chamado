@@ -1909,8 +1909,6 @@ $historias-altura: min(40rem, calc(100vh - var(--nav-h, 67px) - 7rem));
 /* "Read the story" link under a photo's caption in the viewer. */
 .photo-story-link { display: inline-flex; align-items: center; gap: 0.35rem; margin-top: 0.4rem; padding: 0; border: 0; background: none; color: $primary; font-size: 0.85rem; text-align: left; text-decoration: underline; cursor: pointer; }
 .photo-story-link:hover { background: none; color: darken($primary, 10%); }
-.historias-convite { text-align: center; margin: 1.75rem auto 0; max-width: 620px; }
-.historias-convite p { color: $ink-muted; }
 .nota-fotos { max-width: 640px; margin: -0.5rem auto 1.5rem; text-align: center; font-size: 0.82rem; color: $ink-muted; }
 .pill-foto { font-size: 0.75em; margin-left: 0.15rem; color: $secondary; }
 .pill.active .pill-foto { color: #fff; }

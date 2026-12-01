@@ -2074,24 +2074,15 @@ botaoHistoriasTag = (tipo, id, nome) => {
 // Below the stories: President Woodward's request for the April 2016 reunion (in our words, from the reunion's
 // planning notes), and a link to answer it.
 {
-  // The request comes first; the context (when and why he asked) follows, then the button.
+  // Combine the request, its context, and submission guidance in one invitation.
   return htl.html`<div class="pedido-woodward" id="pedido-woodward">
     <p class="pedido-rotulo">${T("O pedido do Presidente Woodward", "President Woodward’s request")}</p>
     <p class="pedido-chamada">${T("Escreva uma, duas ou mais páginas sobre algo da sua missão.", "Write one, two, or more pages about something from your mission.")}</p>
     <p class="pedido-contexto">${T("No ", "At the ")}<a href="#reencontros">${T("reencontro de abril de 2016", "April 2016 reunion")}</a>${T(
       ", o Presidente Woodward convidou Matthew Grow para falar sobre a importância das nossas histórias. Matthew serviu conosco na missão e hoje é diretor-gerente do Departamento de História da Igreja. O Presidente Woodward também pediu que cada missionário escrevesse algo da sua missão, para ser reunido e compartilhado entre nós. Este site continua esse pedido.",
       ", President Woodward invited Matthew Grow to speak about the importance of our histories. Matthew served with us in the mission and is now managing director of the Church History Department. President Woodward also asked each missionary to write something from their mission, to be gathered and shared with one another. This site carries that request forward.")}</p>
+    <p class="pedido-contexto">${T("Escreva do jeito que lembrar, em português ou em inglês. Fotos da mesma época também são bem-vindas.", "Write it the way you remember it, in Portuguese or English. Photos from the same time are welcome too.")}</p>
     <a class="pedido-enviar" href=${emailHistoria}><i class="bi bi-envelope" aria-hidden="true"></i> ${T("Mandar uma história", "Send a story")}</a>
-  </div>`;
-}
-```
-
-```{ojs}
-// Invitation at the end of the section: an email already set up with what to send.
-{
-  return htl.html`<div class="historias-convite">
-    <p>${T("Escreva do jeito que lembrar, em português ou em inglês. Fotos da mesma época também são bem-vindas.", "Write it the way you remember it, in Portuguese or English. Photos from the same time are welcome too.")}</p>
-    <a class="email-btn" href=${emailHistoria}><i class="bi bi-envelope"></i> ${T("Mandar uma história", "Send a story")}</a>
   </div>`;
 }
 ```
