@@ -2,13 +2,13 @@
 
 Gerado por `node scripts/build-data.mjs`. Corrija a planilha ou `data/correcoes.json` e rode de novo.
 
-- Quadros (meses): 27
-- Nomes no total: 4772
-- exato: 4319
+- Quadros (meses): 26
+- Nomes no total: 4593
+- exato: 4163
 - inferido: 196
 - sem-iniciais: 44
-- sem-registro: 164
-- tolerancia: 49
+- sem-registro: 153
+- tolerancia: 37
 
 ## A. Nomes ambíguos (mais de uma pessoa possível)
 
@@ -30,48 +30,46 @@ Para resolver, adicione um item em `vinculos` no `data/correcoes.json`.
 {"rotulo":"E Pereira","de":"1999-03","ate":"2000-06","id":"e-pereira-1999-02"}
 ```
 
-### E Wilson — 8× (1997-10 … 1998-04)
+### E L Wilson — 6× (1997-11 … 1998-04)
 - `e-wilson-1996-07` (Élder Wilson, 1996-07 → 1998-05)
 - `e-wilson-1996-09` (Élder Wilson, 1996-09 → 1998-08)
 
 ```json
-{"rotulo":"E Wilson","de":"1997-10","ate":"1998-04","id":"e-wilson-1996-07"}
+{"rotulo":"E L Wilson","de":"1997-11","ate":"1998-04","id":"e-wilson-1996-07"}
 ```
 
-### E L Wilson — 7× (1997-10 … 1998-04)
+### E Wilson — 6× (1997-11 … 1998-04)
 - `e-wilson-1996-07` (Élder Wilson, 1996-07 → 1998-05)
 - `e-wilson-1996-09` (Élder Wilson, 1996-09 → 1998-08)
 
 ```json
-{"rotulo":"E L Wilson","de":"1997-10","ate":"1998-04","id":"e-wilson-1996-07"}
+{"rotulo":"E Wilson","de":"1997-11","ate":"1998-04","id":"e-wilson-1996-07"}
 ```
 
-### E Araujo — 6× (1997-10 … 1998-03)
+### E Araujo — 5× (1997-11 … 1998-03)
 - `e-araujo-1996-06` (Élder Araújo, 1996-06 → 1998-05)
 - `e-araujo-1997-10` (Élder Araújo, 1997-10 → 1999-09)
 
 ```json
-{"rotulo":"E Araujo","de":"1997-10","ate":"1998-03","id":"e-araujo-1996-06"}
+{"rotulo":"E Araujo","de":"1997-11","ate":"1998-03","id":"e-araujo-1996-06"}
 ```
 
 ## B. Nomes sem nenhuma pessoa correspondente
 
-- **E de Araújo** 18× (1997-10 … 1999-07; ex.: 1997-10 Passo Fundo / Passo Fundo) — provavelmente falta em missionarios.json
+- **E de Araújo** 17× (1997-11 … 1999-07; ex.: 1997-11 Passo Fundo / Passo Fundo) — provavelmente falta em missionarios.json
 - **E Poulsen** 14× (1999-03 … 2000-06; ex.: 1999-03 Osório / Osório) — parecidos: Élder Paulsen (1999-02 → 2000-12)
-- **E Lima** 9× (1997-10 … 2000-06; ex.: 1997-10 Vergueiro / Marau) — parecidos: Élder Lima (1997-08 → 1999-07)
-- **S Sena** 8× (1997-10 … 1999-04; ex.: 1997-10 Osório / Tramandaí) — provavelmente falta em missionarios.json
+- **E Lima** 8× (1997-11 … 2000-06; ex.: 1997-11 Vergueiro / Marau) — parecidos: Élder Lima (1997-08 → 1999-07)
+- **S Sena** 8× (1997-11 … 1999-04; ex.: 1997-11 Osório / Tramandaí) — provavelmente falta em missionarios.json
 - **S da Cunha** 8× (1998-04 … 1999-03; ex.: 1998-04 São Leopoldo / Duque B) — provavelmente falta em missionarios.json
 - **S Garcia** 7× (1999-12 … 2000-06; ex.: 1999-12 Osório / Tramandaí) — parecidos: Síster Faria (1999-08 → 2001-01); Síster Garcia (1998-05 → 1999-10)
-- **S Alves** 6× (1997-10 … 1998-03; ex.: 1997-10 Osório / Capão da Canoa) — parecidos: Síster Alves (1999-11 → ?); Síster T Alves (1998-05 → 1999-10)
+- **S Alves** 5× (1997-11 … 1998-03; ex.: 1997-11 Osório / Capão da Canoa) — parecidos: Síster Alves (1999-11 → ?); Síster T Alves (1998-05 → 1999-10)
 - **E Aviz** 5× (1997-12 … 1998-04; ex.: 1997-12 Caxias do Sul / Moreira César) — parecidos: Élder Aviz (1997-11 → 1997-10)
 - **S Pereira** 5× (1997-12 … 1998-08; ex.: 1997-12 Santo Ângelo / São Luiz Gonzaga B) — parecidos: Síster Ferreira (1996-03 → 1997-08); Síster Ferreira (1999-12 → 2001-04); Síster Pereira (1996-08 → 1998-01); Síster Pereira (1999-03 → 2000-08)
 - **E Cristiano** 5× (2000-02 … 2000-06; ex.: 2000-02 São Leopoldo / Feitoria) — provavelmente falta em missionarios.json
-- **S Vieira** 4× (1997-10 … 1998-01; ex.: 1997-10 Ijuí / Cruz Alta B) — parecidos: Síster Veiga (1997-02 → 1998-07)
-- **E Vieira** 4× (1997-10 … 1998-01; ex.: 1997-10 Moinhos de Vento / Niterói) — parecidos: Élder Vieira (1996-04 → 1998-03)
-- **E Peterson** 2× (1997-10 … 1997-12; ex.: 1997-10 Novo Hamburgo / Primavera) — parecidos: Élder Patterson (1997-03 → 1999-01); Élder Petersen (1996-09 → 1998-07)
+- **S Vieira** 3× (1997-11 … 1998-01; ex.: 1997-11 Ijuí / Cruz Alta B) — parecidos: Síster Veiga (1997-02 → 1998-07)
+- **E Vieira** 3× (1997-11 … 1998-01; ex.: 1997-11 Moinhos de Vento / Niterói) — parecidos: Élder Vieira (1996-04 → 1998-03)
+- **E Peterson** 2× (1997-11 … 1997-12; ex.: 1997-11 Novo Hamburgo / Primavera) — parecidos: Élder Patterson (1997-03 → 1999-01); Élder Petersen (1996-09 → 1998-07)
 - **E Bezerra** 2× (1998-07 … 1998-08; ex.: 1998-07 Vergueiro / Carazinho) — parecidos: Élder Bezerra (1996-12 → 1998-11)
-- **E Carneiro** 1× (1997-10; ex.: 1997-10 Ijuí / Palmeira) — parecidos: Élder Carneiro (1998-04 → 2000-03); Élder Cordeiro (1999-12 → 2001-11)
-- **E Allen** 1× (1997-11; ex.: 1997-11 Caxias do Sul / Farroupilha) — parecidos: Élder Alger (1997-07 → 1999-05); Élder Allen (1997-03 → 1999-01); Élder Allen (1998-03 → 2000-01); Élder Alves (1997-10 → 1999-09); Élder Alves (1999-08 → 2001-07)
 - **E Erekson** 1× (1997-11; ex.: 1997-11 Vergueiro / Carazinho) — parecidos: Élder Erekson (1995-11 → 1997-09); Élder Erikson (1997-03 → 1999-01)
 - **E J de Oliveira** 1× (1998-02; ex.: 1998-02 Gravataí / Alvorada) — parecidos: Élder de Oliveira (1996-08 → 1998-07); Élder de Oliveira (1998-10 → 2000-09); Élder J de Oliveira (1997-04 → 1999-03)
 - **E Hespanha** 1× (1998-02; ex.: 1998-02 Gravataí / Alvorada) — parecidos: Élder Hespanha (1997-11 → 1999-10)
@@ -92,18 +90,7 @@ Para resolver, adicione um item em `vinculos` no `data/correcoes.json`.
 
 ## C. Identificados só com tolerância de ±1 mês
 
-- E Aviz → `e-aviz-1997-11` (Élder Aviz, 1997-11 → 1997-10) — 1997-10 … 1997-11
-- S Amorim → `s-amorim-1997-11` (Síster Amorim, 1997-11 → 1999-05) — 1997-10
-- E Wolverton → `e-wolverton-1997-11` (Élder Wolverton, 1997-11 → 1999-09) — 1997-10
-- E Prince → `e-prince-1997-11` (Élder Prince, 1997-11 → 1999-09) — 1997-10
-- E Vandiver → `e-vandiver-1997-11` (Élder Vandiver, 1997-11 → 1999-09) — 1997-10
-- S Poll → `s-poll-1997-11` (Síster Poll, 1997-11 → 1999-03) — 1997-10
-- E Graham → `e-graham-1997-11` (Élder Graham, 1997-11 → 1999-09) — 1997-10
-- E Quillen → `e-quillen-1997-11` (Élder Quillen, 1997-11 → 1999-09) — 1997-10
-- E Erekson → `e-erekson-1995-11` (Élder Erekson, 1995-11 → 1997-09) — 1997-10
-- E Johnson → `e-johnson-1997-11` (Élder Johnson, 1997-11 → 1999-09) — 1997-10
-- E Hespanha → `e-hespanha-1997-11` (Élder Hespanha, 1997-11 → 1999-10) — 1997-10
-- S Nazaré → `s-nazare-1997-11` (Síster Nazaré, 1997-11 → 1999-05) — 1997-10
+- E Aviz → `e-aviz-1997-11` (Élder Aviz, 1997-11 → 1997-10) — 1997-11
 - S Pereira → `s-pereira-1996-08` (Síster Pereira, 1996-08 → 1998-01) — 1998-02
 - E Midões → `e-midoes-1997-03` (Élder Midões, 1997-03 → 1998-02) — 1998-03
 - E dos Santos → `e-dos-santos-1998-04` (Élder dos Santos, 1998-04 → 2000-03) — 1998-03
@@ -157,14 +144,13 @@ Sugestão: acrescentar a inicial na Plaqueta (ou na planilha) para casar exatame
 
 ## E1. Linhas duplicadas removidas (mesmos missionários)
 
-- 1997-10 **Vacaria**: mantida em Vacaria (linha 47), removida de Vergueiro (linha 58) — E Macedo, E Maciel
+- 1997-11 **Vacaria**: mantida em Vacaria (linha 47), removida de Vergueiro (linha 58) — E Macedo, E Maciel
 
 ## E2. Áreas com mais de uma dupla (numeradas)
 
 
 ## E3. Mesmo nome de área em zonas diferentes (não numeradas)
 
-- 1997-10 **Rio Branco**: Caxias do Sul, Moinhos de Vento
 - 1997-11 **Rio Branco**: Caxias do Sul, Moinhos de Vento
 - 1997-12 **Rio Branco**: Caxias do Sul, Moinhos de Vento
 - 1998-01 **Rio Branco**: Caxias do Sul, Moinhos de Vento
@@ -193,12 +179,8 @@ Sugestão: acrescentar a inicial na Plaqueta (ou na planilha) para casar exatame
 
 ## F. Repetições no mesmo quadro
 
-- 1997-10 rótulo **E Lima** em Cachoeirinha e Marau
-- 1997-10 rótulo **E Vieira** em Cruz Alta B e Niterói
-- 1997-11 rótulo **E Allen** em Farroupilha e Sapiranga
 - 1997-11 rótulo **E Lima** em Cachoeirinha e Marau
 - 1997-11 rótulo **E Vieira** em Cruz Alta B e Niterói
-- 1997-11 rótulo **E Wilson** em Taquara e Élderes Viajantes
 - 1997-12 rótulo **S Pereira** em Rio Branco e São Luiz Gonzaga B
 - 1997-12 rótulo **E Vieira** em Cruz Alta B e Niterói
 - 1998-01 rótulo **E Vieira** em Cruz Alta B e Kephas
@@ -218,9 +200,6 @@ Sugestão: acrescentar a inicial na Plaqueta (ou na planilha) para casar exatame
 
 Uma pessoa só pode estar numa área por mês. Ficou com a área que continua a zona dos meses vizinhos.
 
-- 1997-10 `e-vieira-1996-04` (Élder Vieira, 1996-04 → 1998-03): fica em Cruz Alta B; E Vieira em Niterói → sem registro
-- 1997-10 `e-lima-1997-08` (Élder Lima, 1997-08 → 1999-07): fica em Cachoeirinha; E Lima em Marau → sem registro
-- 1997-11 `e-allen-1997-03` (Élder Allen, 1997-03 → 1999-01): fica em Sapiranga; E Allen em Farroupilha → sem registro
 - 1997-11 `e-vieira-1996-04` (Élder Vieira, 1996-04 → 1998-03): fica em Cruz Alta B; E Vieira em Niterói → sem registro
 - 1997-11 `e-lima-1997-08` (Élder Lima, 1997-08 → 1999-07): fica em Cachoeirinha; E Lima em Marau → sem registro
 - 1997-12 `s-pereira-1996-08` (Síster Pereira, 1996-08 → 1998-01): fica em Rio Branco; S Pereira em São Luiz Gonzaga B → sem registro

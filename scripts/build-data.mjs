@@ -329,10 +329,13 @@ const writeIfChanged = (f, text) => {
 writeIfChanged("data/quadro.json", JSON.stringify(out) + "\n");
 
 // Newsletter list, built from whatever PDFs named "O Chamado - YYYY-MM.pdf" are in the folder.
+// A combined issue names its last month too: "O Chamado - 1997-10-11.pdf" covers October and November.
 const jornais = fs.readdirSync(p("o-chamado-newsletters"))
-  .map((f) => f.match(/^O Chamado - (\d{4})-(\d{2})\.pdf$/))
+  .map((f) => f.match(/^O Chamado - (\d{4})-(\d{2})(?:-(\d{2}))?\.pdf$/))
   .filter(Boolean)
-  .map(([arquivo, ano, mes]) => ({ ano: Number(ano), mes: Number(mes), key: `${ano}-${mes}`, arquivo }))
+  .map(([arquivo, ano, mes, fim]) => ({
+    ano: Number(ano), mes: Number(mes), ...(fim && { mesFim: Number(fim) }), key: `${ano}-${mes}`, arquivo,
+  }))
   .sort((a, b) => a.key.localeCompare(b.key));
 writeIfChanged("data/jornais.json", JSON.stringify(jornais, null, 1) + "\n");
 

@@ -241,7 +241,7 @@ aparicoes = {
 }
 function estado(v) { const el = htl.html`<span hidden></span>`; el.value = v; return el; }
 function definir(el, v) { el.value = v; el.dispatchEvent(new Event("input", { bubbles: true })); }
-viewof quadroKey = estado("1997-10")
+viewof quadroKey = estado("1997-11")
 // Every month of the Woodwards' mission (July 1997 – June 2000); months without a President’s Board are shown greyed out.
 MESES_MISSAO = { const l = []; for (let n = 1997 * 12 + 6; n <= 2000 * 12 + 5; n++) l.push(`${Math.floor(n / 12)}-${String(n % 12 + 1).padStart(2, "0")}`); return l; }
 temQuadro = new Set(snaps.map(s => s.key))
@@ -2211,7 +2211,9 @@ botaoHistoriasTag = (tipo, id, nome) => {
 
 ```{ojs}
 jornais = FileAttachment("data/jornais.json").json()
-jornalPorMes = new Map(jornais.map(j => [j.key, j]))
+// A combined issue (mesFim) is filed under every month it covers.
+jornalPorMes = new Map(jornais.flatMap(j => Array.from({ length: (j.mesFim ?? j.mes) - j.mes + 1 },
+  (_, i) => [`${j.ano}-${String(j.mes + i).padStart(2, "0")}`, j])))
 jornalUrl = j => "o-chamado-newsletters/" + encodeURIComponent(j.arquivo)
 ```
 
@@ -2222,6 +2224,10 @@ jornalUrl = j => "o-chamado-newsletters/" + encodeURIComponent(j.arquivo)
   for (let n = 1997 * 12 + 6; n <= 2000 * 12 + 5; n++) meses.push({ ano: Math.floor(n / 12), mes: n % 12 + 1 });
   const tile = ({ ano, mes }) => {
     const key = `${ano}-${String(mes).padStart(2, "0")}`, j = jornalPorMes.get(key);
+    if (j && mes > j.mes) return null; // later month of a combined issue: its tile is already drawn
+    if (j && j.mesFim) return htl.html`<a class="jornal-card" target="_blank" rel="noopener" href=${jornalUrl(j)}
+        style=${`grid-column: span ${j.mesFim - j.mes + 1}`}>
+        <i class="bi bi-file-earmark-pdf"></i><span><strong>${MES_NOME[j.mes - 1]} – ${MES_NOME[j.mesFim - 1]}</strong><small>${ano}</small></span></a>`;
     if (j) return htl.html`<a class="jornal-card" target="_blank" rel="noopener" href=${jornalUrl(j)}>
         <i class="bi bi-file-earmark-pdf"></i><span><strong>${MES_NOME[mes - 1]}</strong><small>${ano}</small></span></a>`;
     const assunto = T(`Tenho O Chamado de ${MES_NOME[mes - 1].toLowerCase()} de ${ano}`, `I have O Chamado for ${MES_NOME[mes - 1]} ${ano}`);

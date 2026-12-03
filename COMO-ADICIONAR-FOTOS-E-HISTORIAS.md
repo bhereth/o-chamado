@@ -125,7 +125,7 @@ Para 2014:
 ## Outras partes do site
 
 - **Busca do site (a lupa):** além do texto das páginas, acha missionários e áreas pelo nome (sem precisar de acentos) e abre a janela de detalhes. A lista fica em `data/busca.json`, gerado a cada renderização a partir dos registros da missão; não precisa de edição.
-- **Jornais:** coloque o PDF na pasta **`o-chamado-newsletters/`** com o nome `O Chamado - AAAA-MM.pdf` (por exemplo `O Chamado - 1998-05.pdf`). Ele entra sozinho na seção Jornais no lugar do mês que estava faltando.
+- **Jornais:** coloque o PDF na pasta **`o-chamado-newsletters/`** com o nome `O Chamado - AAAA-MM.pdf` (por exemplo `O Chamado - 1998-05.pdf`). Ele entra sozinho na seção Jornais no lugar do mês que estava faltando. Uma edição que cobre dois meses leva o último mês no nome, como `O Chamado - 1997-10-11.pdf` (outubro e novembro), e aparece como um só cartão ocupando os dois meses.
 - **Reencontros e outros textos da página** (vídeos, descrições, agradecimentos em Sobre) estão escritos diretamente em `index.qmd`, sempre com uma versão em português e outra em inglês.
 
 ## Publicar
